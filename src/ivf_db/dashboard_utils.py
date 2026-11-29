@@ -7,8 +7,6 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 import pandas as pd
-import plotly.graph_objects as go
-from plotly.subplots import make_subplots
 import streamlit as st
 
 from ivf_db.analytics import (
@@ -91,7 +89,7 @@ def _load_personal_overlay_rows() -> List[Dict[str, Any]]:
     return rows
 
 
-@st.cache_data(ttl="10m", show_spinner=False)
+@st.cache_resource(show_spinner=False)
 def _load_cases_cached(
     db_mtime: float, include_personal: bool = False
 ) -> Tuple[pd.DataFrame, Dict[str, Dict[str, Any]]]:
@@ -535,13 +533,16 @@ def build_longitudinal_figure(
     cap_post_trigger_p4: bool = True,
     show_lh_curve: bool = False,
     label_all_daily_doses: bool = False,
-) -> go.Figure:
+) -> Any:
     """Build the 3-panel synchronized longitudinal chart sharing one Stim Day X-axis,
     with each subplot displaying its own simplified legend on the right:
       Row 1 (`legend`): Combined follicle sizes (mm) + unified cohort mean trajectories
       Row 2 (`legend2`): Serum Estradiol E2 (pg/mL, left Y) + Progesterone P4 (ng/mL, right Y)
       Row 3 (`legend3`): Medication & trigger arrows (red = rFSH, orange = Menopur, slate = antagonist, black = trigger)
     """
+    import plotly.graph_objects as go
+    from plotly.subplots import make_subplots
+
     fig = make_subplots(
         rows=3,
         cols=1,
@@ -1053,8 +1054,11 @@ def build_multi_cycle_comparison_figure(
     case_ids: List[str],
     records_by_id: Dict[str, Dict[str, Any]],
     cohort_mode: str = "fixed_rank",
-) -> go.Figure:
+) -> Any:
     """Build a synchronized 3-panel multi-cycle overlay figure."""
+    import plotly.graph_objects as go
+    from plotly.subplots import make_subplots
+
     fig = make_subplots(
         rows=3,
         cols=1,
