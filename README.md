@@ -6,7 +6,7 @@ A structured public database, interactive dashboard, and crawling pipeline for l
 
 * `app.py` & `app_pages/` — Interactive **Streamlit** dashboard (Cohort Overview Table with multi-parameter filtering, Synchronized 3-Panel Longitudinal Visualization & Multi-Mode Follicle Growth Table, and Side-by-Side Multi-Cycle Comparison).
 * `./crawl` & `crawl_cli.py` — **Interactive Terminal Crawler Application & CLI** (live countdown progress bar, graceful `Ctrl+C` checkpointing, custom keyword/subreddit search, single-URL/user stitcher, outcome backfill, and batch LLM extraction + SQLite sync).
-* `environment.yml` & `requirements.txt` — Conda and pip environment specifications (`IVF_protocol_database`).
+* `environment-local.yml` & `requirements.txt` — Conda (local dev) and pip (Streamlit Cloud) environment specifications (`IVF_protocol_database`).
 * `schema/`
   * `cycle_schema.json` — JSON Schema (Draft 2020-12) for longitudinal IVF cycle records.
   * `init_db.sql` — Relational SQLite schema (`cases`, `daily_monitoring`, `daily_medications`).
