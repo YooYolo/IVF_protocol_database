@@ -1,0 +1,598 @@
+{
+  "case_id": "reddit_UpstairsCheesecake13_c3",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "UpstairsCheesecake13",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1v1q5mf/low_blast_conversion_after_3_cycles_at_33_help/",
+      "https://www.reddit.com/r/IVF/comments/1v2uimd/3_ers_each_with_a_devastating_result/oz4rskg/"
+    ],
+    "stitched_post_count": 13,
+    "cycle_date_approx": "2026-07"
+  },
+  "patient_baseline": {
+    "age": 33.0,
+    "bmi": null,
+    "amh_ng_ml": 2.18,
+    "afc_total": 25,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 60.8,
+    "baseline_fsh_iu_l": 10.2,
+    "baseline_lh_miu_ml": 2.6,
+    "diagnoses": [
+      "Unexplained infertility (intrinsic oocyte competence suspected)"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 3,
+    "protocol_type": "GnRH-Antagonist + Clomid + Low-Dose hCG",
+    "priming": {
+      "type": "Luteal Estradiol + Low-Dose hCG",
+      "duration_days": 14,
+      "break_days_before_stim": 0,
+      "details": "Primed 06/14/2026-06/28/2026 (14 days) with 40 IU low-dose hCG and 4 mg Estrace at new clinic"
+    },
+    "starting_gonadotropin_total_iu": 490.0,
+    "total_stim_days": 10,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 6,
+    "adjuncts": [
+      "Clomid 100 mg (Days 1-5)",
+      "Low-dose hCG 40 IU AM"
+    ],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 80,
+          "unit": "units"
+        },
+        {
+          "drug": "hCG",
+          "dose": 2500,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Low-dose hCG",
+          "dose": 40.0,
+          "unit": "IU",
+          "timing": "AM",
+          "dose_change_note": "40 IU AM daily"
+        },
+        {
+          "drug": "Follistim",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "450 IU PM daily"
+        },
+        {
+          "drug": "Clomid",
+          "dose": 100.0,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": "100 mg PM Days 1-5"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "06/29/2026 baseline & stim start: 40 IU hCG AM + Follistim 450 IU PM + Clomid 100 mg PM"
+    },
+    {
+      "stim_day": 2,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Low-dose hCG",
+          "dose": 40.0,
+          "unit": "IU",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Follistim",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Clomid",
+          "dose": 100.0,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 3,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Low-dose hCG",
+          "dose": 40.0,
+          "unit": "IU",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Follistim",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Clomid",
+          "dose": 100.0,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Low-dose hCG",
+          "dose": 40.0,
+          "unit": "IU",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Follistim",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Clomid",
+          "dose": 100.0,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 165.2,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "07/02/2026 Day 4 monitoring: E2 165.2 pg/mL"
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Low-dose hCG",
+          "dose": 40.0,
+          "unit": "IU",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Follistim",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Clomid",
+          "dose": 100.0,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": "Final day of Clomid"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Low-dose hCG",
+          "dose": 40.0,
+          "unit": "IU",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": "Started Ganirelix 250 mcg AM"
+        },
+        {
+          "drug": "Follistim",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 634.4,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          10.0
+        ],
+        "left_follicles_mm": [
+          10.7,
+          10.1
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 3,
+        "small_unmeasured_note": null
+      },
+      "notes": "07/04/2026 Day 6 monitoring: E2 634.4 pg/mL, Left 10.7, 10.1 mm, Right 10.0 mm; started Ganirelix"
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Low-dose hCG",
+          "dose": 40.0,
+          "unit": "IU",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Follistim",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Low-dose hCG",
+          "dose": 40.0,
+          "unit": "IU",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Follistim",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1464.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          13.5,
+          13.1,
+          12.8,
+          12.0,
+          11.6
+        ],
+        "left_follicles_mm": [
+          13.3,
+          12.7,
+          12.4,
+          11.9,
+          11.3,
+          10.2
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 11,
+        "small_unmeasured_note": null
+      },
+      "notes": "07/06/2026 Day 8 monitoring: E2 1464 pg/mL, 11 synchronized follicles 10.2-13.5 mm"
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Low-dose hCG",
+          "dose": 40.0,
+          "unit": "IU",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Follistim",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Low-dose hCG",
+          "dose": 40.0,
+          "unit": "IU",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Follistim",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 2768.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          17.7,
+          17.2,
+          16.3,
+          16.1,
+          15.6,
+          14.7,
+          10.3
+        ],
+        "left_follicles_mm": [
+          19.9,
+          18.9,
+          17.2,
+          15.8,
+          14.7,
+          13.6,
+          10.4,
+          10.1
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 15,
+        "small_unmeasured_note": null
+      },
+      "notes": "07/08/2026 Day 10 monitoring: E2 2768 pg/mL, 15 follicles 10.1-19.9 mm"
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Low-dose hCG",
+          "dose": 40.0,
+          "unit": "IU",
+          "timing": "AM",
+          "dose_change_note": "Morning dose before trigger"
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 80.0,
+          "unit": "units",
+          "timing": "PM",
+          "dose_change_note": "Dual trigger"
+        },
+        {
+          "drug": "hCG",
+          "dose": 2500.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Dual trigger"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "07/09/2026 Day 11: 40 IU hCG AM + Ganirelix AM + Dual trigger (Lupron 80u + hCG 2500 IU); ER 07/11/2026"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 9,
+    "mature_mii": 6,
+    "maturity_rate_pct": 66.7,
+    "fertilized_2pn": 4,
+    "fertilization_rate_pct": 66.7,
+    "day3_embryos": null,
+    "blastocysts_total": 0,
+    "blastocyst_rate_pct": 0.0,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "Cycle 3 at new clinic (ER 2026-07-11): 40 IU hCG + Estrace priming eliminated lead follicle asynchrony -> 9 retrieved -> 6 mature (66.7%) -> 4 fertilized via ICSI -> 0 blastocysts (0 live births from Cycle 3)."
+  }
+}

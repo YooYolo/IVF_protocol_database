@@ -1,0 +1,130 @@
+{
+  "case_id": "reddit_meowanie_anna_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/infertility + r/InfertilityBabies",
+    "author_handle": "meowanie-anna",
+    "urls": [
+      "https://www.reddit.com/r/infertility/comments/hvptlj/wednesday_am_treatment_thread/fyvc7o9/",
+      "https://www.reddit.com/r/infertility/comments/i0s0mi/thursday_pm_treatment_thread/fzrjywg/",
+      "https://www.reddit.com/r/infertility/comments/i6p0dm/sunday_pm_treatment_thread/g0xipyj/",
+      "https://www.reddit.com/r/infertility/comments/j6n0yy/wednesday_am_treatment_thread/g83lz38/",
+      "https://www.reddit.com/r/InfertilityBabies/comments/of4fjp/622_birth_story_failed_39_week_elective_induction/"
+    ],
+    "stitched_post_count": 72,
+    "cycle_date_approx": "2020-07"
+  },
+  "patient_baseline": {
+    "age": null,
+    "bmi": null,
+    "amh_ng_ml": 2.78,
+    "afc_total": 64,
+    "afc_right": 36,
+    "afc_left": 28,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Severe male factor infertility (0.25M-6M/mL, 1% morphology)"],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "CD2 baseline ultrasound and stim start without prior OCP priming"
+    },
+    "starting_gonadotropin_total_iu": 375,
+    "total_stim_days": 10,
+    "antagonist_drug": null,
+    "antagonist_start_stim_day": null,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 10,
+      "trigger_category": "lupron_only",
+      "medications": [
+        { "drug": "Leuprolide Acetate (Lupron)", "dose": null, "unit": "injection" }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 2,
+      "medications": [],
+      "hormones": {},
+      "ultrasound": {
+        "measured_follicle_count": 64,
+        "small_unmeasured_note": "36 follicles on one ovary and 28 on the other at CD2 baseline"
+      },
+      "notes": "CD2 baseline ultrasound showing 64 antral follicles (AMH 2.78 ng/mL, no PCOS diagnosis)"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 3,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 375, "unit": "IU", "timing": "PM", "dose_change_note": "Starting Gonal-F 375 IU" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": 7,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 375, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "measured_follicle_count": 12,
+        "small_unmeasured_note": "12 follicles >11 mm"
+      },
+      "notes": "Stim day 5 ultrasound: 12 follicles >11 mm"
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": 9,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 375, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "measured_follicle_count": 15,
+        "small_unmeasured_note": "15 follicles >11 mm"
+      },
+      "notes": "Stim day 7 ultrasound: 15 follicles >11 mm"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": 12,
+      "medications": [
+        { "drug": "Leuprolide Acetate (Lupron)", "dose": null, "unit": "injection", "timing": "9:00 PM", "dose_change_note": "Lupron trigger at 9 PM" }
+      ],
+      "hormones": { "e2_pg_ml": 3700.0 },
+      "ultrasound": {
+        "measured_follicle_count": 25,
+        "small_unmeasured_note": "15 follicles >15 mm and 10 follicles 11-15 mm"
+      },
+      "notes": "Stim day 10 trigger scan: 15 follicles >15 mm + 10 follicles >11 mm (25 total), E2 ~3,700 pg/mL; triggered at 9 PM with Lupron"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 21,
+    "mature_mii": 21,
+    "maturity_rate_pct": 100.0,
+    "fertilized_2pn": 15,
+    "fertilization_rate_pct": 71.4,
+    "day3_embryos": null,
+    "blastocysts_total": 13,
+    "blastocyst_rate_pct": 86.7,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 1,
+    "notes": "21 retrieved -> 21 MII (100% maturity on Lupron trigger) -> 15 fertilized with ICSI -> 13 blastocysts (8 Day 5 + 5 Day 6, graded HBAA/XBAA/EBAA, untested). First FET on 2020-10-09 resulted in confirmed live birth on 2021-06-22 (healthy baby boy, 8 lb 5 oz, APGAR 9/9 at 39w2d)."
+  }
+}

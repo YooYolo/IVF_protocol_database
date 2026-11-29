@@ -1,0 +1,117 @@
+{
+  "case_id": "reddit_ellabella20000_c7",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "ellabella20000",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1u61bpl/day_12_follicle_sizes_not_sure_if_i_should/",
+      "https://www.reddit.com/r/IVF/comments/1uahgun/egg_maturity_increase_after_changing_trigger/",
+      "https://www.reddit.com/r/IVF/comments/1ufs14x/im_not_used_to_good_news_so_when_i_get_it_i_want/",
+      "https://www.reddit.com/r/IVF/comments/1vfrgk0/38_and_euploid_rate_was_71_skeptical/p1utccg/"
+    ],
+    "stitched_post_count": 105,
+    "cycle_date_approx": "2026-06"
+  },
+  "patient_baseline": {
+    "age": 42,
+    "bmi": null,
+    "amh_ng_ml": 2.1,
+    "afc_total": 11,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Male factor infertility (MFI / TESA)", "History of empty follicle syndrome on Gonal-F"],
+    "genetic_testing_plan": ["PGT-A"]
+  },
+  "protocol": {
+    "cycle_number": 7,
+    "protocol_type": "GnRH-Antagonist (Luteal Estrogen Primed + Menopur Only)",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": 15,
+      "break_days_before_stim": 0,
+      "details": "Estrogen priming from confirmed ovulation (CD11) until CD26 menses"
+    },
+    "starting_gonadotropin_total_iu": 412.5,
+    "total_stim_days": 14,
+    "antagonist_drug": "Orgalutran (Ganirelix)",
+    "antagonist_start_stim_day": 6,
+    "adjuncts": ["Ubiquinol", "NAC", "Omega-3", "Vitamin D"],
+    "trigger": {
+      "stim_day": 14,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        { "drug": "Decapeptyl (GnRH agonist)", "dose": null, "unit": "mg (2h before hCG)" },
+        { "drug": "Ovidrel (hCG)", "dose": null, "unit": "mcg" }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 2,
+      "medications": [],
+      "hormones": {},
+      "ultrasound": { "measured_follicle_count": 11 },
+      "notes": "CD2 baseline AFC = 11 (AMH 15 pmol/L = 2.1 ng/mL)"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 3,
+      "medications": [
+        { "drug": "Menopur", "dose": 412.5, "unit": "IU", "timing": "daily", "dose_change_note": "Menopur-only protocol steady throughout" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 8,
+      "medications": [
+        { "drug": "Menopur", "dose": 412.5, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Orgalutran", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "Mid-cycle scan showed 5 responding follicles"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": 12,
+      "medications": [
+        { "drug": "Menopur", "dose": 412.5, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Orgalutran", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "right_follicles_mm": [18.0, 17.0, 15.0, 15.0, 15.0],
+        "left_follicles_mm": [14.0, 13.0, 13.0],
+        "measured_follicle_count": 8
+      },
+      "notes": "3 additional stim days ordered prior to Wednesday staggered dual trigger"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 6,
+    "mature_mii": 6,
+    "maturity_rate_pct": 100.0,
+    "fertilized_2pn": 4,
+    "fertilization_rate_pct": 66.7,
+    "day3_embryos": null,
+    "blastocysts_total": 3,
+    "blastocyst_rate_pct": 75.0,
+    "euploid_blasts": 3,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "100% maturity (6/6 MII) after switching from Gonal-F+hCG (1-2 eggs) to Luteal Estrogen priming + Menopur 412.5 IU + staggered Dual Trigger (Decapeptyl 2h before hCG). Follow-up confirmed 5/6 euploids across back-to-back Cycles 6 & 7 (2 euploids in C6 + 3 euploids in C7 at age 42; pre-FET)."
+  }
+}

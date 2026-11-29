@@ -1,0 +1,246 @@
+{
+  "case_id": "reddit_Several_Dog189_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Several_Dog189",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1wcj4zb/what_was_your_baseline_afchow_many_eggs_were/p900bkv/",
+      "https://www.reddit.com/r/IVF/comments/1w99epm/lh_high_on_stim_day_6/p8tfg4r/",
+      "https://www.reddit.com/r/IVF/comments/1x7tdcx/protocol_change_for_better_follicle_recruitment/",
+      "https://www.reddit.com/r/IVF/comments/1x7w4i3/pgta_results/ph83qjp/",
+      "https://www.reddit.com/r/IVF/comments/1xi1mud/dual_trigger_with_high_estrogen/19rt92myf5ytc/"
+    ],
+    "stitched_post_count": 95,
+    "cycle_date_approx": "2026-09"
+  },
+  "patient_baseline": {
+    "age": 29.0,
+    "bmi": null,
+    "amh_ng_ml": 7.5,
+    "afc_total": 27,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "No known infertility",
+      "X-linked dynamic mutation carrier (PGT-M indication)"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A",
+      "PGT-M"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "No priming prior to stimulation."
+    },
+    "starting_gonadotropin_total_iu": 225.0,
+    "total_stim_days": 10,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 5,
+    "adjuncts": [
+      "ZyMot",
+      "Cabergoline (post-ER)",
+      "Metformin (post-ER)"
+    ],
+    "trigger": {
+      "stim_day": 10,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": null,
+          "unit": null
+        },
+        {
+          "drug": "hCG",
+          "dose": null,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 27,
+        "small_unmeasured_note": "Baseline AFC 27 (prior clinic baseline 2 months earlier was AFC 32); AMH ~7.0-7.5 ng/mL."
+      },
+      "notes": "Baseline monitoring on CD2 or CD3."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Starting dose"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Starting dose"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started 150 IU Follistim + 75 IU Menopur protocol."
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": null,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": "Started morning of SD5 due to early LH surge (28 mIU/mL)"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": 28.0,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          14.0,
+          14.0
+        ],
+        "measured_follicle_count": 2,
+        "small_unmeasured_note": "Plus a bunch of follicles around 10 mm after 4 nights of stims."
+      },
+      "notes": "After 4 nights of stims (SD5 AM), two leading follicles reached 14 mm with a cohort around 10 mm and LH rose to 28; started Ganirelix that morning, which suppressed LH below 10 at the next scan."
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": null,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Reduced dose on night before trigger"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": null,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 4700.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 17,
+        "small_unmeasured_note": "17 follicles >14 mm (at target size) plus 4 small follicles."
+      },
+      "notes": "Scan the day before trigger showed 17 follicles >14 mm plus 4 small ones; peak E2 was >4,700 pg/mL. Triggered the next evening (no stims on trigger night) with primarily Lupron + conservative hCG dual trigger; ER was 12 days inclusive of stim Day 1 and retrieval day."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 14,
+    "mature_mii": 12,
+    "maturity_rate_pct": 85.7,
+    "fertilized_2pn": 9,
+    "fertilization_rate_pct": 75.0,
+    "day3_embryos": null,
+    "blastocysts_total": 6,
+    "blastocyst_rate_pct": 66.7,
+    "euploid_blasts": 3,
+    "pgt_m_unaffected_euploid": 0,
+    "live_births": null,
+    "notes": "ICSI + ZyMot yielded 9 fertilized eggs -> 6 blastocysts (2 Day 5, 4 Day 6; 3 male, 3 female). Simultaneous PGT-A + PGT-M via CooperGenomics: 3/6 euploid, but all 3 euploids inherited the maternal X-linked mutation (carrier females) while all 3 PGT-M unaffected blasts were aneuploid, leaving 0 unaffected euploids. Planning a second ER before deciding on transfer."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": false,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": [
+      "daily_monitoring.serial_e2(found=1,min=2)"
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "case_id": "reddit_Daisy491_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/DOR",
+    "author_handle": "Daisy491",
+    "urls": [
+      "https://www.reddit.com/r/DOR/comments/1sah2gd/day_56_stims_feeling_discouraged/odvqum7/",
+      "https://www.reddit.com/r/DOR/comments/1sah2gd/day_56_stims_feeling_discouraged/oe3vibc/",
+      "https://www.reddit.com/r/DOR/comments/1sgrsv9/looking_for_stories_of_hope_rn/",
+      "https://www.reddit.com/r/DOR/comments/1so8j9o/no_blasts_from_3_fertilized_eggs_is_this_typical/",
+      "https://www.reddit.com/r/DOR/comments/1t4he95/regroup_with_dr_advice_after_2ers/"
+    ],
+    "stitched_post_count": 27,
+    "cycle_date_approx": "2026-04"
+  },
+  "patient_baseline": {
+    "age": 39.0,
+    "bmi": null,
+    "amh_ng_ml": 0.8,
+    "afc_total": 9,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Natural start; baseline FSH range 10-16 IU/L, historical AFC range 6-11 (cycle baseline AFC 9)."
+    },
+    "starting_gonadotropin_total_iu": 450.0,
+    "total_stim_days": 9,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 5,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 9,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "hCG",
+          "dose": 5000,
+          "unit": "IU"
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": null,
+          "unit": null
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI",
+    "dosing_pattern": "step_up"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 9,
+        "small_unmeasured_note": null
+      },
+      "notes": "Baseline AFC 9; historical baseline FSH 10-16 IU/L."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Increased from 150 IU to 225 IU"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Started antagonist"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 3,
+        "small_unmeasured_note": null
+      },
+      "notes": "3 growing follicles on Day 5/6 scan (down from baseline AFC 9)."
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 589.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          20.0,
+          13.0,
+          12.0
+        ],
+        "measured_follicle_count": 3,
+        "small_unmeasured_note": null
+      },
+      "notes": "Trigger day scan: follicles 20mm, 13mm, 12mm; E2 589 pg/mL."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 3,
+    "mature_mii": 2,
+    "maturity_rate_pct": 66.7,
+    "fertilized_2pn": 1,
+    "fertilization_rate_pct": 50.0,
+    "day3_embryos": null,
+    "blastocysts_total": 0,
+    "blastocyst_rate_pct": 0.0,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "3 eggs retrieved: 2 mature MII at retrieval (1 fertilized normally 2PN and arrested before blastocyst) plus 1 immature oocyte that matured overnight via IVM and fertilized abnormally (3PN); 0 blastocysts, 0 usable embryos."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": false,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": [
+      "daily_monitoring.serial_e2(found=1,min=2)"
+    ]
+  }
+}

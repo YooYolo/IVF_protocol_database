@@ -1,0 +1,153 @@
+{
+  "case_id": "reddit_Consistent_Dark3399_c3",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Consistent_Dark3399",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1vwh8tg/starting_cycle_3_age_38_amh_87_1_embryo_no_blasts/",
+      "https://www.reddit.com/r/IVF/comments/1wh23lg/my_ivf_journey_from_repeated_fertilization/"
+    ],
+    "stitched_post_count": 3,
+    "cycle_date_approx": "2026-09"
+  },
+  "patient_baseline": {
+    "age": 39,
+    "bmi": null,
+    "amh_ng_ml": 0.87,
+    "afc_total": 13,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Recurrent pregnancy loss (2 miscarriages + 1 ectopic)", "Diminished ovarian reserve", "Suspected LH deficiency"],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 3,
+    "protocol_type": "GnRH-Antagonist + Clomid (Estrace + Low-Dose hCG Primed)",
+    "priming": {
+      "type": "Luteal Estradiol + Low-Dose hCG",
+      "duration_days": 14,
+      "break_days_before_stim": null,
+      "details": "2 weeks priming with Estrace and low-dose hCG"
+    },
+    "starting_gonadotropin_total_iu": 450,
+    "total_stim_days": 12,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 6,
+    "adjuncts": ["Clomid 100 mg (Days 1-6)"],
+    "trigger": {
+      "stim_day": 12,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        { "drug": "Leuprolide Acetate (Lupron)", "dose": 80, "unit": "units" },
+        { "drug": "Novarel (hCG)", "dose": 2500, "unit": "IU" }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {},
+      "ultrasound": { "measured_follicle_count": 13 },
+      "notes": "Baseline AFC = 13"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Menopur", "dose": 450, "unit": "IU", "timing": "PM", "dose_change_note": "Steady 450 IU PM" },
+        { "drug": "Clomid", "dose": 100, "unit": "mg", "timing": "daily", "dose_change_note": "Days 1-6" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Menopur", "dose": 450, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Clomid", "dose": 100, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 79.0 },
+      "ultrasound": {
+        "measured_follicle_count": 0,
+        "small_unmeasured_note": "0 follicles >10 mm on Stim Day 5"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Menopur", "dose": 450, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Clomid", "dose": 100, "unit": "mg", "timing": "daily", "dose_change_note": "Final day of Clomid" },
+        { "drug": "Ganirelix", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": "Started Day 6" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Menopur", "dose": 450, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Ganirelix", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 212.0 },
+      "ultrasound": {
+        "combined_follicles_mm": [10.0, 10.0],
+        "measured_follicle_count": 2
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Menopur", "dose": 450, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Ganirelix", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": { "measured_follicle_count": 9 },
+      "notes": null
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Leuprolide Acetate (Lupron)", "dose": 80, "unit": "units", "timing": "PM", "dose_change_note": "Dual trigger" },
+        { "drug": "Novarel (hCG)", "dose": 2500, "unit": "IU", "timing": "PM", "dose_change_note": "Dual trigger" }
+      ],
+      "hormones": { "e2_pg_ml": 2582.0 },
+      "ultrasound": {
+        "combined_follicles_mm": [23.0, 21.0, 19.0],
+        "measured_follicle_count": 15,
+        "small_unmeasured_note": "15 measurable follicles including several in 19-23 mm range"
+      },
+      "notes": null
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 6,
+    "mature_mii": 6,
+    "maturity_rate_pct": 100.0,
+    "fertilized_2pn": 6,
+    "fertilization_rate_pct": 100.0,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "After 0-1 fertilized across Cycles 1 & 2 (Follistim + Ovidrel hCG-only), switching to Estrace+LDHCG priming + Menopur 450 + Clomid + Dual Trigger yielded 6/6 MII (100%) and 6/6 fertilized (5 zygotes frozen)."
+  }
+}

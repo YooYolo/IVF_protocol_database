@@ -1,0 +1,163 @@
+{
+  "case_id": "forum_babycenter_Bean4Teacher_c2",
+  "source": {
+    "platform": "forum",
+    "subforum": "BabyCenter IVF",
+    "author_handle": "Bean4Teacher",
+    "urls": [
+      "https://community.babycenter.com/post/a49256407/ivf_levelscounts_throughout_cycle"
+    ],
+    "stitched_post_count": 1,
+    "cycle_date_approx": "2014"
+  },
+  "patient_baseline": {
+    "age": null,
+    "bmi": null,
+    "amh_ng_ml": 0.83,
+    "afc_total": 19,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Adenomyosis (resected June 2013)", "Suspected endometriosis"],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 2,
+    "protocol_type": "Microdose Lupron Flare",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": null
+    },
+    "starting_gonadotropin_total_iu": 450,
+    "total_stim_days": 14,
+    "antagonist_drug": "Microdose Lupron (20u BID)",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 14,
+      "trigger_category": "hcg_only",
+      "medications": [{ "drug": "hCG", "dose": null, "unit": "IU" }],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": 3,
+      "medications": [
+        { "drug": "Microdose Lupron", "dose": 20, "unit": "units", "timing": "AM+PM", "dose_change_note": "Start flare" },
+        { "drug": "Gonal-F", "dose": 375, "unit": "IU", "timing": "225 AM + 150 PM", "dose_change_note": "Start" },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": "1 vial PM" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": 6,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 525, "unit": "IU", "timing": "225 AM + 300 PM", "dose_change_note": "PM increased from 150 to 300" },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 92.0 },
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": 7,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 525, "unit": "IU", "timing": "300 AM + 225 PM", "dose_change_note": "Shifted split to 300 AM / 225 PM" },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 8,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 525, "unit": "IU", "timing": "AM+PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 224.0 },
+      "ultrasound": {
+        "measured_follicle_count": 16,
+        "small_unmeasured_note": "16 measured follicles ranging 5.4 - 7.7 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 10,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 525, "unit": "IU", "timing": "AM+PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 528.0 },
+      "ultrasound": {
+        "endometrium_mm": 6.6,
+        "measured_follicle_count": 15,
+        "small_unmeasured_note": "15 measured follicles ranging 6.4 - 14.0 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": 12,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 525, "unit": "IU", "timing": "AM+PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 1383.0 },
+      "ultrasound": {
+        "endometrium_mm": 9.7,
+        "measured_follicle_count": 24,
+        "small_unmeasured_note": "24 measured follicles ranging 7.4 - 15.8 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": 14,
+      "medications": [],
+      "hormones": { "e2_pg_ml": 2710.0 },
+      "ultrasound": {
+        "endometrium_mm": 11.3,
+        "measured_follicle_count": 22,
+        "small_unmeasured_note": "22 measured follicles ranging 10.6 - 19.0 mm"
+      },
+      "notes": "Triggered at 8pm"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 22,
+    "mature_mii": 14,
+    "maturity_rate_pct": 63.6,
+    "fertilized_2pn": 13,
+    "fertilization_rate_pct": 92.9,
+    "day3_embryos": null,
+    "blastocysts_total": 1,
+    "blastocyst_rate_pct": 7.7,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "Transferred 1 blast + 2 morulae fresh on Day 5 (0 frozen); ended in negative beta (0 live births)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 4,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": ["patient_baseline.age"]
+  }
+}

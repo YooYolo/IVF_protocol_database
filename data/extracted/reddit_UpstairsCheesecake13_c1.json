@@ -1,0 +1,617 @@
+{
+  "case_id": "reddit_UpstairsCheesecake13_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "UpstairsCheesecake13",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1v1q5mf/low_blast_conversion_after_3_cycles_at_33_help/",
+      "https://www.reddit.com/r/IVF/comments/1v1q5mf/low_blast_conversion_after_3_cycles_at_33_help/oypd8r7/",
+      "https://www.reddit.com/r/IVF/comments/1v2uimd/3_ers_each_with_a_devastating_result/oz4rskg/"
+    ],
+    "stitched_post_count": 13,
+    "cycle_date_approx": "2026-03"
+  },
+  "patient_baseline": {
+    "age": 33.0,
+    "bmi": null,
+    "amh_ng_ml": 2.18,
+    "afc_total": 13,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 60.8,
+    "baseline_fsh_iu_l": 10.2,
+    "baseline_lh_miu_ml": 2.6,
+    "diagnoses": [
+      "Unexplained infertility (intrinsic oocyte competence suspected)"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "PPOS",
+    "priming": {
+      "type": "OCP",
+      "duration_days": 15,
+      "break_days_before_stim": 3,
+      "details": "Isibloom OCP priming 15 days (2/15-3/01), baseline 3/02 (AFC 13, E2 <25, P4 0.17; unprimed workup AFC 25, AMH 2.18 [prior 0.98]), stims started 3/05"
+    },
+    "starting_gonadotropin_total_iu": 275.0,
+    "total_stim_days": 10,
+    "antagonist_drug": "Provera",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "lupron_only",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": null,
+          "unit": "injection"
+        }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 25.0,
+        "p4_ng_ml": 0.17,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 13,
+        "small_unmeasured_note": "Post-Isibloom baseline AFC 13 (unprimed CD3 workup AFC 25, E2 60.8, FSH 10.2, LH 2.6)"
+      },
+      "notes": "03/02/2026 pre-medication baseline: E2 <25, P4 0.17, AFC 13"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 125.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Days 1-5: 125 IU"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Days 1-5: 150 IU"
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "10 mg daily"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "03/05/2026 medication start: Provera 10 mg + Gonal-F 125 IU + Menopur 150 IU"
+    },
+    {
+      "stim_day": 2,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 125.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 3,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 125.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 125.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 125.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Increased Gonal-F 125 -> 225 IU that evening"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Increased Menopur 150 -> 225 IU that evening"
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 270.2,
+        "p4_ng_ml": 0.26,
+        "lh_miu_ml": 0.8,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 6.73,
+        "endometrium_pattern": "trilaminar",
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          11.6,
+          11.4,
+          11.3
+        ],
+        "measured_follicle_count": 3,
+        "small_unmeasured_note": null
+      },
+      "notes": "03/10/2026 Day 6 monitoring: 3 follicles (11.6, 11.4, 11.3 mm), E2 270.2, LH 0.8, P4 0.26; stepped up to 225 Gonal-F + 225 Menopur"
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 638.6,
+        "p4_ng_ml": 0.42,
+        "lh_miu_ml": 0.8,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 8.73,
+        "endometrium_pattern": "trilaminar",
+        "right_follicles_mm": [
+          14.1,
+          14.0,
+          10.1
+        ],
+        "left_follicles_mm": [
+          14.5,
+          8.9
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "Plus 4 smaller on Right and 1 smaller on Left"
+      },
+      "notes": "03/12/2026 Day 8 monitoring: E2 638.6, LH 0.8, P4 0.42"
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1237.8,
+        "p4_ng_ml": 0.64,
+        "lh_miu_ml": 5.5,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 8.21,
+        "endometrium_pattern": "trilaminar",
+        "right_follicles_mm": [
+          20.7,
+          18.8,
+          15.2,
+          12.5,
+          11.8
+        ],
+        "left_follicles_mm": [
+          23.2,
+          12.1,
+          10.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": null
+      },
+      "notes": "03/14/2026 Day 10 monitoring: E2 1237.8, LH 5.5, P4 0.64"
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": null,
+          "unit": "injection",
+          "timing": "7:30 PM",
+          "dose_change_note": "Lupron trigger at 7:30 PM"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1467.8,
+        "p4_ng_ml": 0.54,
+        "lh_miu_ml": 0.4,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 13.29,
+        "endometrium_pattern": "trilaminar",
+        "right_follicles_mm": [
+          22.4,
+          21.9,
+          14.3,
+          13.7,
+          12.8,
+          11.8,
+          10.6
+        ],
+        "left_follicles_mm": [
+          24.7,
+          14.6,
+          14.2
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 10,
+        "small_unmeasured_note": null
+      },
+      "notes": "03/15/2026 Day 11 trigger day: E2 1467.8, LH 0.4, P4 0.54; triggered with Lupron at 7:30 PM"
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": 5.97,
+        "lh_miu_ml": 21.9,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "03/16/2026 post-trigger check: LH 21.9, P4 5.97 (trigger effective); ER 03/17 at 7:30 AM"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 7,
+    "mature_mii": 5,
+    "maturity_rate_pct": 71.4,
+    "fertilized_2pn": 3,
+    "fertilization_rate_pct": 60.0,
+    "day3_embryos": null,
+    "blastocysts_total": 1,
+    "blastocyst_rate_pct": 33.3,
+    "euploid_blasts": 1,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Cycle 1 (ER 2026-03-17): 7 retrieved -> 5 mature (71.4%) -> 3 fertilized via ICSI -> 1 blastocyst -> 1 PGT-A euploid embryo banked (not yet transferred while banking)."
+  }
+}

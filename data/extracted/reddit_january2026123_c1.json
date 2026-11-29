@@ -1,0 +1,454 @@
+{
+  "case_id": "reddit_january2026123_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "january2026123",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1tww1k0/one_ovary/",
+      "https://www.reddit.com/r/IVF/comments/1uzg9bh/too_soon_to_start_cetrotide_again/",
+      "https://www.reddit.com/r/IVF/comments/1v3vth3/not_many_follicles/",
+      "https://www.reddit.com/r/IVF/comments/1v5jy48/progesterone_level_leading_up_to_er/",
+      "https://www.reddit.com/r/IVF/comments/1v669ha/anyone_having_an_egg_retrieval_on_monday_or/ozoqu64/",
+      "https://www.reddit.com/r/IVF/comments/1vyimnr/what_were_your_double_trigger_doses_and_ultimate/p5xbjea/",
+      "https://www.reddit.com/r/IVF/comments/1xtukvt/first_fet_failed_second_took/"
+    ],
+    "stitched_post_count": 137,
+    "cycle_date_approx": "2026-07"
+  },
+  "patient_baseline": {
+    "age": 37.0,
+    "bmi": null,
+    "amh_ng_ml": 0.4,
+    "afc_total": 3,
+    "afc_right": 0,
+    "afc_left": 3,
+    "baseline_e2_pg_ml": 65.0,
+    "baseline_fsh_iu_l": 7.0,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve (DOR)",
+      "Unilateral oophorectomy (right ovary surgically absent)",
+      "Tubal ligation",
+      "Male factor (vasectomy; TESE/TESA sperm)"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist (Estrogen + Progesterone + Cetrotide Luteolysis Primed)",
+    "priming": {
+      "type": "Luteal Estradiol + Progesterone + Cetrotide",
+      "duration_days": 31,
+      "break_days_before_stim": 1,
+      "details": "Estradiol 2 mg TID (06/10-07/10), Progesterone 200 mg BID (06/28-07/09), Cetrotide 0.25 mg daily x3 days (07/08-07/10), 1 day no injections before starting stims on 07/11"
+    },
+    "starting_gonadotropin_total_iu": 450.0,
+    "total_stim_days": 14,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": 10,
+    "adjuncts": [
+      "TESA/TESE sperm"
+    ],
+    "trigger": {
+      "stim_day": 15,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Novarel (hCG)",
+          "dose": 2500,
+          "unit": "IU"
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 40,
+          "unit": "units (2.0 mg)"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 3,
+        "small_unmeasured_note": "Mid-luteal scan 07/07: 3 follicles on left ovary, all <8 mm (right ovary absent)"
+      },
+      "notes": "Baseline/mid-luteal ultrasound 07/07 before 3-day Cetrotide lead-in"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Started 07/11"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Started 07/11"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started gonadotropins on 07/11"
+    },
+    {
+      "stim_day": 3,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 133.0,
+        "p4_ng_ml": 0.5,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 12,
+        "small_unmeasured_note": "12 follicles on left ovary, all <8 mm"
+      },
+      "notes": "Monday 07/13 scan"
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Increased Menopur 150 -> 225 IU on 07/15 due to flat E2"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 131.0,
+        "p4_ng_ml": 0.5,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 10,
+        "small_unmeasured_note": "10 follicles on left ovary, all <8 mm"
+      },
+      "notes": "Wednesday 07/15 scan"
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 257.0,
+        "p4_ng_ml": 0.4,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [
+          9.0,
+          9.0,
+          8.5,
+          8.5,
+          8.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "+ 7 left follicles <8 mm (12 total on left ovary)"
+      },
+      "notes": "Friday 07/17 scan"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": "Restarted Cetrotide Monday 07/20 AM"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started antagonist Monday 07/20"
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [
+          16.0,
+          16.0,
+          16.0,
+          15.5,
+          15.0,
+          15.0,
+          9.5,
+          9.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": "+ 4 left follicles <8 mm (12 total on left ovary)"
+      },
+      "notes": "Wednesday 07/22 scan"
+    },
+    {
+      "stim_day": 14,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": 1.1,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [
+          22.0,
+          20.0,
+          19.0,
+          18.5,
+          18.0,
+          17.0,
+          17.0,
+          13.0,
+          11.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 9,
+        "small_unmeasured_note": "+ 3 left follicles <8 mm (12 total on left ovary)"
+      },
+      "notes": "Friday 07/24 scan prior to Saturday 07/25 dual trigger (ER Monday 07/27)"
+    },
+    {
+      "stim_day": 15,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Novarel (hCG)",
+          "dose": 2500.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Dual trigger"
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 40.0,
+          "unit": "units",
+          "timing": "PM",
+          "dose_change_note": "Dual trigger (1 mg/0.2 mL kit -> 2 mg)"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Triggered Saturday 07/25 for Monday 07/27 retrieval"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 9,
+    "mature_mii": 7,
+    "maturity_rate_pct": 77.8,
+    "fertilized_2pn": 5,
+    "fertilization_rate_pct": 71.4,
+    "day3_embryos": null,
+    "blastocysts_total": 5,
+    "blastocyst_rate_pct": 100.0,
+    "euploid_blasts": 3,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Single left ovary: 9 retrieved, 7 mature MII, 5 fertilized normally via ICSI w/ TESE sperm (+1 abnormal), all 5 reached blastocyst (D5 ExBL FG, D6 ExBL GF, D6 HBL FF, D6 ExBL FP, D7 ExBL FP) -> 3 PGT-A euploid (2 girls, 1 boy). First FET on 2026-10-22 failed (negative beta); 2 euploids remain frozen."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 5,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

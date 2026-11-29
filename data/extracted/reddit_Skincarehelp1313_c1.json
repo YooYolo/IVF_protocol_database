@@ -1,0 +1,125 @@
+{
+  "case_id": "reddit_Skincarehelp1313_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Skincarehelp1313",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1rq9h2c/cycle_1_egg_freezing_result_8_eggs_retrieved_7/"
+    ],
+    "stitched_post_count": 1,
+    "cycle_date_approx": "2026"
+  },
+  "patient_baseline": {
+    "age": 34,
+    "bmi": null,
+    "amh_ng_ml": 3.27,
+    "afc_total": 24,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 26.0,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Elective fertility preservation", "Menstrual migraines"],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "PPOS / Progestin-Primed",
+    "priming": {
+      "type": "Progestin-only pill (Slynd)",
+      "duration_days": null,
+      "break_days_before_stim": 0,
+      "details": "Continuous drospirenone (Slynd) prior to suppression check"
+    },
+    "starting_gonadotropin_total_iu": 150,
+    "total_stim_days": 7,
+    "antagonist_drug": "Progesterone priming",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": ["Prednisone taper"],
+    "trigger": {
+      "stim_day": 7,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        { "drug": "Leuprolide Acetate (Lupron)", "dose": null, "unit": "units" },
+        { "drug": "hCG", "dose": null, "unit": "IU" }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": { "e2_pg_ml": 26.0, "p4_ng_ml": 0.36 },
+      "ultrasound": {
+        "measured_follicle_count": 24,
+        "small_unmeasured_note": "~24 follicles around 6-7 mm at suppression check"
+      },
+      "notes": "Baseline suppression check"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": "Low start, later stepped up 75 -> 150 -> 300" },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": "Ramped up" }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "combined_follicles_mm": [15.0, 14.0],
+        "measured_follicle_count": 2,
+        "small_unmeasured_note": "Early dominant follicles already at 14-15 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": "Ramped to 300 IU" }
+      ],
+      "hormones": { "e2_pg_ml": 455.0 },
+      "ultrasound": {
+        "combined_follicles_mm": [20.0, 18.0, 16.0, 15.5, 15.0, 11.0, 10.5, 10.0],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": "Many smaller follicles lagging at 10-11 mm"
+      },
+      "notes": "Triggered on Stim Day 7 due to runaway 18-20 mm leads"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 8,
+    "mature_mii": 7,
+    "maturity_rate_pct": 87.5,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "notes": "Egg freezing cycle: 87.5% maturity (7/8) via Dual Trigger, but early lead escape capped yield from 24 AFC."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

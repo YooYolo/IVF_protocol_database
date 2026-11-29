@@ -1,0 +1,126 @@
+{
+  "case_id": "reddit_itssunnie_c2",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "itssunnie",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1qj3nxl/i_was_put_on_luteal_phase_ivf_for_no_reason_same/"
+    ],
+    "stitched_post_count": 4,
+    "cycle_date_approx": "2026-01"
+  },
+  "patient_baseline": {
+    "age": 36,
+    "bmi": null,
+    "amh_ng_ml": 3.2,
+    "afc_total": 16,
+    "afc_right": 8,
+    "afc_left": 8,
+    "baseline_e2_pg_ml": 142.5,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": 2.89,
+    "diagnoses": [],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 2,
+    "protocol_type": "PPOS (Random Luteal Start + Estrace Priming)",
+    "priming": {
+      "type": "Luteal Estradiol (Luteal Start)",
+      "duration_days": null,
+      "break_days_before_stim": 0,
+      "details": "Oral Estrace 2 mg BID; started stims directly in luteal phase (baseline P4 16.4 ng/mL)"
+    },
+    "starting_gonadotropin_total_iu": 275,
+    "total_stim_days": 10,
+    "antagonist_drug": "Provera",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": ["Low-dose hCG (10 IU)"],
+    "trigger": {
+      "stim_day": 10,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        { "drug": "Leuprolide Acetate (Lupron)", "dose": null, "unit": "units" },
+        { "drug": "Pregnyl (hCG)", "dose": null, "unit": "IU" }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": { "e2_pg_ml": 142.5, "p4_ng_ml": 16.4, "lh_miu_ml": 2.89 },
+      "ultrasound": { "measured_follicle_count": 16, "small_unmeasured_note": "L: 8-9 (<=10mm), R: 7-8 (<=10mm)" },
+      "notes": "Luteal phase start without menses (baseline P4 16.4 ng/mL)"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 275, "unit": "IU", "timing": "daily", "dose_change_note": "Start 275 IU" },
+        { "drug": "Low-dose hCG", "dose": 10, "unit": "IU", "timing": "daily", "dose_change_note": "LH activity" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "daily", "dose_change_note": "Stepped up to 300 IU" },
+        { "drug": "Low-dose hCG", "dose": 10, "unit": "IU", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 488.0 },
+      "ultrasound": {
+        "right_follicles_mm": [12.0, 12.0, 12.0, 12.0, 12.0, 12.0],
+        "left_follicles_mm": [12.0, 12.0, 12.0],
+        "measured_follicle_count": 9,
+        "small_unmeasured_note": "L: 7 <=10mm; R: 4 <=10mm"
+      },
+      "notes": "Mid-stimulation scan (size bin midpoints)"
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Low-dose hCG", "dose": 10, "unit": "IU", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 1174.0 },
+      "ultrasound": {},
+      "notes": "Late stimulation E2"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": { "e2_pg_ml": 2071.0, "p4_ng_ml": 6.44 },
+      "ultrasound": {
+        "right_follicles_mm": [20.5, 16.5, 16.5, 16.5, 14.5, 14.5, 12.0, 12.0, 12.0],
+        "left_follicles_mm": [20.5, 18.5, 14.5, 14.5, 12.0, 12.0],
+        "measured_follicle_count": 15,
+        "small_unmeasured_note": "L: 4 <=10mm; R: 5 <=10mm"
+      },
+      "notes": "Trigger day E2 1792 pg/mL; Post-trigger LH 87.1 mIU/mL, b-hCG 129 mIU/mL"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 9,
+    "mature_mii": 7,
+    "maturity_rate_pct": 77.8,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Luteal-phase start yielded half the oocytes (9 vs 16 in Cycle 1 follicular start) despite higher Gonal-F (275->300 IU), with 77.8% maturity via Dual Trigger."
+  }
+}

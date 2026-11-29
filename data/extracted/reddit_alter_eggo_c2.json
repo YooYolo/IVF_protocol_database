@@ -1,0 +1,511 @@
+{
+  "case_id": "reddit_alter_eggo_c2",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/eggfreezing",
+    "author_handle": "alter--eggo",
+    "urls": [
+      "https://www.reddit.com/r/eggfreezing/comments/1luve6r/less_than_50_of_eggs_mature_gutted_what_should_i/",
+      "https://www.reddit.com/r/eggfreezing/comments/1lfyluo/why_dont_they_monitor_blood_work_in_the_uk/mzlup04/",
+      "https://www.reddit.com/r/eggfreezing/comments/1o1olt0/how_many_eggs_is_a_good_amount/nii3tpo/"
+    ],
+    "stitched_post_count": 19,
+    "cycle_date_approx": "2025-07"
+  },
+  "patient_baseline": {
+    "age": 36.0,
+    "bmi": null,
+    "amh_ng_ml": 4.75,
+    "afc_total": 21,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": 6.9,
+    "baseline_lh_miu_ml": 4.4,
+    "diagnoses": [
+      "Elective egg freezing"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 2,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Natural start on CD2 baseline scan (16 follicles <12 mm); Dec 2024 workup AMH 33.9 pmol/L (4.75 ng/mL), AFC 21, FSH 6.9 IU/L"
+    },
+    "starting_gonadotropin_total_iu": 300.0,
+    "total_stim_days": 11,
+    "antagonist_drug": "Fyremadel (Ganirelix)",
+    "antagonist_start_stim_day": 4,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "lupron_only",
+      "medications": [
+        {
+          "drug": "Buserelin (GnRH agonist)",
+          "dose": 1.0,
+          "unit": "mL"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 2,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": 4.4,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 16,
+        "small_unmeasured_note": "16 follicles (all <12 mm) at CD2 baseline scan"
+      },
+      "notes": "CD2 baseline scan: 16 follicles <12 mm, LH 4.4 IU/L (Dec 2024 workup: AMH 33.9 pmol/L = 4.75 ng/mL, AFC 21, FSH 6.9 IU/L)"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 2,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Started CD2-CD4 at 300 IU"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Gonal-F 300 IU on CD2"
+    },
+    {
+      "stim_day": 2,
+      "cycle_day": 3,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 3,
+      "cycle_day": 4,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": 5,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 250.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Switched from Gonal-F 300 IU to Pergoveris 250 IU (stepped down 300 -> 250 IU)"
+        },
+        {
+          "drug": "Fyremadel (Ganirelix)",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "Started CD5 (250 mcg)"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 17,
+        "small_unmeasured_note": "17 follicles (all <12 mm)"
+      },
+      "notes": "CD5 scan: 17 follicles (all <12 mm), no bloods; switched to Pergoveris 250 IU + Fyremadel 250 mcg"
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": 6,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 250.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Fyremadel (Ganirelix)",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 7,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Stepped down 250 -> 225 IU"
+        },
+        {
+          "drug": "Fyremadel (Ganirelix)",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1048.8,
+        "p4_ng_ml": null,
+        "lh_miu_ml": 3.3,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          13.0
+        ],
+        "measured_follicle_count": 23,
+        "small_unmeasured_note": "23 follicles total: 1x 13 mm and 21 <12 mm"
+      },
+      "notes": "CD7 scan & labs: 23 follicles (1x13 mm, 21 <12 mm); original E2 ~3850 pmol/L (~1050 pg/mL; exact /3.671 = 1048.8 pg/mL), LH 3.3"
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": 8,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 200.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Stepped down 225 -> 200 IU"
+        },
+        {
+          "drug": "Fyremadel (Ganirelix)",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 9,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 175.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Stepped down 200 -> 175 IU"
+        },
+        {
+          "drug": "Fyremadel (Ganirelix)",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          18.0,
+          17.0,
+          17.0,
+          17.0,
+          15.0,
+          13.0,
+          12.0,
+          12.0,
+          12.0,
+          12.0
+        ],
+        "measured_follicle_count": 29,
+        "small_unmeasured_note": "29 follicles total: 10 >=12 mm + 19 <12 mm"
+      },
+      "notes": "CD9 scan: 29 follicles (1x18, 3x17, 1x15, 1x13, 4x12, 19 <12 mm), no bloods"
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": 10,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 175.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Fyremadel (Ganirelix)",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "Increased Ganirelix to 500 mcg (0.5 mg) on CD10-CD12"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": 11,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 175.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Fyremadel (Ganirelix)",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 3884.5,
+        "p4_ng_ml": 1.19,
+        "lh_miu_ml": 2.0,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 27,
+        "small_unmeasured_note": "27 follicles (individual sizes not recorded)"
+      },
+      "notes": "CD11 scan & labs: 27 follicles; original E2 14260 pmol/L (~3880 pg/mL; exact /3.671 = 3884.5 pg/mL), LH 2.0, UK P4 3.8 nmol/L (1.19 ng/mL)"
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": 12,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 175.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Fyremadel (Ganirelix)",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Buserelin (GnRH agonist)",
+          "dose": 1.0,
+          "unit": "mL",
+          "timing": "PM",
+          "dose_change_note": "Trigger shot on CD12"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "CD12: Final Pergoveris 175 IU + Fyremadel 500 mcg and Buserelin 1 mL trigger"
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": 13,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": 13.14,
+        "lh_miu_ml": 29.7,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "CD13 post-trigger bloods: LH 29.7 IU/L, UK P4 41.8 nmol/L (13.14 ng/mL)"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 21,
+    "mature_mii": 10,
+    "maturity_rate_pct": 47.6,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Elective egg freezing Cycle 2 (Evewell London): 21 eggs retrieved, 10 mature (MII) frozen (47.6% maturity; uneven follicle growth between right and left ovaries). Post-ER OHSS prophylaxis with Clexane, Fyremadel, and Cabergoline."
+  }
+}

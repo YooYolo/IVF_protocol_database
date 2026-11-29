@@ -1,0 +1,389 @@
+{
+  "case_id": "reddit_Snzvn_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Snzvn",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1swfb0c/day_12_scans_high_e2_good_follicles/",
+      "https://www.reddit.com/r/IVFpositivity/comments/1xl9m9f/success_at_39_first_er_and_fet_currently_23w/"
+    ],
+    "stitched_post_count": 33,
+    "cycle_date_approx": "2026-04"
+  },
+  "patient_baseline": {
+    "age": 39.0,
+    "bmi": null,
+    "amh_ng_ml": 5.13,
+    "afc_total": 23,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Advanced maternal age (39)",
+      "Subseptate uterus",
+      "Subserosal uterine fibroid"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": null,
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": null
+    },
+    "starting_gonadotropin_total_iu": 175.0,
+    "total_stim_days": 12,
+    "antagonist_drug": "Orgalutran (Ganirelix)",
+    "antagonist_start_stim_day": 5,
+    "adjuncts": [
+      "Letrozole 7.5 mg started Stim Day 9 to lower high E2 / OHSS risk"
+    ],
+    "trigger": {
+      "stim_day": 12,
+      "trigger_category": null,
+      "medications": [],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 175.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Started Gonal-F 175 IU"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started stimulation with Gonal-F 175 IU (Australia; AMH 36.6 pmol/L = 5.13 ng/mL measured at age 38)."
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 175.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 445.9,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Day 4 E2 reported as 1637 pmol/L (445.9 pg/mL)."
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 175.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Orgalutran",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Started antagonist Day 5"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 599.3,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 13,
+        "small_unmeasured_note": "13 follicles <=10mm (8 right, 5 left) plus 8 smaller follicles"
+      },
+      "notes": "Day 5 E2 reported as 2200 pmol/L (599.3 pg/mL)."
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 175.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Orgalutran",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1323.6,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 16,
+        "small_unmeasured_note": "16 follicles measuring 11-16mm, with some 16-17mm"
+      },
+      "notes": "Day 7 E2 reported as 4859 pmol/L (1323.6 pg/mL)."
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 125.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Reduced from 175 IU to 125 IU due to high E2"
+        },
+        {
+          "drug": "Orgalutran",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 7.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Started Letrozole 7.5 mg to suppress E2 / OHSS risk"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 2939.3,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          21.0,
+          18.0,
+          16.0,
+          16.0,
+          15.0,
+          14.0
+        ],
+        "measured_follicle_count": 6,
+        "small_unmeasured_note": "Plus a few smaller follicles"
+      },
+      "notes": "Day 9 E2 peaked at 10790 pmol/L (2939.3 pg/mL); started Letrozole 7.5 mg and reduced Gonal-F to 125 IU."
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 100.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Further reduced from 125 IU to 100 IU"
+        },
+        {
+          "drug": "Orgalutran",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 7.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1493.1,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          17.0,
+          17.0,
+          17.0,
+          16.0,
+          16.0,
+          16.0,
+          14.0,
+          14.0,
+          14.0,
+          12.0,
+          12.0,
+          10.0,
+          10.0
+        ],
+        "left_follicles_mm": [
+          16.0,
+          14.0,
+          12.0,
+          12.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 17,
+        "small_unmeasured_note": "24 total follicles: Right 4 <10mm (18 total right); Left 2 <10mm (6 total left)"
+      },
+      "notes": "Day 10 E2 dropped to 5481 pmol/L (1493.1 pg/mL) on Letrozole + step-down."
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": 12,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 100.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Orgalutran",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 7.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1008.2,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          18.0,
+          17.0,
+          17.0,
+          16.0,
+          16.0,
+          15.0,
+          14.0,
+          14.0,
+          12.0,
+          12.0,
+          12.0,
+          12.0,
+          12.0,
+          12.0,
+          10.0
+        ],
+        "left_follicles_mm": [
+          19.0,
+          16.0,
+          12.0,
+          10.0,
+          10.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 20,
+        "small_unmeasured_note": "Right: additional <10mm follicles; Left: 3 <10mm follicles"
+      },
+      "notes": "Day 12 E2 3701 pmol/L (1008.2 pg/mL). Egg retrieval scheduled on CD14."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 27,
+    "mature_mii": null,
+    "maturity_rate_pct": null,
+    "fertilized_2pn": 18,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": 13,
+    "blastocyst_rate_pct": 72.2,
+    "euploid_blasts": 8,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "27 eggs retrieved; 22 fertilized total (18 normal 2PN fertilization, 4 partial fertilization). 13 blastocysts frozen; 9 biopsied for PGT-A yielding 8 euploid (12 usable frozen total = 8 PGT-A euploid + 4 untested). First FET resulted in an ongoing singleton clinical pregnancy at 23 weeks gestation."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 5,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

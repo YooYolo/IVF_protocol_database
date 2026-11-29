@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ivf-protocol-db.local/schema/cycle_schema.json",
+  "title": "LongitudinalIVFCycle",
+  "description": "Granular longitudinal IVF controlled ovarian stimulation cycle record with daily dosages, serial hormone labs, scan-by-scan follicle sizes, and embryology funnel outcomes.",
+  "type": "object",
+  "required": [
+    "case_id",
+    "source",
+    "patient_baseline",
+    "protocol",
+    "daily_monitoring",
+    "outcomes",
+    "completeness_gate"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string",
+      "description": "Unique deterministic identifier for the cycle (e.g., reddit_ivf_<author>_c1 or forum_example_c1)."
+    },
+    "source": {
+      "type": "object",
+      "required": ["platform", "urls"],
+      "properties": {
+        "platform": {
+          "type": "string",
+          "enum": ["self", "reddit", "blog", "forum", "xiaohongshu", "zhihu", "clinical_dataset"]
+        },
+        "subforum": { "type": ["string", "null"] },
+        "author_handle": { "type": ["string", "null"] },
+        "urls": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "stitched_post_count": { "type": "integer", "minimum": 1 },
+        "cycle_date_approx": { "type": ["string", "null"] }
+      }
+    },
+    "patient_baseline": {
+      "type": "object",
+      "properties": {
+        "age": { "type": ["number", "null"] },
+        "bmi": { "type": ["number", "null"] },
+        "amh_ng_ml": { "type": ["number", "null"] },
+        "afc_total": { "type": ["integer", "null"] },
+        "afc_right": { "type": ["integer", "null"] },
+        "afc_left": { "type": ["integer", "null"] },
+        "baseline_e2_pg_ml": { "type": ["number", "null"] },
+        "baseline_fsh_iu_l": { "type": ["number", "null"] },
+        "baseline_lh_miu_ml": { "type": ["number", "null"] },
+        "diagnoses": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "genetic_testing_plan": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "protocol": {
+      "type": "object",
+      "required": ["protocol_type"],
+      "properties": {
+        "cycle_number": { "type": ["integer", "null"] },
+        "protocol_type": {
+          "type": "string",
+          "description": "e.g., GnRH-Antagonist, Lupron Down-Regulation (Long), Microdose Lupron Flare, DuoStim, Mini-IVF"
+        },
+        "priming": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": ["string", "null"],
+              "description": "e.g., OCP, Luteal Estradiol, None (Natural Start), Testosterone/Omnitrope"
+            },
+            "duration_days": { "type": ["integer", "null"] },
+            "break_days_before_stim": { "type": ["integer", "null"] },
+            "details": { "type": ["string", "null"] }
+          }
+        },
+        "starting_gonadotropin_total_iu": { "type": ["number", "null"] },
+        "dosing_pattern": {
+          "type": ["string", "null"],
+          "enum": ["steady", "step_up", "step_down", "mixed", null]
+        },
+        "total_stim_days": { "type": ["integer", "null"] },
+        "antagonist_drug": { "type": ["string", "null"] },
+        "antagonist_start_stim_day": { "type": ["integer", "null"] },
+        "adjuncts": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "e.g., Omnitrope, Clomid, Letrozole, Dexamethasone, Calcium Ionophore, Zymot"
+        },
+        "trigger": {
+          "type": "object",
+          "properties": {
+            "stim_day": { "type": ["integer", "null"] },
+            "trigger_category": {
+              "type": ["string", "null"],
+              "enum": ["lupron_only", "dual_trigger", "hcg_only", null]
+            },
+            "medications": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": ["drug"],
+                "properties": {
+                  "drug": { "type": "string" },
+                  "dose": { "type": ["number", "string", "null"] },
+                  "unit": { "type": ["string", "null"] }
+                }
+              }
+            },
+            "hours_before_retrieval": { "type": ["number", "null"] }
+          }
+        },
+        "fertilization_method": {
+          "type": ["string", "null"],
+          "enum": ["ICSI", "Conventional_IVF", "Split_IVF_ICSI", null]
+        }
+      }
+    },
+    "daily_monitoring": {
+      "type": "array",
+      "description": "Chronological day-by-day stimulation log from Baseline (stim_day=0) through Post-Trigger.",
+      "items": {
+        "type": "object",
+        "required": ["stim_day"],
+        "properties": {
+          "stim_day": {
+            "type": "integer",
+            "description": "0 for Baseline scan, 1..N for Stimulation Days."
+          },
+          "cycle_day": { "type": ["integer", "null"] },
+          "medications": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["drug"],
+              "properties": {
+                "drug": { "type": "string" },
+                "dose": { "type": ["number", "null"] },
+                "unit": { "type": ["string", "null"] },
+                "timing": { "type": ["string", "null"] },
+                "dose_change_note": { "type": ["string", "null"] }
+              }
+            }
+          },
+          "hormones": {
+            "type": "object",
+            "properties": {
+              "e2_pg_ml": { "type": ["number", "null"] },
+              "p4_ng_ml": { "type": ["number", "null"] },
+              "lh_miu_ml": { "type": ["number", "null"] },
+              "fsh_iu_l": { "type": ["number", "null"] }
+            }
+          },
+          "ultrasound": {
+            "type": "object",
+            "properties": {
+              "endometrium_mm": { "type": ["number", "null"] },
+              "endometrium_pattern": { "type": ["string", "null"] },
+              "right_follicles_mm": {
+                "type": "array",
+                "items": { "type": "number" },
+                "description": "Mean diameters (mm) of measured follicles on the right ovary."
+              },
+              "left_follicles_mm": {
+                "type": "array",
+                "items": { "type": "number" },
+                "description": "Mean diameters (mm) of measured follicles on the left ovary."
+              },
+              "combined_follicles_mm": {
+                "type": "array",
+                "items": { "type": "number" },
+                "description": "Mean diameters (mm) when ovary side is not split."
+              },
+              "measured_follicle_count": { "type": ["integer", "null"] },
+              "small_unmeasured_note": { "type": ["string", "null"] }
+            }
+          },
+          "notes": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "outcomes": {
+      "type": "object",
+      "properties": {
+        "eggs_retrieved": { "type": ["integer", "null"] },
+        "mature_mii": { "type": ["integer", "null"] },
+        "maturity_rate_pct": { "type": ["number", "null"] },
+        "fertilized_2pn": { "type": ["integer", "null"] },
+        "fertilization_rate_pct": { "type": ["number", "null"] },
+        "day3_embryos": { "type": ["integer", "null"] },
+        "blastocysts_total": { "type": ["integer", "null"] },
+        "blastocyst_rate_pct": { "type": ["number", "null"] },
+        "euploid_blasts": { "type": ["integer", "null"] },
+        "pgt_m_unaffected_euploid": { "type": ["integer", "null"] },
+        "live_births": { "type": ["integer", "null"] },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "completeness_gate": {
+      "type": "object",
+      "required": [
+        "passed",
+        "has_baseline_reserve",
+        "has_daily_dosages",
+        "follicle_scan_checkpoints",
+        "has_retrieval_outcome"
+      ],
+      "properties": {
+        "passed": { "type": "boolean" },
+        "has_baseline_reserve": { "type": "boolean" },
+        "has_daily_dosages": { "type": "boolean" },
+        "follicle_scan_checkpoints": { "type": "integer" },
+        "has_serial_e2": { "type": "boolean" },
+        "has_retrieval_outcome": { "type": "boolean" },
+        "missing_or_partial_fields": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

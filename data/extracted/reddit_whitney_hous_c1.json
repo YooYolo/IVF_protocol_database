@@ -1,0 +1,244 @@
+{
+  "case_id": "reddit_whitney_hous_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVFpositivity",
+    "author_handle": "whitney_hous",
+    "urls": [
+      "https://www.reddit.com/r/IVFpositivity/comments/1tl17lw/any_stories_of_hope_balanced_translocation/",
+      "https://www.reddit.com/r/IVFpositivity/comments/1uk13jb/too_soon_to_celebrate/",
+      "https://www.reddit.com/r/IVF/comments/1uvgztx/first_ivf_cycle_afc_vs_eggs_retrieved_how_close/oxeoqt6/",
+      "https://www.reddit.com/r/IVF/comments/1ssv3dg/waiting_on_pgtapgtsr/oxyto5c/",
+      "https://www.reddit.com/r/IVF/comments/1r6t1gv/rma_embryo_grading/p0luj2r/",
+      "https://www.reddit.com/r/IVF/comments/1vrsdun/anyone_here_in_their_late_20searly_30s_willing_to/p4fywr7/",
+      "https://www.reddit.com/r/IVFpositivity/comments/1tl17lw/any_stories_of_hope_balanced_translocation/partp3v/"
+    ],
+    "stitched_post_count": 25,
+    "cycle_date_approx": "2026-06"
+  },
+  "patient_baseline": {
+    "age": 29.0,
+    "bmi": null,
+    "amh_ng_ml": 5.98,
+    "afc_total": 27,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Paternal balanced translocation t(2;11)",
+      "Recurrent pregnancy loss (3 prior miscarriages)",
+      "PCOS / insulin resistance",
+      "PAI-1 4G/5G and MTHFR C677T variants"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A",
+      "PGT-SR"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": null,
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Started stimulation Saturday 2026-06-20; prior diagnostic AFC was 33, cycle baseline AFC was 27."
+    },
+    "starting_gonadotropin_total_iu": 300.0,
+    "total_stim_days": 8,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 5,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 9,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": null,
+          "unit": null
+        },
+        {
+          "drug": "hCG",
+          "dose": null,
+          "unit": null
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI",
+    "dosing_pattern": "steady"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 27,
+        "small_unmeasured_note": "Baseline ultrasound showed 27 follicles"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Follistim 150 IU + Menopur 150 IU (8 days of stims total)."
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Started Ganirelix day 5 of stims (also described as after day 4 through trigger)"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 32,
+        "small_unmeasured_note": "First mid-stim ultrasound count: 32 follicles"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 36,
+        "small_unmeasured_note": "Second stim ultrasound count: 36 follicles prior to dual trigger"
+      },
+      "notes": "Completed 8 days of stims; dual trigger with Lupron booster the following morning before retrieval on 2026-06-29."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 27,
+    "mature_mii": 22,
+    "maturity_rate_pct": 81.5,
+    "fertilized_2pn": 20,
+    "fertilization_rate_pct": 90.9,
+    "day3_embryos": null,
+    "blastocysts_total": 11,
+    "blastocyst_rate_pct": 55.0,
+    "euploid_blasts": 4,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "27 retrieved on 2026-06-29 -> 22 mature -> 20 fertilized via ICSI -> 11 blastocysts biopsied on 2026-07-06 for PGT-A and PGT-SR (paternal t(2;11)): 4 euploid/balanced transferable embryos (graded 6BB, 6BB, 5BC, 6CB at RMA Houston) and 7 abnormal (3 unbalanced translocation, 2 sporadic aneuploid, 2 combined). First FET (5BC euploid) implanted with rising hCG; ongoing pregnancy at 5w3d as of 2026-09-19 (live birth pending; 3 euploid embryos remain cryopreserved)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": false,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": [
+      "daily_monitoring.serial_e2(found=0,min=2)"
+    ]
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "case_id": "reddit_PatientPeony_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF + r/IVFpositivity + r/IVFbabies",
+    "author_handle": "PatientPeony",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1qohdd6/first_round_of_ivf_starting_soon/",
+      "https://www.reddit.com/r/IVF/comments/1qt1xeh/people_starting_for_the_first_or_100th_time_in/o2zm7ye/",
+      "https://www.reddit.com/r/IVF/comments/1rdpbvu/first_egg_retrieval_with_mfi_balanced/",
+      "https://www.reddit.com/r/IVF/comments/1rwjtu3/pgtsr_results_with_mfi_balanced_translocation/",
+      "https://www.reddit.com/r/IVFbabies/comments/1unmydh/when_does_the_anxiety_stop_in_pregnancy/"
+    ],
+    "stitched_post_count": 106,
+    "cycle_date_approx": "2026-02"
+  },
+  "patient_baseline": {
+    "age": 35.0,
+    "bmi": 18.0,
+    "amh_ng_ml": 4.52,
+    "afc_total": 19,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 44.5,
+    "baseline_fsh_iu_l": 8.9,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Severe male factor infertility (severe oligospermia, ~1 motile sperm per 2 HPF)",
+      "Male partner balanced translocation 46,XY,t(1;7)(q23.1;p11.2)"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A",
+      "PGT-SR"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "PPOS",
+    "priming": {
+      "type": "Other",
+      "duration_days": 14,
+      "break_days_before_stim": null,
+      "details": "Norethindrone 5 mg daily starting CD26 (~10-14 days prior to baseline; consult CD2 AFC was 19, suppressed baseline AFC was 6)"
+    },
+    "starting_gonadotropin_total_iu": 375.0,
+    "total_stim_days": 9,
+    "antagonist_drug": "Provera",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 10,
+      "trigger_category": "lupron_only",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 0.4,
+          "unit": "mL"
+        }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 5.0,
+        "p4_ng_ml": 0.2,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 6,
+        "small_unmeasured_note": "Post-norethindrone suppressed AFC 6 + bilateral simple cysts 1-1.5 cm (unprimed CD2 workup: AFC 19, FSH 8.9, E2 44.5)"
+      },
+      "notes": "Post-norethindrone baseline: E2 <5.0 pg/mL, P4 0.2 ng/mL, suppressed AFC 6 (consult AFC 19)"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Steady 300 IU for 9 days"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Steady 75 IU for 9 days"
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "Oral Provera 10 mg daily"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Gonal-F 300 IU + Menopur 75 IU + oral Provera 10 mg (9 days total stims)"
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 2149.0,
+        "p4_ng_ml": 0.9,
+        "lh_miu_ml": 5.9,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 24,
+        "small_unmeasured_note": "24 follicles observed; cohort of 15 follicles at 10-14 mm"
+      },
+      "notes": "Day 7 check-in: 24 follicles (15 at 10-14 mm), E2 2149.0 pg/mL, P4 0.9 ng/mL, LH 5.9 mIU/mL"
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Final (9th) day of Gonal-F + Menopur + Provera"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 0.4,
+          "unit": "mL",
+          "timing": "PM",
+          "dose_change_note": "Triggered evening of Day 10 with Lupron 0.4 mL"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 5183.0,
+        "p4_ng_ml": 2.0,
+        "lh_miu_ml": 3.4,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 6.0,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          22.0
+        ],
+        "measured_follicle_count": 36,
+        "small_unmeasured_note": "36 follicles observed: lead 22 mm, 6 follicles >20 mm, 10 follicles 15-19 mm, 8 follicles 12-14 mm, 11 <12 mm"
+      },
+      "notes": "Day 10 trigger day: 36 follicles observed (lead 22 mm, 6 >20 mm, 10 at 15-19 mm, 8 at 12-14 mm, 11 <12 mm), E2 5183.0 pg/mL, P4 2.0 ng/mL, LH 3.4 mIU/mL, peak stim lining 6.0 mm; Lupron trigger PM"
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 5789.0,
+        "p4_ng_ml": 8.7,
+        "lh_miu_ml": 72.9,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Day 11 post-trigger labs: E2 5789.0 pg/mL, P4 8.7 ng/mL, LH 72.9 mIU/mL; retrieval morning of Day 12 (2026-02-18)"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 16,
+    "mature_mii": 13,
+    "maturity_rate_pct": 81.2,
+    "fertilized_2pn": 11,
+    "fertilization_rate_pct": 84.6,
+    "day3_embryos": null,
+    "blastocysts_total": 4,
+    "blastocyst_rate_pct": 36.4,
+    "euploid_blasts": 4,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "16 retrieved -> 13 MII (81.2%) -> 11 fertilized via ICSI (84.6%) -> 4 blastocysts (Day 5: 3AA, 3AB; Day 6: 6AA, 6BA) -> all 4/4 tested PGT-A euploid AND PGT-SR normal non-carriers (Genomic Predictions). First modified natural FET on 2026-05-08 with Day-5 3AA resulted in ongoing textbook singleton pregnancy at 10w6d (12dpt beta 839, 14dpt beta 2384, low-risk NIPT); 3 euploid non-carrier blasts remain banked."
+  }
+}

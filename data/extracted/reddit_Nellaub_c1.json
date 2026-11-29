@@ -1,0 +1,200 @@
+{
+  "case_id": "reddit_Nellaub_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Nellaub",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1pbewle/too_high_estradiolestrogen_levels_for_4_days_of/",
+      "https://www.reddit.com/r/IVF/comments/1ppwdde/please_share_your_retrieval_and_attrition_results/nupw6vc/",
+      "https://www.reddit.com/r/IVF/comments/1vjtvqy/embryo_growth_between_days_2_and_7/p2odomw/",
+      "https://www.reddit.com/r/IVF/comments/1xj9olo/fully_medicated_fets_please_tell_me_your/19rz1yo3msjj6/"
+    ],
+    "stitched_post_count": 38,
+    "cycle_date_approx": "2025-12"
+  },
+  "patient_baseline": {
+    "age": 34.0,
+    "bmi": 23.0,
+    "amh_ng_ml": 4.07,
+    "afc_total": null,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Male factor infertility (low sperm motility)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Oral/patch estradiol priming from CD21 of prior cycle through CD5 of stim cycle; started Rekovelle on CD6 at Dexeus (Barcelona, Spain)"
+    },
+    "starting_gonadotropin_total_iu": null,
+    "total_stim_days": 10,
+    "antagonist_drug": null,
+    "antagonist_start_stim_day": null,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "lupron_only",
+      "medications": [
+        {
+          "drug": "Decapeptyl (Triptorelin)",
+          "dose": 2.0,
+          "unit": "mg (reported verbatim as '2mg'; standard Spain Decapeptyl trigger is 0.2 mg)"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": 6,
+      "medications": [
+        {
+          "drug": "Rekovelle (Follitropin delta)",
+          "dose": 8.0,
+          "unit": "mcg",
+          "timing": "daily",
+          "dose_change_note": "Started Rekovelle 8 mcg daily (Days 1-9)"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "AMH reported as 4.07 ng/mL in stim post (4.5 ng/mL on repeat clinic test); pre-pregnancy height 160 cm, weight 58.9 kg (BMI 23.0)"
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": 9,
+      "medications": [
+        {
+          "drug": "Rekovelle (Follitropin delta)",
+          "dose": 8.0,
+          "unit": "mcg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1241.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 21,
+        "small_unmeasured_note": "21 follicles total after 4 days of stims: 12 on right ovary (largest 10mm) and 9 on left ovary (largest 12mm)"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": 15,
+      "medications": [
+        {
+          "drug": "Meriofert (hMG)",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Switched Rekovelle 8 mcg -> Meriofert 150 IU on final stim day after finishing pen"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": 16,
+      "medications": [
+        {
+          "drug": "Decapeptyl (Triptorelin)",
+          "dose": 2.0,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": "Agonist-only trigger (reported verbatim as 'Decapeptyl 2mg'; standard Spain Decapeptyl trigger is 0.2 mg) due to peak E2 >7000 pg/mL"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 7000.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 21,
+        "small_unmeasured_note": "21 follicles total at trigger: ~18-19 follicles growing evenly at 16-19mm and 3 smaller at 12-14mm; E2 reported as >7000 pg/mL"
+      },
+      "notes": null
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 19,
+    "mature_mii": 15,
+    "maturity_rate_pct": 78.9,
+    "fertilized_2pn": 14,
+    "fertilization_rate_pct": 93.3,
+    "day3_embryos": 14,
+    "blastocysts_total": 10,
+    "blastocyst_rate_pct": 71.4,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 1,
+    "notes": "19 retrieved, 15 MII, 14 fertilized via ICSI (one summary comment stated 15 fertilized / 14 Day-3 embryos, later clarified 14 fertilized), 10 untested blastocysts frozen (5 Day 5 + 5 Day 6). Freeze-all due to OHSS risk; first fully medicated FET resulted in full-term singleton live birth at 41w4d."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

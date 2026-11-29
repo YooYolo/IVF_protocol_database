@@ -1,0 +1,16 @@
+.DS_Store
+.env
+__pycache__/
+*.py[cod]
+.venv/
+
+# Private personal data (kept strictly local)
+my_data/
+
+# Bulky raw crawl dumps & internal extraction state
+data/raw/
+data/extracted/rejected/
+data/extracted/_*.json
+
+# Local agent workspace config
+.agents/

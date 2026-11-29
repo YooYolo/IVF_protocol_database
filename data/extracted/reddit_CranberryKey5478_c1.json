@@ -1,0 +1,265 @@
+{
+  "case_id": "reddit_CranberryKey5478_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "CranberryKey5478",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1x5b4cq/horrible_er_experience_and_thoughts_on_attrition/",
+      "https://www.reddit.com/r/IVF/comments/1e9n4ps/first_egg_retrieval_ended_in_internal_bleeding/ph0227v/"
+    ],
+    "stitched_post_count": 11,
+    "cycle_date_approx": "2026-10"
+  },
+  "patient_baseline": {
+    "age": 31.0,
+    "bmi": null,
+    "amh_ng_ml": 16.0,
+    "afc_total": null,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Lean PCOS (AMH 16.0 ng/mL)",
+      "Recurrent pregnancy loss (9w MMC + chemical pregnancy)",
+      "Male partner balanced translocation t(13;15)(q21;q25)"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A",
+      "PGT-SR"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "PPOS",
+    "priming": {
+      "type": null,
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": null
+    },
+    "starting_gonadotropin_total_iu": 200.0,
+    "total_stim_days": 10,
+    "antagonist_drug": "Provera",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "lupron_only",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 40,
+          "unit": "units"
+        }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Days 1-6: 150 IU"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 50.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Days 1-10: 50 IU"
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "10 mg daily"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Follistim 150 IU + Menopur 50 IU + Provera 10 mg (AMH 16.0)"
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 0.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Stopped Follistim after Day 6 scan due to rapid E2 rise"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 50.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 2700.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 42,
+        "small_unmeasured_note": "42 follicles observed"
+      },
+      "notes": "Day 6 scan & labs: 42 follicles, E2 2700 pg/mL; doctor discontinued Follistim"
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Menopur",
+          "dose": 50.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 3700.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 48,
+        "small_unmeasured_note": "48 follicles observed"
+      },
+      "notes": "Day 9 scan & labs: 48 follicles, E2 3700 pg/mL"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Menopur",
+          "dose": 50.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 2621.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 46,
+        "small_unmeasured_note": "46 follicles ranging 12-19 mm (largest 19 mm)"
+      },
+      "notes": "Day 10 scan & labs: 46 follicles (12-19 mm, lead 19 mm), E2 dropped from 3700 to 2621 pg/mL after stopping Follistim"
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 40.0,
+          "unit": "units",
+          "timing": "10:00 PM",
+          "dose_change_note": "Lupron 40u trigger"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Day 11: Triggered with Lupron 40 units at 10 PM (confirmed LH surge next day; ER on Day 13)"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 22,
+    "mature_mii": 6,
+    "maturity_rate_pct": 27.3,
+    "fertilized_2pn": 5,
+    "fertilization_rate_pct": 83.3,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "22 eggs retrieved on Day 13 -> only 6 mature (MII, 27.3% maturity after stopping Follistim on Day 6 with E2 drop 3700 -> 2621 and 40u Lupron trigger) -> 5 fertilized (+ 1 questionable); blastocyst and PGT-SR results pending at last post. Post-ER hospital admission for self-resolving internal bleed and mild OHSS."
+  }
+}

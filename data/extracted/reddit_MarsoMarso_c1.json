@@ -1,0 +1,278 @@
+{
+  "case_id": "reddit_MarsoMarso_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/infertility",
+    "author_handle": "MarsoMarso",
+    "urls": [
+      "https://www.reddit.com/r/infertility/comments/88hmfx/saturday_active_treatment_thread/dwky4k6/",
+      "https://www.reddit.com/r/infertility/comments/88xzmk/monthly_introduction_thread/dwpm9ke/",
+      "https://www.reddit.com/r/infertility/comments/89hme9/tuesday_afternoon_active_treatment_thread/dwrb1u6/",
+      "https://www.reddit.com/r/infertility/comments/89o0hj/wednesday_active_treatment_thread/dwswnqz/",
+      "https://www.reddit.com/r/infertility/comments/8acew8/friday_afternoon_active_treatment_thread/dwxqntd/",
+      "https://www.reddit.com/r/infertility/comments/8c6k0u/saturday_active_treatment_thread/dxdjz0a/",
+      "https://www.reddit.com/r/infertility/comments/8fkvwf/dor_supplement_confusion/",
+      "https://www.reddit.com/r/whatworkedforme/comments/amy7hd/dual_factor_dor_and_mfi_3_cycles_3_protocols_tried/"
+    ],
+    "stitched_post_count": 118,
+    "cycle_date_approx": "2018-04"
+  },
+  "patient_baseline": {
+    "age": 35.0,
+    "bmi": null,
+    "amh_ng_ml": 1.39,
+    "afc_total": 15,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": 14.0,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve (elevated CD3 FSH 14 IU/L)",
+      "Male factor infertility (variable sperm count 7M-65M; poor post-thaw motility requiring rescue/emergency ICSI)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "OCP",
+      "duration_days": 7,
+      "break_days_before_stim": null,
+      "details": "7 days of birth control pill suppression prior to stimulation."
+    },
+    "starting_gonadotropin_total_iu": 450.0,
+    "total_stim_days": 8,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": 6,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 8,
+      "trigger_category": "hcg_only",
+      "medications": [
+        {
+          "drug": "hCG",
+          "dose": null,
+          "unit": null
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI",
+    "dosing_pattern": "steady"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 15,
+        "small_unmeasured_note": "Baseline AFC 15 (also cited as 14 in initial active thread post)"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Gonal-F 225 IU + Menopur 225 IU (2018-03-24)."
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Started Cetrotide on day 6 (recalled as day 5 when E2 >300 in later WWFM)"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 695.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "5 follicles >12mm plus smaller <12mm follicles (2018-03-31)"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 12,
+        "small_unmeasured_note": "12 measurable follicles >12mm on trigger day (Sunday 2018-04-01)"
+      },
+      "notes": "Triggered with hCG on Sunday 2018-04-01 for Tuesday 2018-04-03 retrieval."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 14,
+    "mature_mii": 6,
+    "maturity_rate_pct": 42.9,
+    "fertilized_2pn": 2,
+    "fertilization_rate_pct": 33.3,
+    "day3_embryos": 2,
+    "blastocysts_total": 1,
+    "blastocyst_rate_pct": 50.0,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "Emergency ICSI performed after frozen sperm thawed poorly: 14 retrieved, 6 mature (noted as 5/14 in one later post), 2 fertilized -> two 9-cell Day-3 embryos with 0% fragmentation. One 9-cell embryo transferred fresh on Day 3 (negative beta 2018-04-19); the second embryo progressed to a Day-5 4BC blastocyst and failed a subsequent natural FET, leaving 0 remaining embryos from Cycle 1. (Patient later achieved a singleton live birth son from Cycle 3 fresh Day-3 transfer.)"
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": false,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": [
+      "daily_monitoring.serial_e2(found=1,min=2)"
+    ]
+  }
+}

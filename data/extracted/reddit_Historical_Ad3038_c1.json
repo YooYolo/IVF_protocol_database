@@ -1,0 +1,147 @@
+{
+  "case_id": "reddit_Historical_Ad3038_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Historical-Ad3038",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1vvlygf/first_ivf_cycle_what_can_i_expect/",
+      "https://www.reddit.com/r/IVF/comments/1wi0osf/day_5_stims_e2_173_all_follicles_still_under_10/",
+      "https://www.reddit.com/r/IVF/comments/1wkpbmt/high_afcamh_but_only_9_follicles_over_10mm_on/",
+      "https://www.reddit.com/r/IVF/comments/1wodjmj/am_i_close_to_trigger/",
+      "https://www.reddit.com/r/IVF/comments/1wwsecu/hi_everyone_im_looking_for_some_insight_on_embryo/",
+      "https://www.reddit.com/r/IVF/comments/1xs6n6u/anyone_have_a_cryptic_translocation_found_by_fish/"
+    ],
+    "stitched_post_count": 8,
+    "cycle_date_approx": "2026"
+  },
+  "patient_baseline": {
+    "age": 29,
+    "bmi": 23.0,
+    "amh_ng_ml": 5.25,
+    "afc_total": 44,
+    "afc_right": 10,
+    "afc_left": 34,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Recurrent pregnancy loss (3 losses)", "Cryptic translocation t(3;22)", "High ovarian reserve"],
+    "genetic_testing_plan": ["PGT-A", "PGT-M"]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "PPOS (Progestin-Primed Ovarian Stimulation)",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "No supplements or pre-priming reported"
+    },
+    "starting_gonadotropin_total_iu": 150,
+    "total_stim_days": 13,
+    "antagonist_drug": "Provera (Medroxyprogesterone)",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 13,
+      "trigger_category": null,
+      "medications": [],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": "Low-dose start" },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Provera", "dose": null, "unit": "mg", "timing": "daily", "dose_change_note": "PPOS suppression" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": "Maintained steady 75 IU Gonal-F + 75 IU Menopur throughout cycle"
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": "Unchanged" },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": "Unchanged" }
+      ],
+      "hormones": { "e2_pg_ml": 173.6, "p4_ng_ml": 0.398, "lh_miu_ml": 6.31, "fsh_iu_l": null },
+      "ultrasound": {
+        "endometrium_mm": 6.8,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 44,
+        "small_unmeasured_note": "34 left, 10 right; all <= 10 mm after 4 nights of stims"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": "Unchanged" },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": "Unchanged" }
+      ],
+      "hormones": { "e2_pg_ml": 1019.0, "p4_ng_ml": null, "lh_miu_ml": null, "fsh_iu_l": null },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 9,
+        "small_unmeasured_note": "38 follicles total; 9 follicles > 10 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": "12th/13th night" },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [16.3, 15.4, 13.3],
+        "left_follicles_mm": [21.8, 18.5, 18.3, 18.2, 17.2, 16.8, 16.2, 15.4, 13.1, 12.6, 12.1, 11.8, 11.8, 11.8],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 17,
+        "small_unmeasured_note": null
+      },
+      "notes": "Clinic instructed 1 additional day of stim before trigger"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 16,
+    "mature_mii": 12,
+    "maturity_rate_pct": 75.0,
+    "fertilized_2pn": 10,
+    "fertilization_rate_pct": 83.3,
+    "day3_embryos": null,
+    "blastocysts_total": 7,
+    "blastocyst_rate_pct": 70.0,
+    "euploid_blasts": 3,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Day 6: 3x 4AB, 2x 4BC; Day 7: 6AA, 4BC. PGT-A follow-up: 3 euploid / non-duplicated blasts and 4 abnormal with chr 3 duplications/deletions (revealed cryptic maternal t(3;22) translocation; evaluating PGT-SR before FET)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

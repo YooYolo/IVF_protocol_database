@@ -1,0 +1,285 @@
+{
+  "case_id": "reddit_miss_spock06_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "miss_spock06",
+    "urls": [
+      "https://www.reddit.com/r/DOR/comments/1vcrg76/600_iu_of_gonadotropins_on_mdlf_protocol/",
+      "https://www.reddit.com/r/DOR/comments/1vkrq7v/failed_hcg_trigger/",
+      "https://www.reddit.com/r/DOR/comments/1vtijsb/to_pgt_or_not_pgt_that_is_the_question/p4u4j1u/",
+      "https://www.reddit.com/r/DOR/comments/1vzuaux/looking_for_success_stories_immature_egg/p67u2to/",
+      "https://www.reddit.com/r/DOR/comments/1xc4ay7/genuine_question_financially_how_are_you_guys/19rgl21auwkw3/"
+    ],
+    "stitched_post_count": 15,
+    "cycle_date_approx": "2026-08"
+  },
+  "patient_baseline": {
+    "age": 38.0,
+    "bmi": null,
+    "amh_ng_ml": 0.38,
+    "afc_total": 4,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": 15.0,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve (DOR)",
+      "Elevated baseline FSH (15 IU/L)"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "Microdose Lupron Flare (Estrogen Patch Primed)",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": 4,
+      "break_days_before_stim": 0,
+      "details": "Estrogen patches for 4 days prior to menses"
+    },
+    "starting_gonadotropin_total_iu": 450.0,
+    "total_stim_days": 14,
+    "antagonist_drug": "Microdose Lupron",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [
+      "Microdose Lupron 25 units BID"
+    ],
+    "trigger": {
+      "stim_day": 14,
+      "trigger_category": "hcg_only",
+      "medications": [
+        {
+          "drug": "hCG",
+          "dose": null,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": 2,
+      "medications": [
+        {
+          "drug": "Microdose Lupron",
+          "dose": 50.0,
+          "unit": "units",
+          "timing": "BID (25 units x2)",
+          "dose_change_note": "Started CD2 / Stim Day 1"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started microdose Lupron 25 units BID on 7/25 (CD2)"
+    },
+    {
+      "stim_day": 3,
+      "cycle_day": 4,
+      "medications": [
+        {
+          "drug": "Microdose Lupron",
+          "dose": 50.0,
+          "unit": "units",
+          "timing": "BID (25 units x2)",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Started evening of Stim Day 3"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Started evening of Stim Day 3"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 7,
+      "medications": [
+        {
+          "drug": "Microdose Lupron",
+          "dose": 50.0,
+          "unit": "units",
+          "timing": "BID (25 units x2)",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Increased Menopur 150 -> 225 IU after 7/30 scan"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 67.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 3.0,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "2 right, 3 left, all <10 mm"
+      },
+      "notes": "First monitoring visit Thursday 7/30"
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 9,
+      "medications": [
+        {
+          "drug": "Microdose Lupron",
+          "dose": 50.0,
+          "unit": "units",
+          "timing": "BID (25 units x2)",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Increased Menopur 225 -> 300 IU after 8/1 scan (total 600 IU gonadotropins)"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 7.0,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [
+          9.0,
+          9.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 4,
+        "small_unmeasured_note": "2 on left ~9 mm, 2 others <10 mm, + 1 tiny unmeasured follicle on left"
+      },
+      "notes": "Second monitoring visit Saturday 8/1"
+    },
+    {
+      "stim_day": 14,
+      "cycle_day": 15,
+      "medications": [
+        {
+          "drug": "hCG",
+          "dose": null,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "hCG-only trigger (ER Sunday 8/9)"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1164.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          22.0,
+          19.0,
+          15.0,
+          13.0
+        ],
+        "measured_follicle_count": 4,
+        "small_unmeasured_note": null
+      },
+      "notes": "Trigger scan (4 follicles measured 22, 19, 15, 13 mm; E2 1,164)"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 1,
+    "mature_mii": 0,
+    "maturity_rate_pct": 0.0,
+    "fertilized_2pn": 1,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": 1,
+    "blastocyst_rate_pct": 100.0,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "1 egg retrieved on 8/9 (3 other follicles empty despite repeated aspiration); 0 mature at retrieval, matured overnight (rescue IVM) -> fertilized via Day-2 ICSI -> 1 blastocyst biopsied on calendar Day 6 / Day 5 post-ICSI (XBBA / 4BA), which tested PGT-A aneuploid (0 PGT-A normal embryos, 0 live births)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

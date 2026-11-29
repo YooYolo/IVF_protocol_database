@@ -1,0 +1,180 @@
+{
+  "case_id": "reddit_maggiekrc11_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/infertility",
+    "author_handle": "maggiekrc11",
+    "urls": [
+      "https://www.reddit.com/r/infertility/comments/ave1ug/advice_for_next_retrieval_low_amh_and_mfi/",
+      "https://www.reddit.com/r/InfertilityBabies/comments/bixt5t/success_stories_with_a_3dt_when_none_of_your/"
+    ],
+    "stitched_post_count": 35,
+    "cycle_date_approx": "2019-02"
+  },
+  "patient_baseline": {
+    "age": null,
+    "bmi": null,
+    "amh_ng_ml": 1.08,
+    "afc_total": 5,
+    "afc_right": 3,
+    "afc_left": 2,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["DOR / Low AMH", "Male factor infertility (oligoasthenospermia)"],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist (Luteal Estrogen + Cetrotide Priming)",
+    "priming": {
+      "type": "Luteal Estradiol + Antagonist",
+      "duration_days": 6,
+      "break_days_before_stim": 0,
+      "details": "Luteal estrogen patches q2d starting 7d post-LH surge + 3 doses of Cetrotide during priming"
+    },
+    "starting_gonadotropin_total_iu": 600,
+    "total_stim_days": 12,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": 10,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 13,
+      "trigger_category": "hcg_only",
+      "medications": [{ "drug": "Pregnyl (hCG)", "dose": 10000, "unit": "IU" }],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 24,
+      "medications": [],
+      "hormones": {},
+      "ultrasound": {
+        "endometrium_mm": 5.1,
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "3 right, 2 left at baseline"
+      },
+      "notes": "Baseline scan prior to period after E2 + Cetrotide priming"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": "Steady 300 IU throughout" },
+        { "drug": "Menopur", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": "4 vials (300 IU) steady throughout" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 95.0, "p4_ng_ml": 0.3 },
+      "ultrasound": {
+        "endometrium_mm": 4.7,
+        "measured_follicle_count": 0,
+        "small_unmeasured_note": "2-4 follicles <11 mm per ovary; 0 measurable >10 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 413.0 },
+      "ultrasound": {
+        "endometrium_mm": 7.8,
+        "combined_follicles_mm": [12.0, 11.5, 11.0],
+        "measured_follicle_count": 3,
+        "small_unmeasured_note": "3 measurable (14x10, 13x10, 13x9 mm) + smaller follicles"
+      },
+      "notes": "E2 > 300 pg/mL; instructed to start Cetrotide AM on Day 10"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "AM", "dose_change_note": "Started Cetrotide AM (4 days total)" },
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "AM", "dose_change_note": null },
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "combined_follicles_mm": [18.0, 16.5, 15.5, 14.0, 13.0],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "5 measurable follicles between 13-18 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "AM", "dose_change_note": null },
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "combined_follicles_mm": [17.5, 16.5],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "Two largest 19x16 mm and 17x16 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 13,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "AM", "dose_change_note": null },
+        { "drug": "Pregnyl (hCG)", "dose": 10000, "unit": "IU", "timing": "PM", "dose_change_note": "Trigger" }
+      ],
+      "hormones": { "e2_pg_ml": 1531.0, "p4_ng_ml": 0.44 },
+      "ultrasound": {
+        "endometrium_mm": 10.2,
+        "right_follicles_mm": [16.0, 11.0],
+        "left_follicles_mm": [21.0, 21.0, 18.0],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "+2 unmeasurable follicles (5-10 mm)"
+      },
+      "notes": "Triggered with 10,000 IU Pregnyl"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 7,
+    "mature_mii": 4,
+    "maturity_rate_pct": 57.1,
+    "fertilized_2pn": 4,
+    "fertilization_rate_pct": 100.0,
+    "day3_embryos": 4,
+    "blastocysts_total": 0,
+    "blastocyst_rate_pct": 0.0,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "Transferred one 8-cell fresh on Day 3 (negative beta at 14dp3dt -> 0 live births); of remaining 3 embryos, 1 reached Day 6 CC (did not meet freezing criteria) and 2 arrested."
+  }
+}

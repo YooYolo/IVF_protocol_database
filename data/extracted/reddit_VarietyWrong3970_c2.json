@@ -1,0 +1,234 @@
+{
+  "case_id": "reddit_VarietyWrong3970_c2",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF + r/IVFpositivity",
+    "author_handle": "VarietyWrong3970",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1l27jsx/ivf_cycle_1_vs_2_huge_drop_in_outcome/",
+      "https://www.reddit.com/r/IVF/comments/1rbyxax/first_natural_fet/",
+      "https://www.reddit.com/r/TFABLinePorn/comments/1sgi8wm/please_tell_me_you_see_something_5dp5dt_10_dpo/"
+    ],
+    "stitched_post_count": 8,
+    "cycle_date_approx": "2025-05"
+  },
+  "patient_baseline": {
+    "age": 32.0,
+    "bmi": null,
+    "amh_ng_ml": 3.4,
+    "afc_total": 23,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Tubal factor infertility (blocked fallopian tubes)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 2,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Unprimed antagonist cycle (Netherlands; no hormone bloodwork performed during monitoring)"
+    },
+    "starting_gonadotropin_total_iu": 175.0,
+    "total_stim_days": 10,
+    "antagonist_drug": "Fyremadel (Ganirelix)",
+    "antagonist_start_stim_day": 7,
+    "adjuncts": [
+      "Calcium ionophore (AOA)"
+    ],
+    "trigger": {
+      "stim_day": 10,
+      "trigger_category": "hcg_only",
+      "medications": [
+        {
+          "drug": "Gonasi (hCG)",
+          "dose": 10000,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 2,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 23,
+        "small_unmeasured_note": null
+      },
+      "notes": "Baseline AFC 23 (Cycle 1 AFC was 24), AMH 3.4"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 2,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 175.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Steady 175 IU daily"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Gonal-F 175 IU daily"
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 7,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 175.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 27,
+        "small_unmeasured_note": "27 follicles total (15 on right, 12 on left); 4 follicles >10 mm"
+      },
+      "notes": "CD7 scan: 27 follicles total (15 R, 12 L), 4 >10 mm"
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": 8,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 175.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Fyremadel (Ganirelix)",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "Started Fyremadel 0.25 mg from CD8"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Fyremadel 0.25 mg on CD8"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": 11,
+      "medications": [
+        {
+          "drug": "Gonasi (hCG)",
+          "dose": 10000.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Triggered with Gonasi 10,000 IU on CD11"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          20.0,
+          16.0,
+          14.0,
+          10.0
+        ],
+        "left_follicles_mm": [
+          24.0,
+          18.0,
+          17.0,
+          17.0,
+          16.0,
+          16.0,
+          15.0,
+          11.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 12,
+        "small_unmeasured_note": "18 follicles total: 12 >10 mm + 6 small (2 small on R, 4 small on L)"
+      },
+      "notes": "CD11 scan (2 days before retrieval): 12 follicles >10 mm (18 total), triggered with Gonasi 10,000 IU"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 5,
+    "mature_mii": 2,
+    "maturity_rate_pct": 40.0,
+    "fertilized_2pn": 1,
+    "fertilization_rate_pct": 50.0,
+    "day3_embryos": 1,
+    "blastocysts_total": 0,
+    "blastocyst_rate_pct": 0.0,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "Unexpected drop from 12 follicles >10 mm at trigger to 5 eggs retrieved -> 2 mature (MII) -> 1 fertilized via ICSI + calcium ionophore -> sole embryo transferred fresh on Day 3 and failed to implant (confirmed in 2026 follow-up posts stating all 3 fresh transfers failed -> 0 live births from Cycle 2)."
+  }
+}

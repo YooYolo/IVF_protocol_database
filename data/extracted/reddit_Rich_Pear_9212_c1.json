@@ -1,0 +1,290 @@
+{
+  "case_id": "reddit_Rich_Pear_9212_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/DOR",
+    "author_handle": "Rich_Pear_9212",
+    "urls": [
+      "https://www.reddit.com/r/DOR/comments/1ts1qpq/first_ivf_cycle_failing_stim/",
+      "https://www.reddit.com/r/DOR/comments/1ts1qpq/first_ivf_cycle_failing_stim/ooz0toe/",
+      "https://www.reddit.com/r/DOR/comments/1ttssgr/1_follicle_should_i_proceed_with_er/",
+      "https://www.reddit.com/r/DOR/comments/1tznbxs/er_for_single_mature_follicle/",
+      "https://www.reddit.com/r/DOR/comments/1u6oqbj/fresh_transfer_or_try_on_our_own/"
+    ],
+    "stitched_post_count": 8,
+    "cycle_date_approx": "2026-06"
+  },
+  "patient_baseline": {
+    "age": 40.0,
+    "bmi": null,
+    "amh_ng_ml": 0.74,
+    "afc_total": 13,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 48.0,
+    "baseline_fsh_iu_l": 18.9,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve",
+      "Male factor infertility (low volume and low motility)"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Random luteal start on CD26 (3 days before period) without BCP priming."
+    },
+    "starting_gonadotropin_total_iu": 450.0,
+    "total_stim_days": 15,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": 10,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 15,
+      "trigger_category": null,
+      "medications": [],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": null,
+    "dosing_pattern": "step_up"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 26,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 48.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": 18.9
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 13,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 375.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 525.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Increased to 225 IU AM + 300 IU PM (525 IU total)"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 89.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 525.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Increased from 75 IU to 150 IU"
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Started antagonist"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          9.0
+        ],
+        "left_follicles_mm": [
+          14.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 2,
+        "small_unmeasured_note": "Right: 3 follicles <8mm; Left: 5 follicles <8mm"
+      },
+      "notes": "2026-05-30 scan."
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 525.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          16.0,
+          9.3
+        ],
+        "measured_follicle_count": 2,
+        "small_unmeasured_note": null
+      },
+      "notes": "2026-06-01 scan."
+    },
+    {
+      "stim_day": 15,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 2,
+        "small_unmeasured_note": "1 mature follicle + 14mm follicle + two <10mm and two <8mm"
+      },
+      "notes": "2026-06-04 trigger day scan."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 5,
+    "mature_mii": 3,
+    "maturity_rate_pct": 60.0,
+    "fertilized_2pn": 3,
+    "fertilization_rate_pct": 100.0,
+    "day3_embryos": null,
+    "blastocysts_total": 0,
+    "blastocyst_rate_pct": 0.0,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "ER 2026-06-06: 5 eggs retrieved, 3 mature MII, all 3 fertilized (2PN) and all 3 arrested on Days 2-3 (0 blastocysts)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

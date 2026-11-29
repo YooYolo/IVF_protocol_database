@@ -1,0 +1,317 @@
+{
+  "case_id": "reddit_Rouina1321_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Rouina1321",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1lirisj/low_number_of_follicles_day_before_trigger/",
+      "https://www.reddit.com/r/IVF/comments/1lls4es/only_one_egg_fertilized_what_we_can_improve/",
+      "https://www.reddit.com/r/IVF/comments/1llya80/egg_retrieval_yesterday/n077eme/",
+      "https://www.reddit.com/r/IVF/comments/1m0gocg/how_to_improve_our_outcome_in_the_2nd_egg/",
+      "https://www.reddit.com/r/IVF/comments/1q96tum/lower_than_expected_afc_is_there_any_chance_at_all/nyybtpm/"
+    ],
+    "stitched_post_count": 19,
+    "cycle_date_approx": "2025-06"
+  },
+  "patient_baseline": {
+    "age": 33.0,
+    "bmi": null,
+    "amh_ng_ml": 1.86,
+    "afc_total": 10,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Male factor infertility (low morphology, elevated sperm DNA fragmentation)",
+      "Spondyloarthritis (diagnosed post-cycle)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Unprimed Cycle Day 2 start with Elonva 150 mcg depot injection (body weight 45 kg)"
+    },
+    "starting_gonadotropin_total_iu": null,
+    "total_stim_days": 7,
+    "antagonist_drug": "Orgalutran (Ganirelix)",
+    "antagonist_start_stim_day": 5,
+    "adjuncts": [
+      "Low-dose Pregnyl 200 IU (2x100 IU) on Cycle Day 8"
+    ],
+    "trigger": {
+      "stim_day": 8,
+      "trigger_category": "hcg_only",
+      "medications": [
+        {
+          "drug": "Choriomon (hCG)",
+          "dose": 5000,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 2,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 10,
+        "small_unmeasured_note": "Baseline AFC 10 (described as 9-10)"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 2,
+      "medications": [
+        {
+          "drug": "Elonva (Corifollitropin alfa)",
+          "dose": 150.0,
+          "unit": "mcg",
+          "timing": "daily",
+          "dose_change_note": "Single depot injection on Cycle Day 2"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": 5,
+      "medications": [
+        {
+          "drug": "Puregon (Follitropin beta)",
+          "dose": 250.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Started daily Puregon 250 IU on Cycle Day 5"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 688.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": "Around 8-10 follicles seen on CD5 ultrasound, some measuring 10-13mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": 6,
+      "medications": [
+        {
+          "drug": "Puregon (Follitropin beta)",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Puregon 250 -> 300 IU step-up on Cycle Day 6"
+        },
+        {
+          "drug": "Orgalutran (Ganirelix)",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "Started Orgalutran 0.25 mg"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 7,
+      "medications": [
+        {
+          "drug": "Meriofert (hMG)",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Switched Puregon 300 -> Meriofert 300 IU on Cycle Day 7"
+        },
+        {
+          "drug": "Orgalutran (Ganirelix)",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": 8,
+      "medications": [
+        {
+          "drug": "Meriofert (hMG)",
+          "dose": 375.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Meriofert 300 -> 375 IU step-up on Cycle Day 8"
+        },
+        {
+          "drug": "Pregnyl (low-dose hCG)",
+          "dose": 200.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Added 2x100 IU Pregnyl"
+        },
+        {
+          "drug": "Orgalutran (Ganirelix)",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1550.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          18.0,
+          17.0,
+          17.0,
+          12.0,
+          10.0
+        ],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "5-6 follicles on CD8: 1x18mm, 2x17mm, 1x12mm, and 1-2 at 10mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 9,
+      "medications": [
+        {
+          "drug": "Choriomon (hCG)",
+          "dose": 5000.0,
+          "unit": "IU",
+          "timing": "23:00",
+          "dose_change_note": "Triggered Cycle Day 9 at 23:00 for retrieval Cycle Day 11 morning"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 3,
+    "mature_mii": 3,
+    "maturity_rate_pct": 100.0,
+    "fertilized_2pn": 1,
+    "fertilization_rate_pct": 33.3,
+    "day3_embryos": null,
+    "blastocysts_total": 1,
+    "blastocyst_rate_pct": 100.0,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "4 follicles punctured, 3 mature MII eggs retrieved (2 had poor oocyte morphology leaving 1 viable for ICSI+MACS); 1 fertilized and reached Day 5 3AB blastocyst, transferred fresh with negative beta (0 embryos remaining from Cycle 1 -> live_births = 0)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

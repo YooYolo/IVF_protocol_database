@@ -1,0 +1,136 @@
+{
+  "case_id": "reddit_namazexiaolv_c2",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "namazexiaolv",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1pauaxe/one_dominant_follicle_again/",
+      "https://www.reddit.com/r/IVF/comments/1pe4qn3/extremely_low_fertilization_rate/",
+      "https://www.reddit.com/r/IVF/comments/1pj8h76/er2_no_blast/",
+      "https://www.reddit.com/r/DOR/comments/1pkfyjo/2_ers_no_blast_what_is_the_next_step/"
+    ],
+    "stitched_post_count": 9,
+    "cycle_date_approx": "2025-12"
+  },
+  "patient_baseline": {
+    "age": 38,
+    "bmi": null,
+    "amh_ng_ml": 1.2,
+    "afc_total": 10,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": 5.0,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["DOR / Borderline reserve", "Prior missed miscarriage"],
+    "genetic_testing_plan": ["PGT-A"]
+  },
+  "protocol": {
+    "cycle_number": 2,
+    "protocol_type": "GnRH-Antagonist + Clomid (Luteal Estradiol Primed)",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": 11,
+      "break_days_before_stim": null,
+      "details": "Estradiol patch 0.1 mg q2d starting CD20 for 11 days"
+    },
+    "starting_gonadotropin_total_iu": 375,
+    "total_stim_days": 14,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": 10,
+    "adjuncts": ["Clomid 100 mg (5 days)"],
+    "trigger": {
+      "stim_day": 14,
+      "trigger_category": "hcg_only",
+      "medications": [{ "drug": "hCG", "dose": 10000, "unit": "IU" }],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "Conventional IVF"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": 2,
+      "medications": [
+        { "drug": "Clomid", "dose": 100, "unit": "mg", "timing": "daily", "dose_change_note": "5 days (Stim Days 1-5)" },
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": "Start" },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": "Start" }
+      ],
+      "hormones": {},
+      "ultrasound": { "measured_follicle_count": 9 },
+      "notes": null
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 418.0 },
+      "ultrasound": {
+        "combined_follicles_mm": [13.0],
+        "measured_follicle_count": 1,
+        "small_unmeasured_note": "1 measurable lead follicle + 8 small follicles <=10 mm"
+      },
+      "notes": "Slow initial response after 11d Luteal Estradiol patch priming"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": "Added Day 10" },
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": null },
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": "Increased Menopur from 75 to 150 IU for 2 extra days" }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "combined_follicles_mm": [20.0, 13.0, 12.5, 12.0],
+        "measured_follicle_count": 4,
+        "small_unmeasured_note": "1 dominant >=20 mm + 3 follicles in 11-13 mm"
+      },
+      "notes": "Pushed 2 extra days with Menopur 150 IU to let trailing cohort catch up"
+    },
+    {
+      "stim_day": 14,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "hCG", "dose": 10000, "unit": "IU", "timing": "PM", "dose_change_note": "Trigger" }
+      ],
+      "hormones": { "e2_pg_ml": 1800.0 },
+      "ultrasound": {
+        "combined_follicles_mm": [21.0, 20.5, 19.0, 18.0, 16.5, 14.5, 12.5, 11.5],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": "2x >=20mm, 2x 18-19mm, 1x 16-17mm, 1x 14-15mm, 2x 11-13mm"
+      },
+      "notes": "Triggered Day 14 with 10,000 IU hCG"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 13,
+    "mature_mii": 6,
+    "maturity_rate_pct": 46.2,
+    "fertilized_2pn": 3,
+    "fertilization_rate_pct": 50.0,
+    "day3_embryos": 3,
+    "blastocysts_total": 0,
+    "blastocyst_rate_pct": 0.0,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "6 MII (1 abnormal 1PB) + 5 MI + 1 GV + 1 DG; conventional IVF fertilized 3/5 normal MII; Day 7 4CC + 3CC discarded (0 usable blasts, 0 euploids, 0 live births)."
+  }
+}

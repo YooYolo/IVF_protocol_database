@@ -1,0 +1,263 @@
+{
+  "case_id": "reddit_doublejackcheese_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF + r/tryingtoconceive",
+    "author_handle": "doublejackcheese",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1vjodt1/trigger_26mm_follicle/",
+      "https://www.reddit.com/r/IVF/comments/1vjodt1/trigger_26mm_follicle/p2pdpij/",
+      "https://www.reddit.com/r/IVF/comments/1weib5d/second_retrieval_low_estrogen/",
+      "https://www.reddit.com/r/IVF/comments/1x3ekcv/2_failed_egg_retrievals/",
+      "https://www.reddit.com/r/IVF/comments/1x3ekcv/2_failed_egg_retrievals/pfajto8/"
+    ],
+    "stitched_post_count": 18,
+    "cycle_date_approx": "2026-08"
+  },
+  "patient_baseline": {
+    "age": 37.0,
+    "bmi": null,
+    "amh_ng_ml": 1.8,
+    "afc_total": 17,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Secondary unexplained infertility (prior live birth via IUI)"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "PPOS",
+    "priming": {
+      "type": "OCP",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Oral birth control priming prior to Cycle 1 (AFC reported as 17 at Cycle 1 post and 24 starting follicles in Cycle 2 comparison)"
+    },
+    "starting_gonadotropin_total_iu": 325.0,
+    "total_stim_days": 10,
+    "antagonist_drug": "Provera",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 10,
+      "trigger_category": "lupron_only",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 80,
+          "unit": "units"
+        }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 17,
+        "small_unmeasured_note": "AFC 17 (later summarized as 24 starting follicles)"
+      },
+      "notes": "Baseline AFC 17, AMH 1.8 ng/mL"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 250.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Steady 250 IU"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Steady 75 IU"
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "10 mg daily"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Follistim 250 IU + Menopur 75 IU + Provera 10 mg"
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 250.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 250.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          12.0
+        ],
+        "measured_follicle_count": 1,
+        "small_unmeasured_note": "Lead follicle at 12 mm; E2 reported as 200-300 pg/mL (midpoint 250)"
+      },
+      "notes": "Stim Day 5 scan: leading follicle 12 mm, E2 200-300 pg/mL"
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 250.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          20.0
+        ],
+        "measured_follicle_count": 4,
+        "small_unmeasured_note": "1 follicle at 20 mm + 3-4 follicles >=16 mm"
+      },
+      "notes": "Stim Day 8 scan: 20 mm lead follicle + 3-4 follicles >=16 mm; continued stims"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 80.0,
+          "unit": "units",
+          "timing": "PM",
+          "dose_change_note": "Lupron trigger tonight"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          26.0
+        ],
+        "measured_follicle_count": 13,
+        "small_unmeasured_note": "Lead follicle 26 mm + at least 12 other follicles between 15-24 mm"
+      },
+      "notes": "Stim Day 10 trigger day: 26 mm lead + >=12 follicles 15-24 mm; triggered tonight with Lupron 80 units"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 14,
+    "mature_mii": 11,
+    "maturity_rate_pct": 78.6,
+    "fertilized_2pn": 7,
+    "fertilization_rate_pct": 63.6,
+    "day3_embryos": null,
+    "blastocysts_total": 7,
+    "blastocyst_rate_pct": 100.0,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "14 retrieved -> 11 mature (MII) -> 7 fertilized -> all 7 reached blastocyst, but all were poor C/D quality unsuitable for biopsy/freezing (0 usable embryos frozen, 0 live births from Cycle 1)."
+  }
+}

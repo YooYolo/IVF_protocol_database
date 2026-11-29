@@ -1,0 +1,491 @@
+{
+  "case_id": "reddit_Maled1cte_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/eggfreezing",
+    "author_handle": "Maled1cte",
+    "urls": [
+      "https://www.reddit.com/r/eggfreezing/comments/1l1zjju/detailed_breakdown_of_my_experience_in_atlanta/"
+    ],
+    "stitched_post_count": 1,
+    "cycle_date_approx": "2025-05"
+  },
+  "patient_baseline": {
+    "age": 37.0,
+    "bmi": null,
+    "amh_ng_ml": 0.6,
+    "afc_total": 7,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve (AMH 0.6)",
+      "Small uncomplicated uterine fibroids",
+      "Elective egg freezing"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist + Clomid (Estradiol Patch Primed)",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Estradiol patch started CD19 of preceding cycle, changed every other day (prior AFC 5 on OCPs, repeat AFC 9 in March 2025, CD2 baseline AFC 7)"
+    },
+    "starting_gonadotropin_total_iu": 225.0,
+    "total_stim_days": 15,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 7,
+    "adjuncts": [
+      "Clomid 100 mg (Nights 1-5)"
+    ],
+    "trigger": {
+      "stim_day": 15,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 80,
+          "unit": "units"
+        },
+        {
+          "drug": "Pregnyl (hCG)",
+          "dose": 10000,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": 35.0
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 2,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 7,
+        "small_unmeasured_note": "CD2 baseline AFC 7 (prior repeat US AFC 9)"
+      },
+      "notes": "CD2 baseline ultrasound: AFC 7"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 3,
+      "medications": [
+        {
+          "drug": "Clomid",
+          "dose": 100.0,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": "Nights 1-4 Clomid 100 mg only"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Nights 1-4: Clomid 100 mg PM before starting injectable gonadotropins on Night 5"
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": 7,
+      "medications": [
+        {
+          "drug": "Clomid",
+          "dose": 100.0,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": "Final night of Clomid"
+        },
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Started Night 5"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Started Night 5"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 52.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 0,
+        "small_unmeasured_note": "No follicles >10 mm measured"
+      },
+      "notes": "Day 5 labs/US: 0 follicles >10 mm, E2 52 pg/mL; started Follistim 150 IU + Menopur 75 IU with final Clomid 100 mg"
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 8,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": 9,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": "Started Night 7 (250 mcg)"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Ganirelix 250 mcg on Night 7"
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 10,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 196.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 3,
+        "small_unmeasured_note": "3 follicles >10 mm"
+      },
+      "notes": "Day 8 results: 3 follicles, E2 196 pg/mL"
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": 13,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 565.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "5 follicles >10 mm"
+      },
+      "notes": "Day 11 results: 5 follicles, E2 565 pg/mL"
+    },
+    {
+      "stim_day": 13,
+      "cycle_day": 15,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1244.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 6,
+        "small_unmeasured_note": "6 follicles >10 mm"
+      },
+      "notes": "Day 13 results: 6 follicles, E2 1244 pg/mL"
+    },
+    {
+      "stim_day": 14,
+      "cycle_day": 16,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1857.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": "8 follicles >10 mm"
+      },
+      "notes": "Day 14 results: 8 follicles, E2 1857 pg/mL"
+    },
+    {
+      "stim_day": 15,
+      "cycle_day": 17,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "8:00 PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "8:00 PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "8:00 PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 80.0,
+          "unit": "units",
+          "timing": "11:00 PM",
+          "dose_change_note": "Dual trigger"
+        },
+        {
+          "drug": "Pregnyl (hCG)",
+          "dose": 10000.0,
+          "unit": "IU",
+          "timing": "11:00 PM",
+          "dose_change_note": "Dual trigger"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 2381.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          23.0,
+          22.0,
+          21.0,
+          18.0,
+          17.0,
+          14.0,
+          14.0,
+          13.0
+        ],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": null
+      },
+      "notes": "Day 15 trigger day: 8 follicles (23, 22, 21, 18, 17, 14, 14, 13 mm), E2 2381 pg/mL; final stims at 8 PM + dual trigger at 11 PM (procedure ~10 AM Day 17)"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 7,
+    "mature_mii": 5,
+    "maturity_rate_pct": 71.4,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Elective egg freezing at Emory Reproductive Center (Atlanta): 7 eggs retrieved from 8 measured follicles, 5 mature (MII) frozen (71.4% maturity)."
+  }
+}

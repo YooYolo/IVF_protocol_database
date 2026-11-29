@@ -1,0 +1,527 @@
+{
+  "case_id": "reddit_Prestigious_Abies_34_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Prestigious_Abies_34",
+    "urls": [
+      "https://www.reddit.com/r/infertility/comments/1s41bc8/treatment_community_thread_thu_mar_26_am/ocklsqf/",
+      "https://www.reddit.com/r/IVF/comments/1s5bhkk/follicle_growth_and_count_setting_expectations/",
+      "https://www.reddit.com/r/IVF/comments/1s5bhkk/follicle_growth_and_count_setting_expectations/odb0boi/",
+      "https://www.reddit.com/r/IVF/comments/1sajba3/more_questions_about_monitoring_data_during_stims/",
+      "https://www.reddit.com/r/infertility/comments/1sb7e75/treatment_community_thread_fri_apr_03_am/oe2p3n0/",
+      "https://www.reddit.com/r/IVF/comments/1secsel/retrieval_protocol_whigh_amh/oeoyvdq/",
+      "https://www.reddit.com/r/IVF/comments/1sexcl9/massive_fertilization_dropoff_trigger_warninghigh/",
+      "https://www.reddit.com/r/IVF/comments/1sle2an/opn_blasts_tw_high_numbers/",
+      "https://www.reddit.com/r/IVFpositivity/comments/1str2il/final_egg_retrieval_results/",
+      "https://www.reddit.com/r/IVF/comments/1th1bk1/high_afc_what_was_your_gonalf_dosage/omlfn0m/",
+      "https://www.reddit.com/r/IVF/comments/1tt5pz1/e2_drop_at_the_end_of_stims/op0sfa6/",
+      "https://www.reddit.com/r/lineporn/comments/1w7f3oq/first_positive_ever_fet_2/"
+    ],
+    "stitched_post_count": 121,
+    "cycle_date_approx": "2026-04"
+  },
+  "patient_baseline": {
+    "age": 34.0,
+    "bmi": null,
+    "amh_ng_ml": 3.75,
+    "afc_total": 36,
+    "afc_right": 20,
+    "afc_left": 16,
+    "baseline_e2_pg_ml": 129.5,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": 6.38,
+    "diagnoses": [
+      "Unexplained infertility",
+      "High ovarian reserve / OHSS risk",
+      "Thin endometrium history post long-term progestin IUD"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist (Step-down / Coasting)",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": null,
+      "break_days_before_stim": 0,
+      "details": "Oral Estrace started 7 days post-ovulation through baseline/stim start"
+    },
+    "starting_gonadotropin_total_iu": 300.0,
+    "total_stim_days": 12,
+    "antagonist_drug": "Cetrotide (Cetrorelix)",
+    "antagonist_start_stim_day": 4,
+    "adjuncts": [
+      "Dexamethasone 0.5 mg daily",
+      "Post-retrieval Cetrotide for 7 days (OHSS prophylaxis)"
+    ],
+    "trigger": {
+      "stim_day": 12,
+      "trigger_category": "lupron_only",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron, 2x 80 units 12h apart)",
+          "dose": 160,
+          "unit": "units"
+        }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 3,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 129.5,
+        "p4_ng_ml": null,
+        "lh_miu_ml": 6.38,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 4.5,
+        "endometrium_pattern": "single",
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 36,
+        "small_unmeasured_note": "Baseline AFC 36 (Right: 20+, Left: 16; small and even)"
+      },
+      "notes": "CCRM Boston; baseline E2 129.5 pg/mL while still on luteal Estrace priming."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 4,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Starting dose Days 1-6"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Starting dose Days 1-10"
+        },
+        {
+          "drug": "Dexamethasone",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Daily oral adjunct"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Follistim 225 IU + Menopur 75 IU + Dexamethasone 0.5 mg."
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": 7,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Dexamethasone",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Added once daily starting Day 4"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 355.5,
+        "p4_ng_ml": null,
+        "lh_miu_ml": 4.56,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 5.2,
+        "endometrium_pattern": "trilaminar",
+        "right_follicles_mm": [
+          9.0,
+          9.0,
+          8.0,
+          8.0,
+          7.0,
+          7.0
+        ],
+        "left_follicles_mm": [
+          8.0,
+          7.0,
+          7.0,
+          7.0,
+          7.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 11,
+        "small_unmeasured_note": "Remaining ~25 antral follicles <7 mm"
+      },
+      "notes": "Stim Day 4 monitoring; instructed to start Cetrotide 0.25 mg right away."
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": 10,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Stepped down from 225 IU to 150 IU for Days 7-8"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Dexamethasone",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 6.7,
+        "endometrium_pattern": "trilaminar",
+        "right_follicles_mm": [
+          15.0,
+          13.0,
+          13.0,
+          12.0,
+          11.0,
+          11.0,
+          11.0,
+          11.0
+        ],
+        "left_follicles_mm": [
+          12.0,
+          11.0,
+          11.0,
+          11.0,
+          10.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 16,
+        "small_unmeasured_note": "Report also noted '9' smaller follicles on both left and right ovaries"
+      },
+      "notes": "Stim Day 7 scan; Follistim stepped down to 150 IU."
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": 12,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Stepped down from 150 IU to 75 IU on Day 9"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Dexamethasone",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": "AM+PM",
+          "dose_change_note": "Increased to twice daily (2x 0.25 mg) Days 9-11"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 2789.0,
+        "p4_ng_ml": 1.3,
+        "lh_miu_ml": 5.77,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 6.6,
+        "endometrium_pattern": "trilaminar",
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          16.0,
+          15.0,
+          15.0,
+          15.0,
+          14.0,
+          14.0,
+          14.0,
+          14.0,
+          14.0,
+          13.0,
+          13.0,
+          13.0,
+          13.0,
+          13.0,
+          13.0,
+          12.0,
+          12.0,
+          10.0
+        ],
+        "measured_follicle_count": 18,
+        "small_unmeasured_note": null
+      },
+      "notes": "Stim Day 9 monitoring; Cetrotide doubled to twice daily due to LH 5.77 / P4 1.3; Follistim tapered to 75 IU."
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": 13,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 37.5,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Stepped down from 75 IU to 37.5 IU on Day 10"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Reported 75 IU on Day 10 in two posts (37.5 IU in one post)"
+        },
+        {
+          "drug": "Dexamethasone",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": "AM+PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 3478.0,
+        "p4_ng_ml": 0.969,
+        "lh_miu_ml": 1.76,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 6.3,
+        "endometrium_pattern": "trilaminar",
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          17.0,
+          16.0,
+          16.0,
+          16.0,
+          15.0,
+          15.0,
+          15.0,
+          15.0,
+          15.0,
+          15.0,
+          15.0,
+          14.0,
+          14.0,
+          14.0,
+          14.0,
+          13.0,
+          13.0,
+          13.0,
+          13.0,
+          12.0,
+          12.0,
+          12.0,
+          11.0,
+          11.0,
+          11.0,
+          10.0,
+          10.0
+        ],
+        "measured_follicle_count": 27,
+        "small_unmeasured_note": null
+      },
+      "notes": "Stim Day 10 monitoring; P4 dropped from 1.3 to 0.969 after doubling Cetrotide."
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": 14,
+      "medications": [
+        {
+          "drug": "Menopur",
+          "dose": 37.5,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Follistim stopped; Menopur tapered to 37.5 IU"
+        },
+        {
+          "drug": "Dexamethasone",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": "AM+PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 4460.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 6.3,
+        "endometrium_pattern": "trilaminar",
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Stim Day 11 coasting/step-down; E2 peaked around 4460-4500 pg/mL."
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": 15,
+      "medications": [
+        {
+          "drug": "Menopur",
+          "dose": 37.5,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Dexamethasone",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "1x 0.25 mg on trigger day"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 4500.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 22,
+        "small_unmeasured_note": "22 follicles measured between 14-20 mm (mostly 16-20 mm, some 14-15 mm)"
+      },
+      "notes": "Triggered Day 12 at 8:00 PM with 80 units Lupron + second 80 units Lupron 12h later at 8:00 AM Day 13 (post-trigger E2 next morning was 3800 pg/mL)."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 39,
+    "mature_mii": 30,
+    "maturity_rate_pct": 76.9,
+    "fertilized_2pn": 15,
+    "fertilization_rate_pct": 50.0,
+    "day3_embryos": null,
+    "blastocysts_total": 18,
+    "blastocyst_rate_pct": 120.0,
+    "euploid_blasts": 12,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "39 eggs retrieved: 30 mature MII at retrieval (13 fertilized 2PN via ICSI) + 7 matured in vitro in the lab (2 more fertilized 2PN via ICSI, totaling 15 2PN). Lab also cultured a cohort of 0PN zygotes; 18 blastocysts biopsied/frozen (16 Day-5, 2 Day-6: 9 from 2PN + 9 from 0PN). PGT-A yielded 12 euploid blastocysts (4 female, 8 male; equal numbers from 2PN and 0PN). FET #1 (Day-5 5AA euploid) failed to implant; FET #2 positive first beta (232 at 9dp5dt) in Sept 2026."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 5,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

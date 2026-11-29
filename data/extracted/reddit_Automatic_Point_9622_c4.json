@@ -1,0 +1,305 @@
+{
+  "case_id": "reddit_Automatic_Point_9622_c4",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/DOR",
+    "author_handle": "Automatic-Point-9622",
+    "urls": [
+      "https://www.reddit.com/r/DOR/comments/1weddhk/duostim_2_and_period/",
+      "https://www.reddit.com/r/IVF/comments/z9w78e/duostim_did_your_luteal_phase_stim_take_way/p9z7s2d/",
+      "https://www.reddit.com/r/DOR/comments/1wi7u8e/duostim2_luteal_phase/",
+      "https://www.reddit.com/r/DOR/comments/1wiyz21/1st_cycle/pajxaf5/",
+      "https://www.reddit.com/r/IVF/comments/1wmwfg6/slow_follicle_growth_during_second_half_of_duostim/pbfv98o/",
+      "https://www.reddit.com/r/DOR/comments/1woa64c/ivf_struggles/pblykho/",
+      "https://www.reddit.com/r/DOR/comments/1xgm7k1/dor_ladies_what_ivf_or_stim_protocol_worked_for/19rqgd2wmgalh/",
+      "https://www.reddit.com/r/DOR/comments/1xgvliv/dor_amh_04_1_fertilized_egg_day_5_5aa_blastocyst/19rql0yr2rdvn/",
+      "https://www.reddit.com/r/DOR/comments/1xgxynk/follicles_at_trigger/19rqu1d9afmlg/",
+      "https://www.reddit.com/r/IVF/comments/1xtrg24/failed_transfer/19sholq3zqyzk/"
+    ],
+    "stitched_post_count": 108,
+    "cycle_date_approx": "2026-09"
+  },
+  "patient_baseline": {
+    "age": 36.0,
+    "bmi": null,
+    "amh_ng_ml": 0.318,
+    "afc_total": null,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": 16.0,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve",
+      "Recurrent pregnancy loss (3 chemicals, 1 ectopic/salpingectomy, 2 euploid FET chemicals)",
+      "Tubal factor (single remaining fallopian tube)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 4,
+    "protocol_type": "DuoStim (Luteal GnRH-Antagonist)",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": 2,
+      "details": "DuoStim Phase 2 luteal start on Sept 2, 2026 (2 days after Aug 31, 2026 follicular retrieval); general AFC range 3-6."
+    },
+    "starting_gonadotropin_total_iu": 600.0,
+    "total_stim_days": 16,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": null,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 17,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 80,
+          "unit": "units"
+        },
+        {
+          "drug": "Novarel",
+          "dose": 5000,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": null,
+    "dosing_pattern": "steady"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started luteal stim 2026-09-02."
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "5 follicles 9-12mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 13,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          16.9,
+          14.6
+        ],
+        "measured_follicle_count": 2,
+        "small_unmeasured_note": "Remaining follicles <=8mm"
+      },
+      "notes": "2026-09-14 scan."
+    },
+    {
+      "stim_day": 15,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 667.9,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [
+          19.0,
+          18.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 2,
+        "small_unmeasured_note": null
+      },
+      "notes": "2026-09-16 scan."
+    },
+    {
+      "stim_day": 16,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 700.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "2026-09-17 final stim day; triggered following day with Lupron 80u + Novarel 5,000 IU (plus second Lupron 80u dose next day)."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 4,
+    "mature_mii": 4,
+    "maturity_rate_pct": 100.0,
+    "fertilized_2pn": 3,
+    "fertilization_rate_pct": 75.0,
+    "day3_embryos": 3,
+    "blastocysts_total": 1,
+    "blastocyst_rate_pct": 33.3,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "ER 2026-09-20 (4th ER / DuoStim luteal phase): 4 retrieved, 4 MII, 3 fertilized, 1 untested Day-6 4AB blastocyst frozen."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

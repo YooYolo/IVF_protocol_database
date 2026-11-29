@@ -1,0 +1,396 @@
+{
+  "case_id": "reddit_allbustnoballs_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/infertility",
+    "author_handle": "allbustnoballs",
+    "urls": [
+      "https://www.reddit.com/r/infertility/comments/41air7/low_amh_questionhow_low_is_really_low/",
+      "https://www.reddit.com/r/infertility/comments/4o48ef/feelling_slightly_better_today_after_successful/",
+      "https://www.reddit.com/r/infertility/comments/4pye4j/sore_breasts_before_egg_retrieval/",
+      "https://www.reddit.com/r/infertility/comments/4qfq9w/7_fertilized_embryos_on_day_1_post_retrieval/",
+      "https://www.reddit.com/r/InfertilityBabies/comments/4qoyva/what_was_your_experience_with_a_fresh_transfer/",
+      "https://www.reddit.com/r/whatworkedforme/comments/6m97yi/azospermia_plus_mildly_low_amh_donor_sperm_ivficsi/",
+      "https://www.reddit.com/r/InfertilityBabies/comments/9tdak9/any_ivf_success_stories_with_a_2bb_graded_embryo/"
+    ],
+    "stitched_post_count": 147,
+    "cycle_date_approx": "2016-06"
+  },
+  "patient_baseline": {
+    "age": 31.0,
+    "bmi": null,
+    "amh_ng_ml": 1.2,
+    "afc_total": 18,
+    "afc_right": 10,
+    "afc_left": 8,
+    "baseline_e2_pg_ml": 29.0,
+    "baseline_fsh_iu_l": 5.25,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Severe male factor infertility (azoospermia secondary to prior leukemia chemotherapy; using donor sperm)",
+      "Mildly low ovarian reserve for age (AMH 0.96 ng/mL in Jan 2016, repeat 1.2 ng/mL in spring 2016)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "Long Lupron",
+    "priming": {
+      "type": "OCP",
+      "duration_days": 20,
+      "break_days_before_stim": 7,
+      "details": "OCPs CD3-CD22 overlapping Lupron 10 units daily starting CD16; decreased Lupron to 5 units 4 days after last OCP; started stims 7 days after last OCP (2016-06-18)."
+    },
+    "starting_gonadotropin_total_iu": 300.0,
+    "total_stim_days": 9,
+    "antagonist_drug": null,
+    "antagonist_start_stim_day": null,
+    "adjuncts": [
+      "Leuprolide Acetate (Lupron) 10 units suppression -> 5 units daily during stims"
+    ],
+    "trigger": {
+      "stim_day": 9,
+      "trigger_category": "hcg_only",
+      "medications": [
+        {
+          "drug": "Ovidrel",
+          "dose": 500,
+          "unit": "mcg"
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 350,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI",
+    "dosing_pattern": "step_down"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 10.0,
+          "unit": "units",
+          "timing": null,
+          "dose_change_note": "Reduced to 5 units starting next day"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 24.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 1.4,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 18,
+        "small_unmeasured_note": "10 and 8 microfollicles on ovaries at suppression check (2016-06-14)"
+      },
+      "notes": "Baseline suppression check prior to starting gonadotropins."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 5.0,
+          "unit": "units",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Gonal-F 225 IU + Menopur 75 IU on 2016-06-18 evening (continued through stim day 4)."
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Stepped down 225 -> 150 IU due to rising estradiol"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 5.0,
+          "unit": "units",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 731.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 6.7,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          12.0,
+          12.0,
+          11.5,
+          10.0,
+          10.0
+        ],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "Right: 3 <10mm, 1 micro; Left: 4 <10mm, 2 micro"
+      },
+      "notes": "Scan 4 days after start of stims (2016-06-22)."
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 5.0,
+          "unit": "units",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1408.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 6.7,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          16.5,
+          15.5,
+          15.0,
+          14.5,
+          13.0,
+          12.5,
+          12.5,
+          10.5,
+          10.5
+        ],
+        "left_follicles_mm": [
+          13.0,
+          12.5,
+          11.5,
+          11.5,
+          9.5
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 14,
+        "small_unmeasured_note": null
+      },
+      "notes": "Monitoring scan 2 days later (2016-06-24)."
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 5.0,
+          "unit": "units",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 2572.0,
+        "p4_ng_ml": 1.6,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 7.2,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          17.5,
+          17.5,
+          17.0,
+          16.0,
+          15.0,
+          15.0,
+          15.0,
+          14.0,
+          13.0,
+          13.0,
+          12.0
+        ],
+        "left_follicles_mm": [
+          16.0,
+          15.5,
+          14.5,
+          13.5,
+          11.5,
+          11.0,
+          11.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 18,
+        "small_unmeasured_note": null
+      },
+      "notes": "Portal copy-paste scan on 2016-06-25."
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Ovidrel",
+          "dose": 500.0,
+          "unit": "mcg",
+          "timing": "PM",
+          "dose_change_note": "Ovidrel x2 trigger"
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 350.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Co-trigger FSH booster with Ovidrel trigger"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Triggered Sunday night 2016-06-26 with Ovidrel x2 + 350 IU Gonal-F for Tuesday morning 2016-06-28 retrieval."
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 6488.0,
+        "p4_ng_ml": 7.5,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Post-trigger / pre-retrieval labs on 2016-06-27."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 11,
+    "mature_mii": 9,
+    "maturity_rate_pct": 81.8,
+    "fertilized_2pn": 7,
+    "fertilization_rate_pct": 77.8,
+    "day3_embryos": null,
+    "blastocysts_total": 4,
+    "blastocyst_rate_pct": 57.1,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 1,
+    "notes": "Donor sperm ICSI: 11 retrieved, 9 mature, 7 fertilized -> 4 blastocysts (Day-5 4AB fresh transfer failed; frozen Day-5 3AB, Day-5 2BB, Day-6 4AB). Medicated FET #1 in Sept 2016 of Day-6 4AB (thawed as 3AB) resulted in a healthy singleton daughter born May 19, 2017. Subsequent FET #2 in fall 2018 failed; 1 frozen 2BB blastocyst remained."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

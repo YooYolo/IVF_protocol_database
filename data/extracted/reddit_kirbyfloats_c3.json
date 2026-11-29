@@ -1,0 +1,292 @@
+{
+  "case_id": "reddit_kirbyfloats_c3",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF + r/AskEmbryologists + r/InfertilityBabies",
+    "author_handle": "kirbyfloats",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/x1os4j/double_dual_trigger/",
+      "https://www.reddit.com/r/IVF/comments/xm7nls/20k_hcg_trigger_period/",
+      "https://www.reddit.com/r/IVF/comments/xonxrs/ivf_roller_coaster_strikes_again_bad/",
+      "https://www.reddit.com/r/IVF/comments/xoopqd/med_donation_dc/",
+      "https://www.reddit.com/r/IVF/comments/xqfrf3/awful_fertilization_fluke/",
+      "https://www.reddit.com/r/AskEmbryologists/comments/xqh7bz/fertilization_fail_would_love_some_answers/",
+      "https://www.reddit.com/r/IVF/comments/yp8kdj/friends_with_low_amh_or_afc/ivkp1qy/"
+    ],
+    "stitched_post_count": 120,
+    "cycle_date_approx": "2022-09"
+  },
+  "patient_baseline": {
+    "age": 34.0,
+    "bmi": null,
+    "amh_ng_ml": 0.6,
+    "afc_total": 12,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve (AMH ~0.6 ng/mL)",
+      "Prior ruptured ectopic pregnancy",
+      "Prior low follicle-to-oocyte yield on 10k hCG triggers"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 3,
+    "protocol_type": "GnRH-Antagonist + Clomid + Omnitrope",
+    "priming": {
+      "type": "Other",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Natural start (no estrogen or OCP suppression) with Omnitrope (HGH) priming"
+    },
+    "starting_gonadotropin_total_iu": 450.0,
+    "total_stim_days": 6,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": 4,
+    "adjuncts": [
+      "Omnitrope (HGH)",
+      "Clomid"
+    ],
+    "trigger": {
+      "stim_day": 7,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Pregnyl (hCG)",
+          "dose": 20000,
+          "unit": "IU"
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 1.6,
+          "unit": "mL"
+        }
+      ],
+      "hours_before_retrieval": 37.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          10.0
+        ],
+        "left_follicles_mm": [
+          10.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 12,
+        "small_unmeasured_note": "AFC 12 at natural-start baseline, with 1 follicle on each ovary already at 10 mm"
+      },
+      "notes": "Baseline scan: AFC 12 with two 10 mm follicles (one on each side) already growing at start"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Started 300 IU"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Started 150 IU"
+        },
+        {
+          "drug": "Clomid",
+          "dose": null,
+          "unit": "oral",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Omnitrope",
+          "dose": null,
+          "unit": "injection",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Gonal-F 300 IU + Menopur 150 IU + Clomid + Omnitrope"
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "Started antagonist Day 4"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          16.0,
+          16.0
+        ],
+        "measured_follicle_count": 2,
+        "small_unmeasured_note": "2 lead follicles already at 16 mm on Day 4 (rapid asynchronous growth)"
+      },
+      "notes": "Stim Day 4 scan: 2 lead follicles raced ahead to 16 mm"
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "6th and final day of stimulation"
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Pregnyl (hCG)",
+          "dose": 20000.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Double-dose hCG + Lupron dual trigger"
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 1.6,
+          "unit": "mL",
+          "timing": "PM",
+          "dose_change_note": "Dual trigger"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          24.0
+        ],
+        "measured_follicle_count": 6,
+        "small_unmeasured_note": "6 mature-sized follicles, largest 24 mm"
+      },
+      "notes": "Day 7 trigger day: 6 mature-sized follicles (lead 24 mm); triggered with 20,000 IU Pregnyl + 1.6 mL Lupron"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 6,
+    "mature_mii": 4,
+    "maturity_rate_pct": 66.7,
+    "fertilized_2pn": 0,
+    "fertilization_rate_pct": 0.0,
+    "day3_embryos": 0,
+    "blastocysts_total": 0,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "CCRM NoVa Round 3: 6 eggs retrieved from 6 mature-sized follicles (100% follicle yield with 20k hCG + Lupron trigger) -> 4 MII at retrieval (+ 2 matured overnight) -> 0 normal 2PN fertilization via ICSI (5x 0PN, 1x 3PN; eggs noted to be dysmorphic/unevenly sized after rapid 6-day stim; all arrested -> 0 blasts, 0 live births from Round 3). Note: patient later achieved a live birth in Feb 2024 from her 6th retrieval at Weill Cornell."
+  }
+}

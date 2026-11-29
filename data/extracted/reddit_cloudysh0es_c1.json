@@ -1,0 +1,117 @@
+{
+  "case_id": "reddit_cloudysh0es_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/infertility",
+    "author_handle": "cloudysh0es",
+    "urls": [
+      "https://www.reddit.com/r/infertility/comments/e71h3m/first_egg_retrieval_only_4_mature_was_i_triggered/"
+    ],
+    "stitched_post_count": 13,
+    "cycle_date_approx": "2019-12"
+  },
+  "patient_baseline": {
+    "age": 32,
+    "bmi": null,
+    "amh_ng_ml": 2.84,
+    "afc_total": 11,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Elective fertility preservation", "Hyperprolactinemia (medicated)"],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist (Luteal Estrogen Primed)",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": 7,
+      "break_days_before_stim": null,
+      "details": "1 week of luteal estrogen priming prior to CD4 start"
+    },
+    "starting_gonadotropin_total_iu": 225,
+    "total_stim_days": 11,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 6,
+    "adjuncts": ["DHEA"],
+    "trigger": {
+      "stim_day": 12,
+      "trigger_category": "lupron_only",
+      "medications": [{ "drug": "Decapeptyl (GnRH agonist)", "dose": 0.2, "unit": "mg" }],
+      "hours_before_retrieval": 34.0
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": 4,
+      "medications": [
+        { "drug": "Follistim (Puregon)", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": "Steady 150 IU throughout" },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": "Steady 75 IU throughout" }
+      ],
+      "hormones": {},
+      "ultrasound": { "measured_follicle_count": 11 },
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 9,
+      "medications": [
+        { "drug": "Follistim (Puregon)", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Ganirelix", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": "Added Day 6" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": 13,
+      "medications": [
+        { "drug": "Follistim (Puregon)", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Ganirelix", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 2603.0, "p4_ng_ml": 0.44 },
+      "ultrasound": {
+        "combined_follicles_mm": [16.0, 15.0, 14.3, 13.6, 12.9, 12.2, 11.5, 10.8, 10.1, 9.5, 8.9, 8.2, 7.6],
+        "measured_follicle_count": 13,
+        "small_unmeasured_note": "13 follicles ranging from 7.6 mm to 16.0 mm"
+      },
+      "notes": "Added 1 more day of stims"
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": 15,
+      "medications": [
+        { "drug": "Decapeptyl (GnRH agonist)", "dose": 0.2, "unit": "mg", "timing": "PM", "dose_change_note": "Switched from planned dual trigger to GnRH-agonist only" }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "right_follicles_mm": [23.0, 19.0, 19.0, 19.0, 16.0, 15.0, 10.0],
+        "left_follicles_mm": [21.0, 21.0, 19.0, 17.0, 11.0],
+        "measured_follicle_count": 12
+      },
+      "notes": "Retrieval at 34 hours post agonist-only trigger without post-trigger LH check"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 9,
+    "mature_mii": 4,
+    "maturity_rate_pct": 44.4,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Egg freezing cycle: dropping Ovitrelle (hCG) to agonist-only Decapeptyl 0.2mg + 34h retrieval interval resulted in 44.4% maturity (4/9 MII frozen) despite 7 follicles >=19mm."
+  }
+}

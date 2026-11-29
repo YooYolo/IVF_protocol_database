@@ -1,0 +1,13 @@
+#!/usr/bin/env zsh
+# Convenience launcher for the IVF Longitudinal Data Crawler Terminal App & CLI.
+# Automatically uses the IVF_protocol_database Conda environment if present.
+
+set -e
+REPO_DIR="${0:A:h}"
+CONDA_PY="$HOME/miniconda3/envs/IVF_protocol_database/bin/python"
+
+if [[ -x "$CONDA_PY" ]]; then
+  exec "$CONDA_PY" "$REPO_DIR/crawl_cli.py" "$@"
+else
+  exec python3 "$REPO_DIR/crawl_cli.py" "$@"
+fi

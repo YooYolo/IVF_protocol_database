@@ -1,0 +1,218 @@
+{
+  "case_id": "reddit_Specialist_Band1633_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/DOR",
+    "author_handle": "Specialist-Band1633",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1x1cldy/dor_ladies_would_you_proceed_with_only_3/",
+      "https://www.reddit.com/r/DOR/comments/1x1crbu/would_you_proceed_with_only_3_follicles/peskyb1/",
+      "https://www.reddit.com/r/DOR/comments/1x39ygo/26mm_follicle_overmature/pfc1pqi/",
+      "https://www.reddit.com/r/DOR/comments/1x584jl/afc_of_8_but_only_1_dominant_follicle_on_day_7_of/pgl9brw/",
+      "https://www.reddit.com/r/DOR/comments/1x6g0yd/any_6_cell_embryos_at_day_3_make_it_to_blast/",
+      "https://www.reddit.com/r/DOR/comments/1xo1zrm/everythings_riding_on_my_one_4bb_embryo/"
+    ],
+    "stitched_post_count": 22,
+    "cycle_date_approx": "2026-10"
+  },
+  "patient_baseline": {
+    "age": 36.0,
+    "bmi": null,
+    "amh_ng_ml": 0.42,
+    "afc_total": 4,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve",
+      "Male factor infertility (32% sperm DNA fragmentation)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": null,
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Australian AMH 3.0 pmol/L converted to 0.42 ng/mL (/ 7.14; prior AMH 1.4 pmol/L = 0.20 ng/mL); long-acting Elonva 150 mcg on SD1 followed by Pergoveris 300 IU daily from SD7."
+    },
+    "starting_gonadotropin_total_iu": 300.0,
+    "total_stim_days": 9,
+    "antagonist_drug": null,
+    "antagonist_start_stim_day": null,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 9,
+      "trigger_category": "dual_trigger",
+      "medications": [],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI",
+    "dosing_pattern": "step_up"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 4,
+        "small_unmeasured_note": null
+      },
+      "notes": "Baseline AFC 4; AMH 3.0 pmol/L (0.42 ng/mL)."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Elonva (Corifollitropin alfa)",
+          "dose": 150.0,
+          "unit": "mcg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 7,
+        "small_unmeasured_note": null
+      },
+      "notes": "Early stimulation scan."
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Started daily top-up after Elonva"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          27.0,
+          17.0,
+          17.0,
+          14.0
+        ],
+        "measured_follicle_count": 4,
+        "small_unmeasured_note": null
+      },
+      "notes": "2026-10-09/10 trigger day scan."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 3,
+    "mature_mii": 3,
+    "maturity_rate_pct": 100.0,
+    "fertilized_2pn": 3,
+    "fertilization_rate_pct": 100.0,
+    "day3_embryos": 3,
+    "blastocysts_total": 1,
+    "blastocyst_rate_pct": 33.3,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "ER 2026-10-11: 3 retrieved, 3 MII, 3 fertilized, 3 Day-3 embryos (1x 8-cell, 2x 6-cell) -> 1 untested Day-6 4BB blastocyst frozen (FET booked 2026-11-11)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": false,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": [
+      "daily_monitoring.serial_e2(found=0,min=2)"
+    ]
+  }
+}

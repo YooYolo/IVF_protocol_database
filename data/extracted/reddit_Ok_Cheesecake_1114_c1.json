@@ -1,0 +1,165 @@
+{
+  "case_id": "reddit_Ok_Cheesecake_1114_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/DOR",
+    "author_handle": "Ok-Cheesecake-1114",
+    "urls": [
+      "https://www.reddit.com/r/DOR/comments/1sopr9n/please_help_me_understand_why_my_er_was_so_bad/"
+    ],
+    "stitched_post_count": 37,
+    "cycle_date_approx": "2023"
+  },
+  "patient_baseline": {
+    "age": 33.0,
+    "bmi": null,
+    "amh_ng_ml": 0.26,
+    "afc_total": null,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": null,
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Baseline AFC range 1-3 (not averaged); Gonal-F 300 IU monotherapy throughout."
+    },
+    "starting_gonadotropin_total_iu": 300.0,
+    "total_stim_days": null,
+    "antagonist_drug": null,
+    "antagonist_start_stim_day": null,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": null,
+      "trigger_category": null,
+      "medications": [],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": null,
+    "dosing_pattern": "steady"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 3,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 6,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 8,
+    "mature_mii": 6,
+    "maturity_rate_pct": 75.0,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "8 eggs retrieved: 6 mature MII and 2 immature oocytes."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": false,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": [
+      "daily_monitoring.serial_e2(found=0,min=2)"
+    ]
+  }
+}

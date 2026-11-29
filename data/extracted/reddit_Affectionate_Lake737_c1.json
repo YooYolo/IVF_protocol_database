@@ -1,0 +1,271 @@
+{
+  "case_id": "reddit_Affectionate_Lake737_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Affectionate_Lake737",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1ja8zaz/antral_follicle_count/",
+      "https://www.reddit.com/r/IVF/comments/1jbttgy/progesterone_levels/",
+      "https://www.reddit.com/r/IVF/comments/1jdbrpz/are_lh_and_e2_too_high_im_so_worried/",
+      "https://www.reddit.com/r/IVF/comments/1jgov9c/freaking_out/",
+      "https://www.reddit.com/r/IVF/comments/1jjk2rj/fresh_or_frozen/",
+      "https://www.reddit.com/r/IVF/comments/1jspd00/untested_embryos_success/",
+      "https://www.reddit.com/r/pregnant/comments/1u96gsa/36_weeks_worried_about_babys_growth/"
+    ],
+    "stitched_post_count": 112,
+    "cycle_date_approx": "2025-03"
+  },
+  "patient_baseline": {
+    "age": 27.0,
+    "bmi": null,
+    "amh_ng_ml": 1.63,
+    "afc_total": null,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 51.3,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": 6.29,
+    "diagnoses": [
+      "Severe male factor infertility",
+      "Hypothyroidism / Hashimoto's thyroiditis",
+      "Elevated uterine NK cells"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Unprimed Cycle Day 2 start with single Elonva (corifollitropin alfa) depot injection followed by Puregon"
+    },
+    "starting_gonadotropin_total_iu": null,
+    "total_stim_days": 10,
+    "antagonist_drug": "Orgalutran (Ganirelix)",
+    "antagonist_start_stim_day": 6,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 10,
+      "trigger_category": null,
+      "medications": [],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 2,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 51.3,
+        "p4_ng_ml": 0.35,
+        "lh_miu_ml": 6.29,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "CD2 baseline ultrasound: Right 1x6mm + a few smaller; Left 2x6mm, 2x5mm + 2 smaller (baseline E2 51.29 pg/mL)"
+      },
+      "notes": "Kept right_follicles_mm/left_follicles_mm empty on SD0 so baseline antral sizes are not counted as stim follicle scans"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 2,
+      "medications": [
+        {
+          "drug": "Elonva (Corifollitropin alfa)",
+          "dose": null,
+          "unit": "depot injection",
+          "timing": "daily",
+          "dose_change_note": "Single long-acting FSH depot injection on Cycle Day 2"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": 5,
+      "medications": [
+        {
+          "drug": "Puregon (Follitropin beta)",
+          "dose": 200.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Added Puregon 200 IU on Cycle Day 5"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 407.0,
+        "p4_ng_ml": 1.4,
+        "lh_miu_ml": 3.01,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          11.0,
+          9.0,
+          9.0,
+          9.0,
+          8.0,
+          8.0,
+          8.0,
+          8.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0,
+          6.0
+        ],
+        "measured_follicle_count": 14,
+        "small_unmeasured_note": "14 follicles measured across both ovaries on CD5"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": 6,
+      "medications": [
+        {
+          "drug": "Puregon (Follitropin beta)",
+          "dose": 250.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Puregon 200 -> 250 IU step-up on Cycle Day 6"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 7,
+      "medications": [
+        {
+          "drug": "Puregon (Follitropin beta)",
+          "dose": 250.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Orgalutran (Ganirelix)",
+          "dose": null,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": "Started Orgalutran on Cycle Day 7"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1019.0,
+        "p4_ng_ml": 0.87,
+        "lh_miu_ml": 12.31,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 10,
+        "small_unmeasured_note": "About 10 follicles across both ovaries measuring 10-12mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": 10,
+      "medications": [
+        {
+          "drug": "Orgalutran (Ganirelix)",
+          "dose": null,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": "4th evening Orgalutran injection (partial syringe leakage noted)"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": 2.2,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 14,
+        "small_unmeasured_note": "14 follicles seen on pre-trigger ultrasound; elevated P4 2.2 ng/mL prompted freeze-all plan"
+      },
+      "notes": null
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 13,
+    "mature_mii": 12,
+    "maturity_rate_pct": 92.3,
+    "fertilized_2pn": 9,
+    "fertilization_rate_pct": 75.0,
+    "day3_embryos": 9,
+    "blastocysts_total": 4,
+    "blastocyst_rate_pct": 44.4,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "ICSI + IMSI + MACS: 13 eggs retrieved from 15 follicles, 12 MII, 9 fertilized; 3 embryos frozen on Day 3 and 6 cultured to Day 5 yielding 4 frozen Day-5 blastocysts (untested). First FET of 2 blasts failed; second FET resulted in ongoing singleton pregnancy at 36 weeks gestation (not yet delivered as of latest post)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

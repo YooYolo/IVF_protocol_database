@@ -1,0 +1,157 @@
+{
+  "case_id": "reddit_justaquesodilla_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "justaquesodilla",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1wocu5n/queer_37f_waiting_for_pgta_results/"
+    ],
+    "stitched_post_count": 1,
+    "cycle_date_approx": "2026"
+  },
+  "patient_baseline": {
+    "age": 37,
+    "bmi": null,
+    "amh_ng_ml": 1.54,
+    "afc_total": null,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 29.67,
+    "baseline_fsh_iu_l": 5.65,
+    "baseline_lh_miu_ml": 8.71,
+    "diagnoses": ["Social infertility (donor sperm)", "No known female factor"],
+    "genetic_testing_plan": ["PGT-A"]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "PPOS (Progestin-Primed Ovarian Stimulation)",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": null
+    },
+    "starting_gonadotropin_total_iu": 450,
+    "total_stim_days": 10,
+    "antagonist_drug": "Provera (20 mg)",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        { "drug": "Leuprolide Acetate (Lupron)", "dose": 80, "unit": "units" },
+        { "drug": "hCG", "dose": 2500, "unit": "IU" }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 3,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 29.67,
+        "p4_ng_ml": null,
+        "lh_miu_ml": 8.71,
+        "fsh_iu_l": 5.65
+      },
+      "ultrasound": {},
+      "notes": "Baseline Day 3 Inhibin B: 84.9 pg/mL"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "daily", "dose_change_note": "Start" },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "daily", "dose_change_note": "Start" },
+        { "drug": "Provera", "dose": 20, "unit": "mg", "timing": "daily", "dose_change_note": "Start" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": "10 days of stims"
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Provera", "dose": 20, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 218.0 },
+      "ultrasound": {
+        "endometrium_mm": 5.8,
+        "right_follicles_mm": [11, 10, 9],
+        "left_follicles_mm": [8, 8],
+        "measured_follicle_count": 5
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Provera", "dose": 20, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 580.0 },
+      "ultrasound": {
+        "endometrium_mm": 8.3,
+        "right_follicles_mm": [15, 14, 14, 14, 11, 11, 9],
+        "left_follicles_mm": [13, 12, 12, 12, 12, 12, 12, 11, 10],
+        "measured_follicle_count": 16
+      },
+      "notes": "Tight, synchronous mid-stim cohort (10-15 mm)"
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Leuprolide Acetate (Lupron)", "dose": 80, "unit": "units", "timing": "PM", "dose_change_note": "Dual trigger" },
+        { "drug": "hCG", "dose": 2500, "unit": "IU", "timing": "PM", "dose_change_note": "Dual trigger" }
+      ],
+      "hormones": { "e2_pg_ml": 1867.0 },
+      "ultrasound": {
+        "right_follicles_mm": [23, 21, 20, 20, 17, 17, 16, 16, 14],
+        "left_follicles_mm": [20, 19, 18, 17, 17, 16, 15, 14, 13, 11],
+        "measured_follicle_count": 19
+      },
+      "notes": "15 of 19 measured follicles >= 15 mm at trigger"
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": { "p4_ng_ml": 10.9, "lh_miu_ml": 15.7 },
+      "ultrasound": {},
+      "notes": "Post-trigger labs"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 21,
+    "mature_mii": 19,
+    "maturity_rate_pct": 90.5,
+    "fertilized_2pn": 14,
+    "fertilization_rate_pct": 73.7,
+    "day3_embryos": null,
+    "blastocysts_total": 6,
+    "blastocyst_rate_pct": 42.9,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "notes": "3 Day-5 blasts + 3 Day-6 blasts biopsied; 90.5% MII with 2500 IU hCG + 80u Lupron dual trigger."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

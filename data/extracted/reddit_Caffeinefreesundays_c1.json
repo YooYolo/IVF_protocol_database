@@ -1,0 +1,242 @@
+{
+  "case_id": "reddit_Caffeinefreesundays_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF + r/DOR",
+    "author_handle": "Caffeinefreesundays",
+    "urls": [
+      "https://www.reddit.com/r/DOR/comments/1q4lbc3/starting_stims_on_cd_5_or_6/",
+      "https://www.reddit.com/r/IVF/comments/1qkmjr0/dor_asynchronous_and_same_meds/",
+      "https://www.reddit.com/r/DOR/comments/1qpfuod/to_icsi_or_not_to_icsi/",
+      "https://www.reddit.com/r/DOR/comments/1qpfuod/to_icsi_or_not_to_icsi/o2rfizj/",
+      "https://www.reddit.com/r/IVF/comments/1qvzleo/low_amh_ivf_success/o3pu2xx/",
+      "https://www.reddit.com/r/IVF/comments/1r6d2j1/immune_reactiondysautonomia_tw_chemical/"
+    ],
+    "stitched_post_count": 46,
+    "cycle_date_approx": "2026-01"
+  },
+  "patient_baseline": {
+    "age": 31.0,
+    "bmi": null,
+    "amh_ng_ml": 0.31,
+    "afc_total": 7,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve (AMH 2.2 pmol/L = 0.31 ng/mL, AFC 7)",
+      "Suspected endometriosis",
+      "Male factor infertility (low sperm motility)",
+      "Dysautonomia"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "Long GnRH-Agonist",
+    "priming": {
+      "type": "Other",
+      "duration_days": 14,
+      "break_days_before_stim": null,
+      "details": "Long downregulation with Synarel (nafarelin) nasal spray starting CD21 of preceding cycle (~2 weeks before starting stims on ~CD5-6)"
+    },
+    "starting_gonadotropin_total_iu": 300.0,
+    "total_stim_days": 14,
+    "antagonist_drug": "Synarel (Nafarelin nasal spray)",
+    "antagonist_start_stim_day": null,
+    "adjuncts": [
+      "Rekovelle 10 mcg added Stim Day 8"
+    ],
+    "trigger": {
+      "stim_day": 14,
+      "trigger_category": "hcg_only",
+      "medications": [
+        {
+          "drug": "Ovitrelle (r-hCG)",
+          "dose": 250,
+          "unit": "mcg"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 7,
+        "small_unmeasured_note": null
+      },
+      "notes": "Baseline AFC 7, original AMH 2.2 pmol/L (/7.14 = 0.31 ng/mL); no blood monitoring during stims in Sweden"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 5,
+      "medications": [
+        {
+          "drug": "Bemfola (rFSH)",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Started Bemfola 300 IU on ~CD5-6"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Bemfola 300 IU after Synarel nasal spray downregulation"
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 12,
+      "medications": [
+        {
+          "drug": "Bemfola (rFSH)",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Rekovelle (follitropin delta)",
+          "dose": 10.0,
+          "unit": "mcg",
+          "timing": "daily",
+          "dose_change_note": "Added Rekovelle 10 mcg on Stim Day 8 (stepped up gonadotropins)"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          13.0,
+          13.0,
+          10.0
+        ],
+        "measured_follicle_count": 3,
+        "small_unmeasured_note": "3 measurable follicles (13, 13, 10 mm) + 8 small follicles (11 visible total)"
+      },
+      "notes": "Stim Day 8 scan: 2x13 mm, 1x10 mm + 8 small; added Rekovelle 10 mcg alongside Bemfola 300 IU"
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": 16,
+      "medications": [
+        {
+          "drug": "Bemfola (rFSH)",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Rekovelle (follitropin delta)",
+          "dose": 10.0,
+          "unit": "mcg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          20.0,
+          20.0,
+          13.0,
+          12.0
+        ],
+        "measured_follicle_count": 4,
+        "small_unmeasured_note": "4 measurable follicles (20, 20, 13, 12 mm) + 6-7 smaller follicles"
+      },
+      "notes": "Stim Day 12 final scan: 2x20 mm, 1x13 mm, 1x12 mm"
+    },
+    {
+      "stim_day": 14,
+      "cycle_day": 18,
+      "medications": [
+        {
+          "drug": "Ovitrelle (r-hCG)",
+          "dose": 250.0,
+          "unit": "mcg",
+          "timing": "PM",
+          "dose_change_note": "Ovitrelle trigger after 14 days of stims"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Triggered on Monday after 14 days of stims (13-14 days reported) for Wednesday retrieval (2026-01-28)"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 4,
+    "mature_mii": 4,
+    "maturity_rate_pct": 100.0,
+    "fertilized_2pn": 4,
+    "fertilization_rate_pct": 100.0,
+    "day3_embryos": null,
+    "blastocysts_total": 1,
+    "blastocyst_rate_pct": 25.0,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Sweden state-funded IVF Cycle 1: 4 eggs retrieved from 4 measurable follicles -> all 4 mature (MII) and fertilized via ICSI -> 1 transferred fresh as a fast-dividing Day-2 embryo (implanted, ended in chemical pregnancy at 4w3d) + 1 Day-5 blastocyst frozen (untested; later casual comment summarized '2 embryos/blasts' referring to the fresh D2 + frozen D5 blast; 1 blast remains frozen)."
+  }
+}

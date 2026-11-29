@@ -1,0 +1,226 @@
+{
+  "case_id": "reddit_Astronomical_Unit_c3",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Astronomical_Unit",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1tsjd9y/microdose_lupron_flare_cycle_going_slower_than/",
+      "https://www.reddit.com/r/IVF/comments/1tt2km5/slow_microdose_lupron_flare_cycle_anyone_else/opc50y2/",
+      "https://www.reddit.com/r/IVF/comments/1u19o0p/back_to_back_retrievals_did_your_egg_numbers_drop/oqq18rx/",
+      "https://www.reddit.com/r/IVF/comments/1uc6yv8/using_20k_hcg_trigger/",
+      "https://www.reddit.com/r/IVF/comments/1tt2km5/slow_microdose_lupron_flare_cycle_anyone_else/ovc4hst/",
+      "https://www.reddit.com/r/IVF/comments/1tt2km5/slow_microdose_lupron_flare_cycle_anyone_else/ovc8j4i/"
+    ],
+    "stitched_post_count": 65,
+    "cycle_date_approx": "2026-06"
+  },
+  "patient_baseline": {
+    "age": 33.0,
+    "bmi": null,
+    "amh_ng_ml": 0.77,
+    "afc_total": null,
+    "afc_right": 6,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": 15.2,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve (DOR) / elevated FSH",
+      "Mild male factor infertility"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 3,
+    "protocol_type": "Microdose Lupron Flare (Estradiol Primed)",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": 9,
+      "break_days_before_stim": null,
+      "details": "1 mg oral estradiol daily for 9-10 days prior to period"
+    },
+    "starting_gonadotropin_total_iu": 600.0,
+    "total_stim_days": 15,
+    "antagonist_drug": "Microdose Lupron",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [
+      "Microdose Lupron 40 mcg BID (80 mcg/day)"
+    ],
+    "trigger": {
+      "stim_day": 15,
+      "trigger_category": "hcg_only",
+      "medications": [
+        {
+          "drug": "hCG (Pregnyl)",
+          "dose": 10000,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Microdose Lupron",
+          "dose": 80.0,
+          "unit": "mcg",
+          "timing": "BID (40 mcg x2)",
+          "dose_change_note": "40 mcg/0.2 mL twice daily"
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Started 450 IU"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Started 150 IU"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Microdose Lupron",
+          "dose": 80.0,
+          "unit": "mcg",
+          "timing": "BID (40 mcg x2)",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 525.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Increased Gonal-F 450 -> 525 IU on Stim Day 7"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 267.47,
+        "p4_ng_ml": 0.31,
+        "lh_miu_ml": 2.66,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 7.6,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          9.2
+        ],
+        "left_follicles_mm": [
+          6.9
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 20,
+        "small_unmeasured_note": "20 follicles counted total (Right ovary: 15 follicles, largest 9.2 mm; Left ovary: 5 follicles, largest 6.9 mm)"
+      },
+      "notes": "Right ovary jumped 6 -> 9 -> 15 follicles; Gonal-F bumped to 525 IU"
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Microdose Lupron",
+          "dose": 80.0,
+          "unit": "mcg",
+          "timing": "BID (40 mcg x2)",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 525.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 22,
+        "small_unmeasured_note": "22 follicles total; 7 follicles measuring 9-11 mm; E2 more than doubled from SD7"
+      },
+      "notes": null
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 16,
+    "mature_mii": 8,
+    "maturity_rate_pct": 50.0,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Stimmed 15 days on Microdose Lupron flare: 16 eggs retrieved, 8 mature MII (50% maturity attributed to triggering slightly early due to clinic anesthesia schedule; described as her most successful cycle)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": false,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": [
+      "daily_monitoring.serial_e2(found=1,min=2)"
+    ]
+  }
+}

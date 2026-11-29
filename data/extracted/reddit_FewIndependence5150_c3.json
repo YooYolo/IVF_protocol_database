@@ -1,0 +1,250 @@
+{
+  "case_id": "reddit_FewIndependence5150_c3",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "FewIndependence5150",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1ui2k3j/rantlooking_for_kind_advice/",
+      "https://www.reddit.com/r/IVF/comments/1v4gp6f/unsure_of_next_steps/",
+      "https://www.reddit.com/r/IVF/comments/1vw5o60/disintegrated_eggs_at_er/p5gl1bx/",
+      "https://www.reddit.com/r/IVF/comments/1vw5o60/disintegrated_eggs_at_er/p5h3jtd/"
+    ],
+    "stitched_post_count": 23,
+    "cycle_date_approx": "2026-06"
+  },
+  "patient_baseline": {
+    "age": 35.0,
+    "bmi": null,
+    "amh_ng_ml": 2.05,
+    "afc_total": 19,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Stage 4 endometriosis with bilateral tubal blockage",
+      "Hyperprolactinemia (pituitary microadenoma, on cabergoline)",
+      "Uterine fibroids (1.5 cm intramural FIGO 2-3)",
+      "X-linked CMT carrier (PGT-M)",
+      "Male factor infertility"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A",
+      "PGT-M"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 3,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": 0,
+      "break_days_before_stim": 0,
+      "details": "Unprimed natural start (baseline CD3, stims started CD4)"
+    },
+    "starting_gonadotropin_total_iu": 600.0,
+    "total_stim_days": 9,
+    "antagonist_drug": null,
+    "antagonist_start_stim_day": null,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": null,
+      "trigger_category": null,
+      "medications": [],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 3,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 19,
+        "small_unmeasured_note": "Baseline AFC 19-20 on CD3"
+      },
+      "notes": "Unprimed hot start; AMH 2.05 post-laparoscopy (2.4 pre-op)."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 4,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "300 IU for Stim Days 1-2"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "300 IU for Stim Days 1-2"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started high-dose Follistim 300 IU + Menopur 300 IU on CD4."
+    },
+    {
+      "stim_day": 3,
+      "cycle_day": 6,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Stepped down from 300 IU to 225 IU for remainder of cycle"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Stepped down from 300 IU to 225 IU for remainder of cycle"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Stepped down to 225 IU Follistim + 225 IU Menopur after 2 days."
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 9,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1700.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 18,
+        "small_unmeasured_note": "18 total follicles including 4 follicles at 15-16mm"
+      },
+      "notes": "Stim Day 6 monitoring."
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 11,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Told to continue 1 extra day despite high E2 and P4 >2.0"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 3044.0,
+        "p4_ng_ml": 2.0,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 12,
+        "small_unmeasured_note": "12 measured follicles (11 >15mm including 3 leads at 22-25mm) plus 10 <10mm"
+      },
+      "notes": "Stim Day 8 monitoring; E2 3044 pg/mL and P4 >2.0 ng/mL."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 11,
+    "mature_mii": 9,
+    "maturity_rate_pct": 81.8,
+    "fertilized_2pn": 7,
+    "fertilization_rate_pct": 77.8,
+    "day3_embryos": null,
+    "blastocysts_total": 5,
+    "blastocyst_rate_pct": 71.4,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": 0,
+    "live_births": null,
+    "notes": "Retrieval performed without IV anesthesia (oral Valium/Tylenol only). 11 eggs retrieved, 9 mature, 7 fertilized, 5 blastocysts (3 Day-5, 2 Day-6). PGT-A/PGT-M results: 0 euploid (1 no-result, 1 high-level mosaic monosomy unaffected by X-linked CMT, 2 monosomies and 1 segmental duplication; 3 of the 4 resulted embryos were affected by CMT)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "case_id": "reddit_Revolutionary_Ad5725_c2",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Revolutionary_Ad5725",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1or03v1/2_bad_rounds_of_stims_for_high_afc/",
+      "https://www.reddit.com/r/eggfreezing/comments/1rktrqi/30_maturity_good_estrogen_and_afc_and_young_age/"
+    ],
+    "stitched_post_count": 8,
+    "cycle_date_approx": "2025-11"
+  },
+  "patient_baseline": {
+    "age": 31.0,
+    "bmi": null,
+    "amh_ng_ml": 1.26,
+    "afc_total": 21,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Elective fertility preservation (egg freezing)",
+      "Discordant high AFC (20-23) with lower AMH (1.26)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 2,
+    "protocol_type": "DuoStim (Luteal Phase GnRH-Antagonist)",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Immediate luteal-phase second stimulation of DuoStim without Estrace suppression."
+    },
+    "starting_gonadotropin_total_iu": 525.0,
+    "total_stim_days": 7,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": null,
+    "adjuncts": [
+      "Clomid"
+    ],
+    "trigger": {
+      "stim_day": 8,
+      "trigger_category": "dual_trigger",
+      "medications": [],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 21,
+        "small_unmeasured_note": null
+      },
+      "notes": "Baseline at start of DuoStim Cycle 2 (luteal phase): AFC 21."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Same high doses as Round 1"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Same high doses as Round 1"
+        },
+        {
+          "drug": "Clomid",
+          "dose": 50.0,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started DuoStim luteal phase at 300 IU Follistim + 225 IU Menopur + 50 mg Clomid."
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Doses kept unchanged"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Doses kept unchanged"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1680.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 9,
+        "small_unmeasured_note": "9 follicles all synchronized at 11-16 mm"
+      },
+      "notes": "Stim day 6 scan: rapid synchronized growth with 9 follicles at 11-16 mm and E2 1680 pg/mL; doses were not lowered."
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "7th and final day of stims"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "7th and final day of stims"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Final day of gonadotropin stimulation (7 days stims)."
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 1380.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          23.0
+        ],
+        "measured_follicle_count": 15,
+        "small_unmeasured_note": "15 follicles >10 mm (some 23 mm, others 12-20 mm)"
+      },
+      "notes": "Stim day 8 trigger scan: 15 follicles >10 mm (lead 23 mm, others 12-20 mm), E2 dropped to 1380 pg/mL; triggered that night."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 10,
+    "mature_mii": 5,
+    "maturity_rate_pct": 50.0,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "DuoStim Cycle 2 (luteal phase, Nov 2025): 10 eggs retrieved, 5 mature MII frozen after E2 drop on trigger day (1680 -> 1380 pg/mL). Patient later completed a 3rd retrieval in March 2026 (19 retrieved, 6 mature MII; doses not stated and only 1 scan reported)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

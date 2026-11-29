@@ -1,0 +1,230 @@
+{
+  "case_id": "reddit_Micafication_c2",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Micafication",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1vro2su/deficient_response_to_stimulation/",
+      "https://www.reddit.com/r/IVF/comments/1vx2aap/second_er_was_today/",
+      "https://www.reddit.com/r/IVF/comments/1w1nts4/1_ivf_runde_pooling/p6nyel2/",
+      "https://www.reddit.com/r/IVF/comments/1x60s1z/short_luteal_phase/pgusefy/"
+    ],
+    "stitched_post_count": 81,
+    "cycle_date_approx": "2026-08"
+  },
+  "patient_baseline": {
+    "age": 36.0,
+    "bmi": null,
+    "amh_ng_ml": 1.2,
+    "afc_total": 12,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Male factor infertility",
+      "Short luteal phase (9 days) and late ovulation (CD17-19)",
+      "Severe dysmenorrhea with normal laparoscopy (small polyp & fibroid removed)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 2,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "Other",
+      "duration_days": null,
+      "break_days_before_stim": 6,
+      "details": "Back-to-back after negative FET; vaginal progesterone 200 mg TID stopped 6 days before starting stims on CD5"
+    },
+    "starting_gonadotropin_total_iu": 300.0,
+    "total_stim_days": 10,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 5,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 10,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Ovitrelle",
+          "dose": 250,
+          "unit": "mcg"
+        },
+        {
+          "drug": "Triptorelin (Triptofem)",
+          "dose": null,
+          "unit": null
+        }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": 5,
+      "medications": [
+        {
+          "drug": "Ovaleap (rFSH)",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Starting dose"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Ovaleap 300 IU on CD5 (Germany)."
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": 9,
+      "medications": [
+        {
+          "drug": "Ovaleap (rFSH)",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Started Ganirelix 0.25 mg on Stim Day 5"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Added Ganirelix 0.25 mg."
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 10,
+      "medications": [
+        {
+          "drug": "Ovaleap (rFSH)",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 6,
+        "small_unmeasured_note": "6 larger responding follicles plus ~6 uncounted non-responding follicles"
+      },
+      "notes": "Mid-stim scan on 8/18."
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": 13,
+      "medications": [
+        {
+          "drug": "Ovaleap (rFSH)",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 7,
+        "small_unmeasured_note": "7 promising follicles plus 8 smaller follicles (15 total)"
+      },
+      "notes": "Friday scan (8/21) prior to weekend dual trigger (Ovitrelle + Triptofem) and Monday (8/24) retrieval."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 12,
+    "mature_mii": null,
+    "maturity_rate_pct": null,
+    "fertilized_2pn": 9,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": 2,
+    "blastocyst_rate_pct": 22.2,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Germany (Embryo Protection Act limits extended culture; PGT-A prohibited): 12 eggs retrieved, 9 fertilized (2PN) via ICSI. Per German law, 2 fertilized 2PN zygotes (Vorkerne) were cryopreserved at the pronuclear stage and 7 were cultured to Day 5, yielding 2 blastocysts (1 transferred fresh on Day 5, 1 frozen). Fresh Day 5 transfer resulted in ongoing clinical pregnancy (betas 181 at 9dp5dt and 482 at 11dp5dt; heartbeat confirmed at 6w4d-7w)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": false,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": [
+      "daily_monitoring.serial_e2(found=0,min=2)"
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "case_id": "forum_babycenter_historian2013_c1",
+  "source": {
+    "platform": "forum",
+    "subforum": "BabyCenter IVF",
+    "author_handle": "historian2013",
+    "urls": [
+      "https://community.babycenter.com/post/a75110036/high-e2-ivf-stim-day-5"
+    ],
+    "stitched_post_count": 4,
+    "cycle_date_approx": "2020-01"
+  },
+  "patient_baseline": {
+    "age": null,
+    "bmi": null,
+    "amh_ng_ml": 19.0,
+    "afc_total": 40,
+    "afc_right": 20,
+    "afc_left": 20,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Recurrent pregnancy loss (8 losses)", "PCOS / Very high ovarian reserve"],
+    "genetic_testing_plan": ["PGT-A"]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist (Step-Down Low-Dose)",
+    "priming": {
+      "type": "OCP",
+      "duration_days": 60,
+      "break_days_before_stim": null,
+      "details": "2 months oral contraceptive suppression"
+    },
+    "starting_gonadotropin_total_iu": 150,
+    "total_stim_days": 9,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": 5,
+    "adjuncts": ["Cabergoline (post-ER)", "Prometrium"],
+    "trigger": {
+      "stim_day": 10,
+      "trigger_category": "lupron_only",
+      "medications": [{ "drug": "Leuprolide Acetate (Lupron)", "dose": null, "unit": "units" }],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {},
+      "ultrasound": {
+        "measured_follicle_count": 40,
+        "small_unmeasured_note": "20+ antral follicles on each ovary; quiet baseline"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 150, "unit": "IU", "timing": "daily", "dose_change_note": "Days 1-5" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 150, "unit": "IU", "timing": "daily", "dose_change_note": "Stepping down to 75 IU tomorrow" },
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "noon", "dose_change_note": "Started Day 5" }
+      ],
+      "hormones": { "e2_pg_ml": 2047.0 },
+      "ultrasound": {
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 40,
+        "small_unmeasured_note": "40+ follicles (20+ per ovary) ranging 6.5 - 10.0 mm"
+      },
+      "notes": "Stepped down Gonal-F from 150 to 75 IU and added Menopur 75 IU due to rapid E2 rise"
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 75, "unit": "IU", "timing": "daily", "dose_change_note": "Stepped down from 150 to 75 IU" },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": "Added Menopur 75 IU" },
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 75, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 50,
+        "small_unmeasured_note": "40-60 follicles ranging 9.0 - 13.0 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 75, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 7255.0 },
+      "ultrasound": {
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 60,
+        "small_unmeasured_note": "60+ follicles ranging 11.0 - 16.0 mm"
+      },
+      "notes": "Triggered Sunday 1 AM with Lupron-only for Monday 1 PM retrieval"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 54,
+    "mature_mii": 50,
+    "maturity_rate_pct": 92.6,
+    "fertilized_2pn": 38,
+    "fertilization_rate_pct": 76.0,
+    "day3_embryos": null,
+    "blastocysts_total": 24,
+    "blastocyst_rate_pct": 63.2,
+    "euploid_blasts": 10,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "54 retrieved -> 50 MII (92.6% maturity despite Lupron-only trigger) -> 38 fertilized -> 24 blastocysts (including 4 Day-7) -> 10 PGT-A euploids (3 XX, 7 XY) and 14 aneuploid; moderate OHSS post-ER; FET scheduled."
+  }
+}

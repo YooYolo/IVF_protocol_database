@@ -1,0 +1,491 @@
+{
+  "case_id": "reddit_halfling_barbarianne_c2",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "halfling_barbarianne",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1qu33z3/confused_about_first_er_monitoring_scan/",
+      "https://www.reddit.com/r/DOR/comments/1qxsxxs/dont_know_what_to_think_about_this_protocol_mdlf/",
+      "https://www.reddit.com/r/IVF/comments/1qxszva/dont_know_what_to_think_about_this_protocol_mdlf/o3zju0x/",
+      "https://www.reddit.com/r/DOR/comments/1qx3lky/how_was_omnitrope_used_in_your_cycle/o40wxnf/",
+      "https://www.reddit.com/r/DOR/comments/1qxznpn/please_share_your_micro_dose_lupron_protocols/o4bv08y/",
+      "https://www.reddit.com/r/IVF/comments/1r7fvmr/mature_egg_tanked_with_mdlf_what_happened_pls_help/",
+      "https://www.reddit.com/r/IVFpositivity/comments/1rcrejp/100_blast_rate_after_38_maturation_rate_we_are/",
+      "https://www.reddit.com/r/DOR/comments/1rp9h7e/2nd_round_failed_all_aneuploid_is_there_any_hope/",
+      "https://www.reddit.com/r/DOR/comments/1qxsxxs/dont_know_what_to_think_about_this_protocol_mdlf/oehpola/"
+    ],
+    "stitched_post_count": 92,
+    "cycle_date_approx": "2026-02"
+  },
+  "patient_baseline": {
+    "age": 39.0,
+    "bmi": null,
+    "amh_ng_ml": 0.55,
+    "afc_total": 7,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 7.0,
+    "baseline_fsh_iu_l": 7.0,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve (DOR)",
+      "Mild male factor infertility (low sperm count and motility)",
+      "Secondary infertility",
+      "Psoriatic arthritis"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 2,
+    "protocol_type": "Microdose Lupron Flare",
+    "priming": {
+      "type": "OCP",
+      "duration_days": 10,
+      "break_days_before_stim": 2,
+      "details": "10 days of birth control pill priming followed by 2 medication-free days; started microdose Lupron 10 units (20 mcg) BID on day 3 post-BCP (1 day prior to starting gonadotropins)."
+    },
+    "starting_gonadotropin_total_iu": 525.0,
+    "total_stim_days": 13,
+    "antagonist_drug": null,
+    "antagonist_start_stim_day": null,
+    "adjuncts": [
+      "Omnitrope 25 units (0.25 mL) daily during stims",
+      "Microdose Lupron 20 mcg (10 units) BID"
+    ],
+    "trigger": {
+      "stim_day": 14,
+      "trigger_category": "hcg_only",
+      "medications": [
+        {
+          "drug": "Ovidrel (2 x 250 mcg)",
+          "dose": 500.0,
+          "unit": "mcg"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 7.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 7,
+        "small_unmeasured_note": "7-8 follicles at baseline after 10 days of BCP suppression (3 on one ovary and ~4-5 on the other; typical unprimed AFC 4-6)."
+      },
+      "notes": "Baseline scan on Friday 2026-01-30; started microdose Lupron 20 mcg BID on 2026-01-31 (1 day before gonadotropins)."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Starting dose"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Starting dose"
+        },
+        {
+          "drug": "Microdose Lupron",
+          "dose": 40.0,
+          "unit": "mcg",
+          "timing": "AM/PM (20 mcg BID)",
+          "dose_change_note": "Started 1 day prior to stims"
+        },
+        {
+          "drug": "Omnitrope",
+          "dose": 25.0,
+          "unit": "units",
+          "timing": "daily",
+          "dose_change_note": "0.25 mL (25 units) once daily during stims"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started ovarian stimulation on Sunday 2026-02-01."
+    },
+    {
+      "stim_day": 2,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Microdose Lupron",
+          "dose": 40.0,
+          "unit": "mcg",
+          "timing": "AM/PM (20 mcg BID)",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Omnitrope",
+          "dose": 25.0,
+          "unit": "units",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 19.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [
+          9.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 6,
+        "small_unmeasured_note": "3 follicles on right and 3 on left; only 1 follicle measured (9 mm on left)."
+      },
+      "notes": "Day 2 monitoring scan (Monday 2026-02-02, after 1 day of stims)."
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Increased Menopur from 225 IU to 300 IU after Day 4 monitoring"
+        },
+        {
+          "drug": "Microdose Lupron",
+          "dose": 40.0,
+          "unit": "mcg",
+          "timing": "AM/PM (20 mcg BID)",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Omnitrope",
+          "dose": 25.0,
+          "unit": "units",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 60.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 6,
+        "small_unmeasured_note": "3 on right and 3 on left, all measurable around 4-8 mm."
+      },
+      "notes": "Day 4 monitoring (Wednesday 2026-02-04): E2 60 pg/mL, 6 small follicles (4-8 mm); increased Menopur to 300 IU."
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Microdose Lupron",
+          "dose": 40.0,
+          "unit": "mcg",
+          "timing": "AM/PM (20 mcg BID)",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Omnitrope",
+          "dose": 25.0,
+          "unit": "units",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 105.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 12,
+        "small_unmeasured_note": "8 follicles on left and 4 on right, all ~4-9 mm."
+      },
+      "notes": "Day 6 monitoring (Friday 2026-02-06, after 5 full days of stims): E2 105 pg/mL, 12 small follicles (8L, 4R, 4-9 mm)."
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Microdose Lupron",
+          "dose": 40.0,
+          "unit": "mcg",
+          "timing": "AM/PM (20 mcg BID)",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Omnitrope",
+          "dose": 25.0,
+          "unit": "units",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 371.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 10,
+        "small_unmeasured_note": null
+      },
+      "notes": "Day 9 monitoring (Monday 2026-02-09): follicular growth picked up with E2 371 pg/mL and 10 follicles."
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Microdose Lupron",
+          "dose": 40.0,
+          "unit": "mcg",
+          "timing": "AM/PM (20 mcg BID)",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Omnitrope",
+          "dose": 25.0,
+          "unit": "units",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 738.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": null
+      },
+      "notes": "Day 11 monitoring (Wednesday 2026-02-11): E2 738 pg/mL, 5 growing follicles."
+    },
+    {
+      "stim_day": 13,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Microdose Lupron",
+          "dose": 40.0,
+          "unit": "mcg",
+          "timing": "AM/PM (20 mcg BID)",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Omnitrope",
+          "dose": 25.0,
+          "unit": "units",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1343.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "5 follicles in the 18-20 mm trigger range (clinic target 18-22 mm; none seen >20 mm)."
+      },
+      "notes": "Day 13 pre-trigger monitoring (Friday 2026-02-13): E2 1343 pg/mL, 5 follicles in 18-20 mm range."
+    },
+    {
+      "stim_day": 14,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Triggered on Day 14 (Saturday 2026-02-14) with 2 x 250 mcg Ovidrel (500 mcg total); retrieval on Monday 2026-02-16."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 8,
+    "mature_mii": 3,
+    "maturity_rate_pct": 37.5,
+    "fertilized_2pn": 3,
+    "fertilization_rate_pct": 100.0,
+    "day3_embryos": null,
+    "blastocysts_total": 3,
+    "blastocyst_rate_pct": 100.0,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "ER #2 (MDLF + 10d BCP priming + Omnitrope): 8 eggs retrieved -> 3 mature MII (37.5% maturity, compared to 9/9 mature in ER #1 with luteal Estrace + antagonist) -> all 3 fertilized via ICSI -> all 3 reached Day 6 5AA blastocysts (100% blast rate). PGT-A: 0/3 euploid (all 3 had multiple complex aneuploidies), resulting in 0 transferable embryos and 0 live births from this retrieval. (Note: patient later conceived spontaneously unassisted in May 2026 while on a break from IVF.)"
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 6,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

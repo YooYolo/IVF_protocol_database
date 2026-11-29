@@ -1,0 +1,325 @@
+{
+  "case_id": "reddit_HornetLivid3533_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "HornetLivid3533",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1wpeg4j/lh_elevated_at_suppression_check/",
+      "https://www.reddit.com/r/IVF/comments/1wv48r8/first_monitoring_appointment_today_day_4_of_stims/",
+      "https://www.reddit.com/r/IVF/comments/1wx3rgy/should_i_be_concerned_about_a_lead_follicle/",
+      "https://www.reddit.com/r/IVF/comments/1wybzo7/early_ohss_stims_day_8_today/",
+      "https://www.reddit.com/r/IVF/comments/1wzgc2q/egg_retrieval_how_big_was_your_largest_follicle/pecfmoy/",
+      "https://www.reddit.com/r/IVF/comments/1x1qaos/a_bit_discouraged_after_egg_retrieval/",
+      "https://www.reddit.com/r/IVF/comments/1x6rvko/final_blast_results/",
+      "https://www.reddit.com/r/IVF/comments/1xpg84v/feeling_deflated_after_er/19s8im92gnkmd/"
+    ],
+    "stitched_post_count": 43,
+    "cycle_date_approx": "2026-10"
+  },
+  "patient_baseline": {
+    "age": 29.0,
+    "bmi": null,
+    "amh_ng_ml": 2.54,
+    "afc_total": 28,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 16.93,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": 36.0,
+    "diagnoses": [
+      "Unexplained infertility",
+      "Male factor infertility (0% morphology, varicocele, high DNA fragmentation)",
+      "Prior chemical pregnancies"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "OCP",
+      "duration_days": 11,
+      "break_days_before_stim": 3,
+      "details": "Sprintec OCP suppression 9/14 to 9/24, started stims 9/28"
+    },
+    "starting_gonadotropin_total_iu": 300.0,
+    "total_stim_days": 9,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": 4,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 9,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": null,
+          "unit": null
+        },
+        {
+          "drug": "Novarel (hCG)",
+          "dose": null,
+          "unit": null
+        }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 16.93,
+        "p4_ng_ml": 0.82,
+        "lh_miu_ml": 34.68,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 2.8,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 29,
+        "small_unmeasured_note": "AFC 29 at suppression check (28 at stim start)"
+      },
+      "notes": "Suppression check on 9/24; LH 36 and TSH 5.38 at start of stims on 9/28."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "AM",
+          "dose_change_note": "Starting dose"
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Starting dose"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Menopur 75 IU AM + Gonal-F 225 IU PM on 9/28."
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": "Added Cetrotide AM on Day 4"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "AM",
+          "dose_change_note": "Medication doses decreased daily starting after Day 4"
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Decreased after Day 4 labs"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 763.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 11,
+        "small_unmeasured_note": "11 follicles 10-12mm (5 right, 6 left) plus 17 follicles 6-8mm (6 right, 11 left)"
+      },
+      "notes": "Day 4 scan (10/01)."
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1900.0,
+        "p4_ng_ml": 1.34,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          18.2,
+          15.6,
+          13.5,
+          12.6,
+          12.6,
+          12.1,
+          12.0,
+          10.8,
+          10.4,
+          9.5
+        ],
+        "left_follicles_mm": [
+          15.9,
+          15.5,
+          13.5,
+          13.1,
+          12.8,
+          12.6,
+          11.3,
+          10.8
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 18,
+        "small_unmeasured_note": "Right: 9 follicles <10mm; Left: 10 follicles <10mm (LH remained in the 20s)"
+      },
+      "notes": "Day 6 scan (10/04); E2 reported as 1700-1900 pg/mL."
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 36,
+        "small_unmeasured_note": "36 follicles >12mm (including 20 >16mm) plus 14 follicles <10mm (50 total)"
+      },
+      "notes": "Day 8 scan (10/05); early OHSS symptoms evaluated."
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          24.8,
+          21.2,
+          20.9,
+          20.4,
+          18.9,
+          18.8,
+          18.8,
+          18.0,
+          17.3,
+          17.0,
+          15.3,
+          15.3,
+          15.2,
+          13.7,
+          13.3,
+          13.0,
+          12.9,
+          12.8,
+          12.6,
+          12.6
+        ],
+        "measured_follicle_count": 20,
+        "small_unmeasured_note": "20 measured follicles 12.6-24.8mm (30-33 total follicles)"
+      },
+      "notes": "Triggered tonight (Stim Day 9) with dual trigger Lupron + Novarel; ER on 10/08."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 16,
+    "mature_mii": 9,
+    "maturity_rate_pct": 56.2,
+    "fertilized_2pn": 8,
+    "fertilization_rate_pct": 88.9,
+    "day3_embryos": null,
+    "blastocysts_total": 6,
+    "blastocyst_rate_pct": 75.0,
+    "euploid_blasts": 5,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "16 eggs retrieved, 9 mature, 8 fertilized normally via ICSI (9 fertilized initially, 8 normal 2PN), 6 blastocysts. In an explicit PGT-A breakdown on 10/30 she states '6 blasts tested and 5 are euploid, 1 aneuploid' (also casually wrote '6 euploid' in two other comments; conservative explicit breakdown 5 euploid / 1 aneuploid recorded). Developed severe OHSS post-ER requiring hospitalization and culdocentesis. Planning first FET."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 4,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

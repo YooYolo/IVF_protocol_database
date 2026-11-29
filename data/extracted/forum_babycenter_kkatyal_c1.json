@@ -1,0 +1,164 @@
+{
+  "case_id": "forum_babycenter_kkatyal_c1",
+  "source": {
+    "platform": "forum",
+    "subforum": "BabyCenter IVF",
+    "author_handle": "kkatyal",
+    "urls": [
+      "https://community.babycenter.com/post/a49256407/ivf_levelscounts_throughout_cycle"
+    ],
+    "stitched_post_count": 1,
+    "cycle_date_approx": "2014-04"
+  },
+  "patient_baseline": {
+    "age": null,
+    "bmi": null,
+    "amh_ng_ml": null,
+    "afc_total": 17,
+    "afc_right": 11,
+    "afc_left": 6,
+    "baseline_e2_pg_ml": 55.6,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Secondary infertility (prior full-term delivery after infertility)"],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "CD2 baseline start"
+    },
+    "starting_gonadotropin_total_iu": 600,
+    "total_stim_days": 9,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": 5,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 10,
+      "trigger_category": "hcg_only",
+      "medications": [
+        { "drug": "hCG", "dose": null, "unit": "IU" }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 2,
+      "medications": [],
+      "hormones": { "e2_pg_ml": 55.6, "p4_ng_ml": null, "lh_miu_ml": null, "fsh_iu_l": null },
+      "ultrasound": {
+        "endometrium_mm": 4.4,
+        "measured_follicle_count": 17,
+        "small_unmeasured_note": "R: 5 (<10mm) + 6 (<5mm); L: 2 (<10mm) + 4 (<5mm)"
+      },
+      "notes": "Baseline CD2"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 2,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 450, "unit": "IU", "timing": "PM", "dose_change_note": "Start" },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": "Start" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": 5,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 450, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "PM", "dose_change_note": "Added tonight" }
+      ],
+      "hormones": { "e2_pg_ml": 267.0 },
+      "ultrasound": {
+        "right_follicles_mm": [13, 13, 12],
+        "left_follicles_mm": [13, 11],
+        "measured_follicle_count": 5
+      },
+      "notes": "After 3 nights of stims"
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 7,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 450, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 431.0 },
+      "ultrasound": {
+        "endometrium_mm": 8.7,
+        "right_follicles_mm": [16, 15, 13, 12, 11],
+        "left_follicles_mm": [16, 16],
+        "measured_follicle_count": 7,
+        "small_unmeasured_note": "R: 2 (<10mm); L: 2 (<10mm)"
+      },
+      "notes": "After 5 nights of stims"
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 9,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 450, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 1037.0 },
+      "ultrasound": {
+        "endometrium_mm": 10.3,
+        "right_follicles_mm": [20, 17, 17, 16, 14, 11],
+        "left_follicles_mm": [19, 19, 11, 9],
+        "measured_follicle_count": 10,
+        "small_unmeasured_note": "R: 6 (<10mm); L: 2 (<10mm)"
+      },
+      "notes": "After 7 nights of stims"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": 11,
+      "medications": [
+        { "drug": "hCG", "dose": null, "unit": "IU", "timing": "PM", "dose_change_note": "Trigger after 9 nights of stims" }
+      ],
+      "hormones": { "e2_pg_ml": 2346.0, "p4_ng_ml": 1.4 },
+      "ultrasound": {
+        "endometrium_mm": 8.8,
+        "right_follicles_mm": [25, 24, 23, 18, 16, 13],
+        "left_follicles_mm": [25, 24, 13, 10],
+        "measured_follicle_count": 10
+      },
+      "notes": "5 over-mature lead follicles at 23-25 mm on high-dose 600 IU/day"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 8,
+    "mature_mii": 5,
+    "maturity_rate_pct": 62.5,
+    "fertilized_2pn": 2,
+    "fertilization_rate_pct": 40.0,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "notes": "5 usable/mature eggs; 2 fertilized with ICSI (over-ripening of 23-25mm leads)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 4,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": ["patient_baseline.age"]
+  }
+}

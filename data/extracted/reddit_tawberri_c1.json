@@ -1,0 +1,128 @@
+{
+  "case_id": "reddit_tawberri_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "tawberri",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1rnrm5t/overstimulated_and_trigger_timing/",
+      "https://www.reddit.com/r/IVF/comments/1rr2ekk/empty_follicles_3_eggs_retrieved/",
+      "https://www.reddit.com/r/IVF/comments/1xs5f59/timeline/19sex5ymrsz9d/"
+    ],
+    "stitched_post_count": 9,
+    "cycle_date_approx": "2026-03"
+  },
+  "patient_baseline": {
+    "age": 31,
+    "bmi": null,
+    "amh_ng_ml": null,
+    "afc_total": 22,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Severe endometriosis (initially unexplained)"],
+    "genetic_testing_plan": ["PGT-A"]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": null
+    },
+    "starting_gonadotropin_total_iu": 330,
+    "total_stim_days": 9,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 5,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 10,
+      "trigger_category": "lupron_only",
+      "medications": [{ "drug": "Decapeptyl (GnRH agonist)", "dose": null, "unit": "mg" }],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 3,
+      "medications": [],
+      "hormones": {},
+      "ultrasound": { "measured_follicle_count": 22 },
+      "notes": "Baseline AFC = 22 on CD3"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 4,
+      "medications": [
+        { "drug": "Rekovelle (Follitropin delta)", "dose": 12, "unit": "mcg (~180 IU)", "timing": "daily", "dose_change_note": "Steady throughout" },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "daily", "dose_change_note": "Steady throughout" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": 8,
+      "medications": [
+        { "drug": "Rekovelle (Follitropin delta)", "dose": 12, "unit": "mcg", "timing": "daily", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Ganirelix", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": "Added after 4 days of stims" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 10,
+      "medications": [
+        { "drug": "Rekovelle (Follitropin delta)", "dose": 12, "unit": "mcg", "timing": "daily", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Ganirelix", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 2763.3 },
+      "ultrasound": {
+        "combined_follicles_mm": [22.0, 21.0, 20.0, 18.0, 17.0, 17.0, 17.0, 16.0, 15.0, 15.0, 14.0, 13.0, 12.0, 10.0],
+        "measured_follicle_count": 14,
+        "small_unmeasured_note": "E2 10,144 pmol/L (2763.3 pg/mL) after 7 nights of stims"
+      },
+      "notes": "Clinic kept patient stimming 2 additional days instead of triggering early"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": 12,
+      "medications": [
+        { "drug": "Decapeptyl (GnRH agonist)", "dose": null, "unit": "mg", "timing": "PM", "dose_change_note": "Switched from planned dual trigger to Decapeptyl-only due to high E2" }
+      ],
+      "hormones": { "e2_pg_ml": 5175.7 },
+      "ultrasound": {
+        "right_follicles_mm": [28.0, 27.0, 27.0, 26.0, 25.0, 22.0, 20.0, 19.0, 19.0, 16.0, 13.0, 10.0],
+        "left_follicles_mm": [23.0, 22.0, 18.0, 15.0, 12.0, 12.0, 11.0],
+        "measured_follicle_count": 19,
+        "small_unmeasured_note": "E2 19,000 pmol/L (5175.7 pg/mL); severe lead over-ripening (25-28 mm)"
+      },
+      "notes": "Agonist-only trigger after over-mature leads -> empty follicle syndrome"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 3,
+    "mature_mii": null,
+    "maturity_rate_pct": null,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": 0,
+    "blastocyst_rate_pct": 0.0,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "Cautionary agonist-only trigger + delayed trigger (leads 25-28 mm, E2 5176 pg/mL): only 3 eggs retrieved out of 19 follicles -> 0 blasts (0 euploids, 0 live births). Follow-up ER #2 switched to Estrogen+Androgel priming + Omnitrope + Dual Trigger -> 1 blast -> 1 PGT-A euploid."
+  }
+}

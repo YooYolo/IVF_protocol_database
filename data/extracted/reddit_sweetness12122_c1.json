@@ -1,0 +1,306 @@
+{
+  "case_id": "reddit_sweetness12122_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/eggfreezing",
+    "author_handle": "sweetness12122",
+    "urls": [
+      "https://www.reddit.com/r/eggfreezing/comments/1sy3q2a/high_afc_high_amh_full_egg_freezing_story_not/",
+      "https://www.reddit.com/r/eggfreezing/comments/1sy3q2a/high_afc_high_amh_full_egg_freezing_story_not/oisdl05/"
+    ],
+    "stitched_post_count": 4,
+    "cycle_date_approx": "2026-04"
+  },
+  "patient_baseline": {
+    "age": 30.0,
+    "bmi": null,
+    "amh_ng_ml": 6.08,
+    "afc_total": 43,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "High ovarian reserve (AFC 43, AMH 6.08)",
+      "Elective egg freezing"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "PPOS",
+    "priming": {
+      "type": "OCP",
+      "duration_days": 7,
+      "break_days_before_stim": null,
+      "details": "1 week of oral birth control prior to stims for scheduling"
+    },
+    "starting_gonadotropin_total_iu": 150.0,
+    "total_stim_days": 9,
+    "antagonist_drug": "Provera",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 10,
+      "trigger_category": "lupron_only",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 0.8,
+          "unit": "mL"
+        }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 43,
+        "small_unmeasured_note": null
+      },
+      "notes": "Baseline AFC 43, AMH 6.08 ng/mL"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Days 1-5: 75 IU"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Days 1-9: 75 IU"
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "Days 1-10: 10 mg"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Days 1-5: Gonal-F 75 IU + Menopur 75 IU + Provera 10 mg"
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 37.5,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Decreased Gonal-F 75 -> 37.5 IU"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1656.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 10,
+        "small_unmeasured_note": "Right: 8 measurable (>=7.7 mm) + 17 smaller; Left: 2 measurable + 18 smaller (45 total visible)"
+      },
+      "notes": "Day 6 morning monitoring: E2 1656 pg/mL, 10 measurable follicles + 35 smaller; decreased Gonal-F to 37.5 IU"
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 37.5,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 2683.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 18,
+        "small_unmeasured_note": "10 measurable on one side + 8 measurable on other (18 measurable), plus 12 smaller on each side (42 total)"
+      },
+      "notes": "Day 8 monitoring: 18 measurable follicles + 24 smaller, E2 2683 pg/mL"
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 0.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Stopped Gonal-F completely on Day 9 night"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 3500.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          26.0,
+          26.0
+        ],
+        "measured_follicle_count": 2,
+        "small_unmeasured_note": "2 lead follicles at 26 mm plus smaller cohort growing"
+      },
+      "notes": "Day 9 monitoring: two 26 mm lead follicles, E2 3500 pg/mL; stopped Gonal-F and took Menopur 75 IU + Provera 10 mg only"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "6:00 PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 0.8,
+          "unit": "mL",
+          "timing": "8:00 PM",
+          "dose_change_note": "Lupron-only trigger 0.8 mL at 8 PM"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 4000.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": "Nurse noted 6 in desired range + 2 catching up (doctor noted more on review)"
+      },
+      "notes": "Day 10 trigger day: E2 just over 4000 pg/mL; Provera 10 mg at 6 PM + Lupron 0.8 mL trigger at 8 PM (ER 8 AM Day 12)"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 24,
+    "mature_mii": 21,
+    "maturity_rate_pct": 87.5,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Elective egg freezing (DMV area): 24 eggs retrieved on low-dose PPOS step-down protocol + Lupron trigger, 21 mature (MII) frozen (87.5% maturity)."
+  }
+}

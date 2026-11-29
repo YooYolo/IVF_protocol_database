@@ -1,0 +1,471 @@
+{
+  "case_id": "reddit_mayasang_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "mayasang",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1tqrukl/tw_positive_pgta_results_38f_pcos_sharing_my_full/",
+      "https://www.reddit.com/r/IVF/comments/1sy9zuv/retrieved_43_eggs_and_the_recovery_is_brutal/",
+      "https://www.reddit.com/r/IVF/comments/1t7jsd3/curious_about_others_experiences_with_increasing/okrj9nm/",
+      "https://www.reddit.com/r/IVF/comments/1t9kwih/day_5_stims_symptoms/ol2yhps/"
+    ],
+    "stitched_post_count": 41,
+    "cycle_date_approx": "2026-04"
+  },
+  "patient_baseline": {
+    "age": 38.0,
+    "bmi": null,
+    "amh_ng_ml": 5.6,
+    "afc_total": 33,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "PCOS"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "PPOS (Progestin-Primed Ovarian Stimulation)",
+    "priming": {
+      "type": null,
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": null
+    },
+    "starting_gonadotropin_total_iu": 225.0,
+    "total_stim_days": 14,
+    "antagonist_drug": "Provera",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [
+      "Letrozole 2.5 mg",
+      "Micro-dose hCG 5 units"
+    ],
+    "trigger": {
+      "stim_day": 14,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": null,
+          "unit": null
+        },
+        {
+          "drug": "hCG",
+          "dose": null,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": 48.0
+    },
+    "fertilization_method": "Conventional_IVF"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 33,
+        "small_unmeasured_note": "30-35 follicles observed on baseline ultrasound (recorded as midpoint 33)."
+      },
+      "notes": "Baseline ultrasound showed 30-35 antral follicles; AMH 5.6 ng/mL."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Starting dose"
+        },
+        {
+          "drug": "Micro-dose hCG",
+          "dose": 5.0,
+          "unit": "units",
+          "timing": null,
+          "dose_change_note": "Starting dose"
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Starting dose"
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 2.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Starting dose"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started PPOS + Letrozole + Micro-hCG protocol at Nova IVF (Mountain View, CA)."
+    },
+    {
+      "stim_day": 3,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "BID (225 IU twice daily)",
+          "dose_change_note": "Increased from 225 IU to 450 IU daily after slow Day 3 E2 (25 pg/mL)"
+        },
+        {
+          "drug": "Micro-dose hCG",
+          "dose": 5.0,
+          "unit": "units",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 2.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 25.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "E2 was only 25 pg/mL on Day 3, so RE doubled Gonal-F to 450 IU/day (split twice daily) for the remainder of stims."
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "BID",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Micro-dose hCG",
+          "dose": 5.0,
+          "unit": "units",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 2.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 63.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "E2 more than doubled after Gonal-F increase."
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "BID",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Micro-dose hCG",
+          "dose": 5.0,
+          "unit": "units",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 2.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 156.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          10.0
+        ],
+        "measured_follicle_count": 1,
+        "small_unmeasured_note": "Largest follicle 10 mm; ~35 follicles tracked overall."
+      },
+      "notes": "Day 7 E2 156 pg/mL (co-administered Letrozole kept E2 lower); largest follicle 10 mm."
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "BID",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Micro-dose hCG",
+          "dose": 5.0,
+          "unit": "units",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 2.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 518.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Day 10 E2 518 pg/mL."
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "BID",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Micro-dose hCG",
+          "dose": 5.0,
+          "unit": "units",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 2.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1091.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          19.0
+        ],
+        "measured_follicle_count": 1,
+        "small_unmeasured_note": "Largest follicle 19 mm."
+      },
+      "notes": "Day 12 E2 1,091 pg/mL; largest follicle 19 mm."
+    },
+    {
+      "stim_day": 14,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": "BID",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Micro-dose hCG",
+          "dose": 5.0,
+          "unit": "units",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 2.5,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1500.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          21.0
+        ],
+        "measured_follicle_count": 35,
+        "small_unmeasured_note": "Largest follicle 21 mm; ~35 follicles seen on ultrasound prior to retrieval."
+      },
+      "notes": "Triggered on Day 14 with Lupron + hCG dual trigger at E2 1,500 pg/mL (suppressed by Letrozole)."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 43,
+    "mature_mii": null,
+    "maturity_rate_pct": null,
+    "fertilized_2pn": 23,
+    "fertilization_rate_pct": null,
+    "day3_embryos": 23,
+    "blastocysts_total": 19,
+    "blastocyst_rate_pct": 82.6,
+    "euploid_blasts": 9,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Conventional IVF (cumulus left intact so MII count not reported). 23 normally fertilized (2PN) + 7 abnormally fertilized (30 total fertilized). On Day 3, 23/23 2PN and 4/7 abnormal survived. Total 19 Day 5/6 blastocysts biopsied (18 from 2PN + 1 from abnormal fertilization). Juniper Genomics PGT-A: 9/19 euploid (4 Day 5, 5 Day 6; 5 male, 4 female; grades 4x 6AA, 3x 5AA, 1x 4BB, 1x 3BA) and 10 aneuploid. Preparing for FET."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

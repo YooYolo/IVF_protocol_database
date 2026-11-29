@@ -1,0 +1,135 @@
+{
+  "case_id": "reddit_poprock_fm_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "poprock_fm",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1vmy35j/egg_or_embryo_banking_potential_dna_drag/",
+      "https://www.reddit.com/r/IVF/comments/1w07ee5/38_first_er_looking_for_perspective_on_attrition/"
+    ],
+    "stitched_post_count": 37,
+    "cycle_date_approx": "2026-08"
+  },
+  "patient_baseline": {
+    "age": 38,
+    "bmi": null,
+    "amh_ng_ml": 0.96,
+    "afc_total": 22,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 48.1,
+    "baseline_fsh_iu_l": 9.1,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Diminished ovarian reserve (AMH 0.96, initial AFC 11)", "Endometrial polyps"],
+    "genetic_testing_plan": ["PGT-A"]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist + Omnitrope",
+    "priming": {
+      "type": "OCP",
+      "duration_days": 28,
+      "break_days_before_stim": 2,
+      "details": "21d BCP + 7d extension for estrogen-producing cyst, followed by cyst aspiration prior to stim start"
+    },
+    "starting_gonadotropin_total_iu": 450,
+    "total_stim_days": 11,
+    "antagonist_drug": "Cetrotide (0.25 mg)",
+    "antagonist_start_stim_day": 4,
+    "adjuncts": ["Omnitrope (0.35 mL Days 1-9)", "Dexamethasone", "ZyMot"],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        { "drug": "Pregnyl (hCG)", "dose": 10000, "unit": "IU" },
+        { "drug": "Leuprolide Acetate (Lupron)", "dose": null, "unit": "units (Day 11 + Day 12)" }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": { "e2_pg_ml": 35.0 },
+      "ultrasound": { "measured_follicle_count": 22 },
+      "notes": "Post-BCP and cyst aspiration baseline (non-IVF CD4 FSH 9.1, E2 48.1)"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": "Steady 300 IU Days 1-11" },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": "2 vials steady Days 1-11" },
+        { "drug": "Omnitrope", "dose": 0.35, "unit": "mL", "timing": "daily", "dose_change_note": "Days 1-9" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "AM", "dose_change_note": "Started Day 4" },
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Omnitrope", "dose": 0.35, "unit": "mL", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "measured_follicle_count": 20,
+        "small_unmeasured_note": "~20 small follicles counted"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "AM", "dose_change_note": null },
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Omnitrope", "dose": 0.35, "unit": "mL", "timing": "daily", "dose_change_note": "Final day of Omnitrope" }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "measured_follicle_count": 22,
+        "small_unmeasured_note": "22-24 follicles, mostly in low-to-mid teens (12-15 mm)"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Cetrotide", "dose": 0.25, "unit": "mg", "timing": "AM", "dose_change_note": null },
+        { "drug": "Pregnyl (hCG)", "dose": 10000, "unit": "IU", "timing": "PM", "dose_change_note": "Dual trigger" },
+        { "drug": "Leuprolide Acetate (Lupron)", "dose": null, "unit": "units", "timing": "PM", "dose_change_note": "Dual trigger (+2nd dose Day 12)" }
+      ],
+      "hormones": { "e2_pg_ml": 3800.0 },
+      "ultrasound": {
+        "measured_follicle_count": 24,
+        "small_unmeasured_note": "24 follicles visualized (~15 in mature size range + smaller cohort)"
+      },
+      "notes": "Triggered after 11 days of stims"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 16,
+    "mature_mii": 8,
+    "maturity_rate_pct": 50.0,
+    "fertilized_2pn": 8,
+    "fertilization_rate_pct": 100.0,
+    "day3_embryos": 8,
+    "blastocysts_total": 2,
+    "blastocyst_rate_pct": 25.0,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "16 retrieved -> 8 mature MII (8 immature/abnormal) -> 8/8 fertilized via ICSI + ZyMot -> 2 blastocysts biopsied (1 Day-5 Good, 1 Day-6 Good; PGT-A pending)."
+  }
+}

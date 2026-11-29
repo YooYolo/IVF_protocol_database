@@ -1,0 +1,242 @@
+{
+  "case_id": "reddit_Ok_Flounder_5816_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Ok-Flounder-5816",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1s5405e/less_eggs_retrieved_than_expected_kinda_spiralling/",
+      "https://www.reddit.com/r/IVF/comments/1s5405e/less_eggs_retrieved_than_expected_kinda_spiralling/ocs0r3s/",
+      "https://www.reddit.com/r/IVF/comments/1sg1jx7/no_embryology_report_at_my_clinic/",
+      "https://www.reddit.com/r/IVF/comments/1tyrylx/disappointing_day_7_stims_results/oqa9hi4/",
+      "https://www.reddit.com/r/IVF/comments/1u2ty5z/advicetips_please/"
+    ],
+    "stitched_post_count": 19,
+    "cycle_date_approx": "2026-03"
+  },
+  "patient_baseline": {
+    "age": 31.0,
+    "bmi": null,
+    "amh_ng_ml": 3.84,
+    "afc_total": 41,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Male factor infertility (oligoasthenoteratozoospermia / OAT, post-varicocele embolization)",
+      "High ovarian reserve without PCOS (AFC 41, AMH 3.84 ng/mL / ~27 pmol/L)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Natural start on Cycle Day 4 (NHS-funded round)"
+    },
+    "starting_gonadotropin_total_iu": 150.0,
+    "total_stim_days": 8,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 5,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 8,
+      "trigger_category": "hcg_only",
+      "medications": [
+        {
+          "drug": "Zivafert (hCG)",
+          "dose": 10000,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 4,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 41,
+        "small_unmeasured_note": null
+      },
+      "notes": "Baseline AFC 41, AMH 3.84 ng/mL (also cited as 27 pmol/L = 3.78 ng/mL in Round 2 post)"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 4,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Started 150 IU on CD4"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Gonal-F 150 IU daily on CD4"
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": 8,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "Started Ganirelix 0.25 mg on Stim Day 5"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Ganirelix 0.25 mg on Stim Day 5"
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 9,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 10,
+        "small_unmeasured_note": "10 follicles >8 mm (7-15 mm, asynchronous spread)"
+      },
+      "notes": "Stim Day 6 scan: 10 follicles >8 mm (7-15 mm)"
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 11,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Zivafert (hCG)",
+          "dose": 10000.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Triggered evening of Stim Day 8"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 17,
+        "small_unmeasured_note": "17 follicles total: 6 at 16-18 mm and 11 at 10-14 mm (15 >=11 mm + 2 >8 mm)"
+      },
+      "notes": "Stim Day 8 scan: 17 follicles (6 at 16-18 mm, 11 at 10-14 mm); triggered that evening with Zivafert 10,000 IU"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 8,
+    "mature_mii": 6,
+    "maturity_rate_pct": 75.0,
+    "fertilized_2pn": 5,
+    "fertilization_rate_pct": 83.3,
+    "day3_embryos": null,
+    "blastocysts_total": 2,
+    "blastocyst_rate_pct": 40.0,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "UK NHS Cycle 1 (ICSI for OAT): 8 retrieved -> 6 mature (75.0%) -> 5 fertilized -> 2 usable Day-5 blastocysts frozen untested (graded HB2,1 / 5AB and HB2,2 / 5BB; 2 additional poor-quality blasts discarded on Days 5-6 as non-freezable). Freeze-all due to disc herniation flare; underwent 2nd banking retrieval before transferring."
+  }
+}

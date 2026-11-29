@@ -1,0 +1,335 @@
+{
+  "case_id": "reddit_ka6677_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/DOR",
+    "author_handle": "ka6677",
+    "urls": [
+      "https://www.reddit.com/r/eggfreezing/comments/1usd6uw/any_dor_clinic_recommendation_in_seattle_not_pnwf/",
+      "https://www.reddit.com/r/DOR/comments/1uzkmer/seattle_area_thinking_about_changing_clinics_32/",
+      "https://www.reddit.com/r/DOR/comments/1uzkmer/seattle_area_thinking_about_changing_clinics_32/oy88jg9/"
+    ],
+    "stitched_post_count": 6,
+    "cycle_date_approx": "2026-07"
+  },
+  "patient_baseline": {
+    "age": 32.0,
+    "bmi": null,
+    "amh_ng_ml": 1.42,
+    "afc_total": 7,
+    "afc_right": 4,
+    "afc_left": 3,
+    "baseline_e2_pg_ml": 21.2,
+    "baseline_fsh_iu_l": 7.59,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Elective fertility preservation (oocyte cryopreservation)",
+      "Diminished ovarian reserve"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "PPOS (Progestin-Primed Ovarian Stimulation)",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Hormonal IUD in situ; suppression check 6/30 E2 <20 pg/mL, no BCP priming."
+    },
+    "starting_gonadotropin_total_iu": 450.0,
+    "total_stim_days": 13,
+    "antagonist_drug": "Provera (Medroxyprogesterone)",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 13,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Novarel",
+          "dose": null,
+          "unit": null
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": null,
+          "unit": null
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": null,
+    "dosing_pattern": "steady"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 21.2,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": 7.59
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 7,
+        "small_unmeasured_note": null
+      },
+      "notes": "Baseline AFC 7 (3L, 4R)."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": null,
+          "unit": null,
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": null,
+          "unit": null,
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 4,
+        "small_unmeasured_note": null
+      },
+      "notes": "3L, 1R follicles."
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": null,
+          "unit": null,
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          16.1
+        ],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": null
+      },
+      "notes": "4L, 1R (right lead 16.1mm)."
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": null,
+          "unit": null,
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 801.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 7,
+        "small_unmeasured_note": null
+      },
+      "notes": "5L, 2R follicles."
+    },
+    {
+      "stim_day": 13,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": null,
+          "unit": null,
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 957.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          22.0,
+          18.4,
+          15.6,
+          14.2,
+          13.3,
+          12.6
+        ],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": "Plus 2 follicles <6mm; 6L, 2R"
+      },
+      "notes": "Trigger day scan."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 4,
+    "mature_mii": 4,
+    "maturity_rate_pct": 100.0,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Oocyte cryopreservation cycle: 4 eggs retrieved (left ovary sat high and was partially inaccessible), all 4 mature MII frozen."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 4,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

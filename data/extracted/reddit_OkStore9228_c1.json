@@ -1,0 +1,353 @@
+{
+  "case_id": "reddit_OkStore9228_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/DOR",
+    "author_handle": "OkStore9228",
+    "urls": [
+      "https://www.reddit.com/r/DOR/comments/1x5hizk/35yo_with_dor_amh_11_pmoll_day_6_stims_update/",
+      "https://www.reddit.com/r/DOR/comments/1x5hizk/35yo_with_dor_amh_11_pmoll_day_6_stims_update/pgybk3r/",
+      "https://www.reddit.com/r/DOR/comments/1xdplmy/some_hope_for_my_dor_ladies/",
+      "https://www.reddit.com/r/DOR/comments/1xdplmy/some_hope_for_my_dor_ladies/19rjzw7ftgzwl/",
+      "https://www.reddit.com/r/DOR/comments/1xdplmy/some_hope_for_my_dor_ladies/19rk5pmgx9hoi/",
+      "https://www.reddit.com/r/DOR/comments/1xdplmy/some_hope_for_my_dor_ladies/19rucdcscrydc/",
+      "https://www.reddit.com/r/DOR/comments/1xhqpvo/some_hope_for_my_dor_ladies/",
+      "https://www.reddit.com/r/DOR/comments/1xhqpvo/some_hope_for_my_dor_ladies/19s1mdsir9m4j/"
+    ],
+    "stitched_post_count": 40,
+    "cycle_date_approx": "2026-10"
+  },
+  "patient_baseline": {
+    "age": 35.0,
+    "bmi": null,
+    "amh_ng_ml": 0.15,
+    "afc_total": 5,
+    "afc_right": 2,
+    "afc_left": 3,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Severe diminished ovarian reserve (DOR)",
+      "Tubal factor infertility (bilateral salpingectomy following ectopic pregnancy)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": 7,
+      "break_days_before_stim": 1,
+      "details": "Oral Estradiol 4 mg/day (2 mg twice daily) for 7 days (Sept 29 - Oct 7) before starting stims Oct 8"
+    },
+    "starting_gonadotropin_total_iu": 450.0,
+    "total_stim_days": 13,
+    "antagonist_drug": "Orgalutran (Ganirelix)",
+    "antagonist_start_stim_day": 7,
+    "adjuncts": [
+      "Baby aspirin"
+    ],
+    "trigger": {
+      "stim_day": 13,
+      "trigger_category": "hcg_only",
+      "medications": [
+        {
+          "drug": "hCG",
+          "dose": 10000,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "Baseline AFC 5 (ovaries quiet after 7 days oral estradiol priming)"
+      },
+      "notes": "Calgary, Canada; AMH reported as 1.1-1.2 pmol/L (~0.15 ng/mL via 1.1 / 7.14)."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Starting dose maintained for all 13 days"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started stimulation on October 8 with Pergoveris 450 IU daily."
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 94.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          5.0,
+          4.0,
+          3.0,
+          3.0,
+          2.0
+        ],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "3 follicles on left, 2 follicles on right"
+      },
+      "notes": "Stim Day 4 E2 reported as 345 pmol/L (converted: 345 / 3.671 = 94.0 pg/mL); synchronized cohort of 5 follicles."
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Orgalutran",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Started antagonist on Day 7"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 9.0,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          11.0,
+          10.5,
+          9.0,
+          6.0,
+          6.0
+        ],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": null
+      },
+      "notes": "Stim Day 7 ultrasound; started Orgalutran."
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Orgalutran",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          12.5,
+          12.0,
+          11.0,
+          11.0,
+          9.0,
+          6.0,
+          6.0,
+          6.0
+        ],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": "3 additional follicles recruited since Day 7"
+      },
+      "notes": "Stim Day 10 ultrasound showed 8 follicles."
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Orgalutran",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 12.0,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          17.0,
+          16.0,
+          15.0,
+          15.0,
+          14.0,
+          9.0,
+          9.0,
+          9.0
+        ],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": null
+      },
+      "notes": "Stim Day 12 ultrasound."
+    },
+    {
+      "stim_day": 13,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 450.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Orgalutran",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          21.0,
+          20.0,
+          19.0,
+          18.0,
+          17.5,
+          17.0
+        ],
+        "measured_follicle_count": 6,
+        "small_unmeasured_note": "6 lead follicles listed at trigger check"
+      },
+      "notes": "Triggered Day 13 at 11:59 PM with 10,000 IU hCG (2 injections; also referred to as double trigger)."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 12,
+    "mature_mii": 12,
+    "maturity_rate_pct": 100.0,
+    "fertilized_2pn": 4,
+    "fertilization_rate_pct": 33.3,
+    "day3_embryos": 4,
+    "blastocysts_total": 4,
+    "blastocyst_rate_pct": 100.0,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "12 eggs retrieved (reported '12 eggs, 12 mature' on retrieval day, with nurse later noting the newly recruited late cohort did not mature well enough to fertilize); 4 fertilized, all 4 were 8-cell on Day 3, 3 blastocysts by Day 5 and 4 total good-grade blastocysts by Day 6 (untested). Fresh Day-5 embryo transfer performed; patient was 5dpt in the two-week wait at last follow-up."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 5,
+    "has_serial_e2": false,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": [
+      "daily_monitoring.serial_e2(found=1,min=2)"
+    ]
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "case_id": "reddit_Otherwise_Tennis_398_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Otherwise_Tennis_398",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1vzo18p/estradiol_2000_on_day_3_of_stims/",
+      "https://www.reddit.com/r/IVFpositivity/comments/1wr05ni/outstanding_results_from_first_er/",
+      "https://www.reddit.com/r/IVF/comments/1x99b20/ivf_cycle_1/phjrqxy/",
+      "https://www.reddit.com/r/IVF/comments/1xb074d/ladies_with_high_amh_how_long_did_you_stim/phxkl9w/",
+      "https://www.reddit.com/r/IVF/comments/1xq6fkw/ivf_1/19sa2fj4iiqzk/"
+    ],
+    "stitched_post_count": 50,
+    "cycle_date_approx": "2026-09"
+  },
+  "patient_baseline": {
+    "age": 27.0,
+    "bmi": null,
+    "amh_ng_ml": 13.5,
+    "afc_total": 70,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "PCOS (non-insulin resistant, anovulatory)",
+      "POTS"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "OCP",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "OCP priming prior to stimulation; baseline AFC reported as 70+."
+    },
+    "starting_gonadotropin_total_iu": 225.0,
+    "total_stim_days": 10,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 6,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "lupron_only",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": null,
+          "unit": null
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI",
+    "dosing_pattern": "step_down"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Reduced from 150 IU to 75 IU due to rapid E2 rise"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 2000.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 70,
+        "small_unmeasured_note": "All <10mm; ~15 were 7-9mm and rest smaller"
+      },
+      "notes": "2026-08-26 morning scan after 3 days of stims."
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Menopur paused on SD6-SD7"
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": null,
+          "unit": null,
+          "timing": null,
+          "dose_change_note": "Started antagonist"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": "Menopur 75 IU added back for final 3 stim days SD8-SD10"
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": null,
+          "unit": null,
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": null,
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": null,
+          "unit": null,
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 26,
+        "small_unmeasured_note": "Tracking ~25-27 large follicles plus 20+ smaller on each ovary"
+      },
+      "notes": "Final pre-trigger scan."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 29,
+    "mature_mii": 28,
+    "maturity_rate_pct": 96.6,
+    "fertilized_2pn": 19,
+    "fertilization_rate_pct": 67.9,
+    "day3_embryos": null,
+    "blastocysts_total": 26,
+    "blastocyst_rate_pct": 136.8,
+    "euploid_blasts": 18,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "29 retrieved, 28 MII; fertilization check showed 19 2PN + 8 0PN (7 of which cleaved and formed blastocysts) + 1 1PN (26 fertilized total) -> 26 blastocysts total (19 biopsied & frozen, 7 C-grade blasts discarded per clinic policy). PGT-A: 18/19 euploid (including 6 derived from 0PN). First FET 2026-11-04 (beta pending 2026-11-13; 17 euploids banked)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": false,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": [
+      "daily_monitoring.serial_e2(found=1,min=2)"
+    ]
+  }
+}

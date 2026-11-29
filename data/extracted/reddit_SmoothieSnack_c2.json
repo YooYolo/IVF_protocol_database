@@ -1,0 +1,332 @@
+{
+  "case_id": "reddit_SmoothieSnack_c2",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "SmoothieSnack",
+    "urls": [
+      "https://www.reddit.com/r/DOR/comments/1vuw28o/follicle_sizes_slow_uneven_growth_spiraling/",
+      "https://www.reddit.com/r/DOR/comments/1vuw28o/follicle_sizes_slow_uneven_growth_spiraling/p5np9ys/",
+      "https://www.reddit.com/r/DOR/comments/1vuw28o/follicle_sizes_slow_uneven_growth_spiraling/p60ohbr/",
+      "https://www.reddit.com/r/DOR/comments/1w1mifx/did_more_follicles_show_up/p6sphu3/",
+      "https://www.reddit.com/r/DOR/comments/1w1mifx/did_more_follicles_show_up/p6sr9r7/",
+      "https://www.reddit.com/r/DOR/comments/1vuw28o/follicle_sizes_slow_uneven_growth_spiraling/p7l8yza/"
+    ],
+    "stitched_post_count": 24,
+    "cycle_date_approx": "2026-08"
+  },
+  "patient_baseline": {
+    "age": 41.0,
+    "bmi": null,
+    "amh_ng_ml": 0.74,
+    "afc_total": 14,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve (DOR)",
+      "Advanced maternal age (41)"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 2,
+    "protocol_type": "GnRH-Antagonist (Luteal Estrogen Primed)",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Luteal phase estrogen priming"
+    },
+    "starting_gonadotropin_total_iu": 450.0,
+    "total_stim_days": 14,
+    "antagonist_drug": null,
+    "antagonist_start_stim_day": null,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 14,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Pregnyl (hCG)",
+          "dose": 10000,
+          "unit": "IU"
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 0.8,
+          "unit": "mL (80 units)"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": 3,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Started 300 IU"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Started 150 IU"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": 7,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Increased Menopur 150 -> 300 IU after Day 5 scan"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          9.0,
+          9.0
+        ],
+        "measured_follicle_count": 2,
+        "small_unmeasured_note": "Only 2 follicles near 9 mm on Day 5 after estrogen priming"
+      },
+      "notes": "Slow start; Menopur doubled to 300 IU"
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": 9,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 150.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Stim Day 7 (CD9) labs"
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 10,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 424.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Tuesday Aug 18 labs"
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": 13,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 965.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          18.1,
+          12.0,
+          8.3,
+          5.3
+        ],
+        "left_follicles_mm": [
+          19.5,
+          12.4,
+          10.8
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 7,
+        "small_unmeasured_note": null
+      },
+      "notes": "Friday Aug 21 (SD11 / CD13) scan & labs"
+    },
+    {
+      "stim_day": 14,
+      "cycle_day": 16,
+      "medications": [
+        {
+          "drug": "Pregnyl (hCG)",
+          "dose": 10000.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Dual trigger"
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 0.8,
+          "unit": "mL",
+          "timing": "PM",
+          "dose_change_note": "Dual trigger"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 2070.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": 8.28,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          24.4,
+          16.0,
+          10.3,
+          9.6,
+          9.1
+        ],
+        "left_follicles_mm": [
+          27.5,
+          19.7,
+          16.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": null
+      },
+      "notes": "Monday Aug 24 trigger day scan & labs (ER Wednesday Aug 26)"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 7,
+    "mature_mii": 6,
+    "maturity_rate_pct": 85.7,
+    "fertilized_2pn": 3,
+    "fertilization_rate_pct": 50.0,
+    "day3_embryos": null,
+    "blastocysts_total": 0,
+    "blastocyst_rate_pct": 0.0,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "7 retrieved (with double follicle flushing), 6 mature MII, 3 fertilized, 0 blastocysts (0 euploids, 0 live births)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

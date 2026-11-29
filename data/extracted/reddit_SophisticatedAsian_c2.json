@@ -1,0 +1,124 @@
+{
+  "case_id": "reddit_SophisticatedAsian_c2",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "SophisticatedAsian",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1vhtl2u/the_results_in_c1_and_c2_are_the_same_what_to/",
+      "https://www.reddit.com/r/IVF/comments/1vln9vy/low_fertilisation_success/",
+      "https://www.reddit.com/r/IVF/comments/1w7hrx2/could_i_have_silent_endo/",
+      "https://www.reddit.com/r/DOR/comments/1wfugc9/how_to_get_a_euploid/"
+    ],
+    "stitched_post_count": 21,
+    "cycle_date_approx": "2026-08"
+  },
+  "patient_baseline": {
+    "age": 36,
+    "bmi": null,
+    "amh_ng_ml": 0.59,
+    "afc_total": 5,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Diminished ovarian reserve (DOR)"],
+    "genetic_testing_plan": ["PGT-A"]
+  },
+  "protocol": {
+    "cycle_number": 2,
+    "protocol_type": "GnRH-Antagonist + Growth Hormone",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": null
+    },
+    "starting_gonadotropin_total_iu": 450,
+    "total_stim_days": 12,
+    "antagonist_drug": "Fyremadel (Ganirelix)",
+    "antagonist_start_stim_day": 6,
+    "adjuncts": ["Norditropin (Growth Hormone q2d)"],
+    "trigger": {
+      "stim_day": 12,
+      "trigger_category": "hcg_only",
+      "medications": [{ "drug": "Ovitrelle (r-hCG)", "dose": 250, "unit": "mcg" }],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "Conventional IVF"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": 2,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "daily", "dose_change_note": "Steady 300 IU daily" },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "daily", "dose_change_note": "Steady 150 IU daily" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": "Norditropin growth hormone administered every other day"
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": 8,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Fyremadel", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "combined_follicles_mm": [15.0, 12.0],
+        "measured_follicle_count": 2,
+        "small_unmeasured_note": "+2-3 follicles <12 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": 10,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "daily", "dose_change_note": null },
+        { "drug": "Fyremadel", "dose": 0.25, "unit": "mg", "timing": "daily", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "combined_follicles_mm": [19.0, 17.0, 15.0, 14.0, 12.0],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "+1-2 follicles <12 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": 13,
+      "medications": [
+        { "drug": "Ovitrelle (r-hCG)", "dose": 250, "unit": "mcg", "timing": "PM", "dose_change_note": "Trigger" }
+      ],
+      "hormones": { "e2_pg_ml": 698.7, "p4_ng_ml": 1.64 },
+      "ultrasound": {
+        "combined_follicles_mm": [20.0, 18.0, 16.0, 13.0],
+        "measured_follicle_count": 4,
+        "small_unmeasured_note": "+0-2 follicles <12 mm; E2 2565 pmol/L (698.7 pg/mL), P4 5.2 nmol/L (1.64 ng/mL)"
+      },
+      "notes": "Fresh transfer cancelled"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 7,
+    "mature_mii": 2,
+    "maturity_rate_pct": 28.6,
+    "fertilized_2pn": 2,
+    "fertilization_rate_pct": 100.0,
+    "day3_embryos": null,
+    "blastocysts_total": 1,
+    "blastocyst_rate_pct": 50.0,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "2 MII fertilized + 1 atypically fertilized -> 1 blastocyst (5AB); follow-up post confirmed PGT-A aneuploid (0 euploids, 0 live births; planning Cycle 3 with dual trigger + ICSI)."
+  }
+}

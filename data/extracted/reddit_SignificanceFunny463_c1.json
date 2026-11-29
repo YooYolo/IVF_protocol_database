@@ -1,0 +1,364 @@
+{
+  "case_id": "reddit_SignificanceFunny463_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "SignificanceFunny463",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/11wkdoz/tell_me_your_gonalf_and_menopur_protocols_and/pbm4hvl/",
+      "https://www.reddit.com/r/IVF/comments/1wskpzi/too_many_large_eggs/",
+      "https://www.reddit.com/r/IVF/comments/1wskpzi/too_many_large_eggs/pcmihu9/",
+      "https://www.reddit.com/r/IVF/comments/1wskpzi/too_many_large_eggs/pd1dtas/",
+      "https://www.reddit.com/r/IVF/comments/1wxhw24/medication_following_er/",
+      "https://www.reddit.com/r/IVF/comments/1x8gojk/whenwhy_do_you_request_a_change_in_medication_for/",
+      "https://www.reddit.com/r/IVF/comments/1xbys5j/fet_with_high_amh_anovulation_concerns/"
+    ],
+    "stitched_post_count": 29,
+    "cycle_date_approx": "2026-09"
+  },
+  "patient_baseline": {
+    "age": 37.0,
+    "bmi": null,
+    "amh_ng_ml": 12.27,
+    "afc_total": null,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "High ovarian reserve (AMH 12.27 ng/mL, prior 10.8 ng/mL; no formal PCOS diagnosis)",
+      "4 years TTC with 1 prior miscarriage"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "PPOS + Letrozole",
+    "priming": {
+      "type": null,
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": null
+    },
+    "starting_gonadotropin_total_iu": 150.0,
+    "total_stim_days": 10,
+    "antagonist_drug": "Provera",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [
+      "Letrozole 10 mg"
+    ],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "lupron_only",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 4.0,
+          "unit": "mg"
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron) [2nd dose +12h]",
+          "dose": 4.0,
+          "unit": "mg"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Steady low dose 75 IU"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Steady low dose 75 IU"
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "10 mg medroxyprogesterone"
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "10 mg Letrozole"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Gonal-F 75 IU + Menopur 75 IU + Provera 10 mg + Letrozole 10 mg"
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          10.0
+        ],
+        "measured_follicle_count": 1,
+        "small_unmeasured_note": "Many follicles visible on ultrasound, cohort around ~10 mm after 4 nights of shots"
+      },
+      "notes": "Stim Day 5 (Friday 9/25, after 4 nights): many follicles around ~10 mm"
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          17.0,
+          16.0,
+          16.0,
+          15.0,
+          14.0,
+          13.0,
+          12.0,
+          12.0,
+          12.0
+        ],
+        "left_follicles_mm": [
+          15.0,
+          14.0,
+          13.0,
+          12.0,
+          12.0,
+          12.0,
+          12.0,
+          12.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 30,
+        "small_unmeasured_note": "30 follicles visible (15 Left, 15 Right) ranging 10-17 mm; 17 individually listed >=12 mm in portal report"
+      },
+      "notes": "Stim Day 8 (Monday 9/28, after 7 nights): 30 follicles visible (15 L + 15 R, 10-17 mm)"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "One final night of stims before trigger"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          23.0,
+          19.0,
+          18.0,
+          18.0,
+          16.0,
+          16.0,
+          15.0,
+          15.0,
+          14.0,
+          14.0,
+          14.0,
+          14.0
+        ],
+        "left_follicles_mm": [
+          21.0,
+          20.0,
+          19.0,
+          19.0,
+          17.0,
+          17.0,
+          15.0,
+          15.0,
+          15.0,
+          15.0,
+          14.0,
+          14.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 24,
+        "small_unmeasured_note": "24 measured follicles >=14 mm (12 Left, 12 Right); instructed one more night of stims then trigger"
+      },
+      "notes": "Stim Day 10 (Wednesday 9/30): 24 follicles >=14 mm (L up to 21 mm, R up to 23 mm); one more night of protocol then switch to trigger"
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 4.0,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": "0.8 mL (4 mg) Lupron trigger PM + second 0.8 mL dose 12h later"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Stim Day 11 (Thursday 10/1): Lupron trigger 0.8 mL (4 mg) PM + repeat 0.8 mL 12h later"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 43,
+    "mature_mii": 38,
+    "maturity_rate_pct": 88.4,
+    "fertilized_2pn": 38,
+    "fertilization_rate_pct": 100.0,
+    "day3_embryos": 37,
+    "blastocysts_total": 26,
+    "blastocyst_rate_pct": 68.4,
+    "euploid_blasts": 14,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "43 retrieved -> 38 mature (88.4%) -> 38 fertilized (100%) -> 37 Day-3 embryos -> 26 blastocysts (including 1x 3AA and 3x 4AA) -> 14 PGT-A euploid blastocysts banked at age 37! Post-ER Cabergoline (Dostinex) 0.5 mg and Lovenox 40 mg; planning 2nd ER before FET."
+  }
+}

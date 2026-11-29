@@ -1,0 +1,289 @@
+{
+  "case_id": "reddit_sheryyj_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "sheryyj",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1v117h4/dor_help/",
+      "https://www.reddit.com/r/DOR/comments/1vb2swt/second_er_success_dor/",
+      "https://www.reddit.com/r/IVF/comments/1vb2u35/second_er_success_dorlow_afc/",
+      "https://www.reddit.com/r/IVF/comments/1vnf3vt/first_er_failed_feeling_crushed/"
+    ],
+    "stitched_post_count": 131,
+    "cycle_date_approx": "2026-07"
+  },
+  "patient_baseline": {
+    "age": 37.0,
+    "bmi": null,
+    "amh_ng_ml": 2.05,
+    "afc_total": 11,
+    "afc_right": null,
+    "afc_left": 3,
+    "baseline_e2_pg_ml": 140.0,
+    "baseline_fsh_iu_l": 6.4,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Suspected silent endometriosis / left ovarian endometrioma (left ovary adhered behind uterus)",
+      "Borderline low AFC / early follicular recruitment"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "Luteal Phase Start + Clomid (No Exogenous Antagonist)",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Unprimed luteal phase stimulation started 1 day after natural ovulation"
+    },
+    "starting_gonadotropin_total_iu": 450.0,
+    "total_stim_days": 11,
+    "antagonist_drug": null,
+    "antagonist_start_stim_day": null,
+    "adjuncts": [
+      "Clomid 50 mg (Days 1-4)",
+      "Indomethacin (post-trigger)",
+      "Zymot"
+    ],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Novarel (hCG)",
+          "dose": 2000,
+          "unit": "IU"
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 80,
+          "unit": "units"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 140.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 11,
+        "small_unmeasured_note": "Post-ovulation luteal baseline AFC 11-12 (3 seen on left ovary initially, left ovary later inaccessible)"
+      },
+      "notes": "Post-ovulation baseline prior to luteal stim start (CD2 FSH previously 6.3-6.4)"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 375.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Steady 375 IU across 11 stim days"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Steady 75 IU"
+        },
+        {
+          "drug": "Clomid",
+          "dose": 50.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "Days 1-4"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 375.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          10.0,
+          9.0,
+          7.0,
+          7.0,
+          7.0,
+          6.0
+        ],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 6,
+        "small_unmeasured_note": "Right ovary only (left ovary behind uterus, 0 responding)"
+      },
+      "notes": "Stim Day 5 ultrasound"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 375.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 6,
+        "small_unmeasured_note": "6 follicles >15-16 mm on right ovary; nothing visible on left"
+      },
+      "notes": "Stim Day 10 ultrasound"
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Novarel (hCG)",
+          "dose": 2000.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Dual trigger"
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 80.0,
+          "unit": "units",
+          "timing": "PM",
+          "dose_change_note": "Dual trigger"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          27.0,
+          24.5,
+          24.0,
+          22.0,
+          18.0,
+          18.0,
+          13.0,
+          11.0,
+          9.0,
+          9.0,
+          8.0
+        ],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 11,
+        "small_unmeasured_note": "All 11 responding follicles on right ovary; left ovary had 1 endometrioma"
+      },
+      "notes": "Stim Day 11 scan & dual trigger same night"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 7,
+    "mature_mii": 3,
+    "maturity_rate_pct": 42.9,
+    "fertilized_2pn": 4,
+    "fertilization_rate_pct": 66.7,
+    "day3_embryos": null,
+    "blastocysts_total": 2,
+    "blastocyst_rate_pct": 50.0,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "7 retrieved from right ovary, 3 mature MII at retrieval + 3 matured overnight via IVM (6 total MII), 4 fertilized via ICSI + Zymot -> 2 blastocysts (4AA, 4BC), both PGT-A aneuploid (Trisomy 22; Monosomy 16,17 -> 0 euploids, 0 live births)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": false,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": [
+      "daily_monitoring.serial_e2(found=1,min=2)"
+    ]
+  }
+}

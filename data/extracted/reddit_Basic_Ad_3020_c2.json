@@ -1,0 +1,399 @@
+{
+  "case_id": "reddit_Basic_Ad_3020_c2",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "Basic_Ad_3020",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1ox2xg2/looking_for_something_positive_ivf_cycle/",
+      "https://www.reddit.com/r/IVF/comments/1p0liuu/anyone_else_stimming_right_now_lock_in_buddies/npperlu/",
+      "https://www.reddit.com/r/IVF/comments/1p37vjn/is_this_happening_to_me_again/",
+      "https://www.reddit.com/r/IVF/comments/1p6qasg/had_my_retrieval_only_6_eggs/",
+      "https://www.reddit.com/r/IVF/comments/1pcjazd/just_one3bc/",
+      "https://www.reddit.com/r/IVF/comments/1q4nb9p/do_i_have_any_hope_here/",
+      "https://www.reddit.com/r/IVF/comments/1xm0y7c/daily_decapeptyl_during_stims_after_premature/"
+    ],
+    "stitched_post_count": 64,
+    "cycle_date_approx": "2025-11"
+  },
+  "patient_baseline": {
+    "age": 36.0,
+    "bmi": null,
+    "amh_ng_ml": 2.6,
+    "afc_total": 9,
+    "afc_right": 3,
+    "afc_left": 6,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "MRKH syndrome (congenital uterine absence; gestational carrier IVF)",
+      "History of premature ovulation in Cycle 1"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 2,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": 10,
+      "break_days_before_stim": null,
+      "details": "Estrogen patches for 10 days prior to stimulation (Ontario, Canada)"
+    },
+    "starting_gonadotropin_total_iu": null,
+    "total_stim_days": 11,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": 5,
+    "adjuncts": [
+      "Provera (started Day 5 alongside intensified Cetrotide)"
+    ],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Decapeptyl (Triptorelin)",
+          "dose": null,
+          "unit": null
+        },
+        {
+          "drug": "hCG",
+          "dose": 10000,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": 34.5
+    },
+    "fertilization_method": "ICSI",
+    "dosing_pattern": "step_down"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 9,
+        "small_unmeasured_note": "Baseline AFC 9 (6 left, 3 right); AMH 2.60 ng/mL"
+      },
+      "notes": "Cycle 1 (Oct 2025) was cancelled in OR before retrieval due to premature ovulation"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Rekovelle (Follitropin delta)",
+          "dose": 15.0,
+          "unit": "mcg",
+          "timing": "PM",
+          "dose_change_note": "Started Rekovelle 15 mcg (Days 1-3)"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Started Menopur 150 IU"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Rekovelle (Follitropin delta)",
+          "dose": 12.0,
+          "unit": "mcg",
+          "timing": "PM",
+          "dose_change_note": "Rekovelle 15 -> 12 mcg step-down on Day 4"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Rekovelle (Follitropin delta)",
+          "dose": 12.0,
+          "unit": "mcg",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": "BID (0.25 mg AM + 0.25 mg PM)",
+          "dose_change_note": "Started twice-daily Cetrotide on Day 5"
+        },
+        {
+          "drug": "Provera",
+          "dose": null,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "Started oral Provera on Day 5"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Rekovelle (Follitropin delta)",
+          "dose": 12.0,
+          "unit": "mcg",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.5,
+          "unit": "mg",
+          "timing": "BID",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": null,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1321.4,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": "Left: 6 follicles, Right: 2 follicles, all measuring 11-15mm (reported as 1.1-1.5cm)"
+      },
+      "notes": "E2 converted from Ontario 4851 pmol/L (/ 3.671 = 1321.4 pg/mL)"
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Rekovelle (Follitropin delta)",
+          "dose": 12.0,
+          "unit": "mcg",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.75,
+          "unit": "mg",
+          "timing": "TID (3x 0.25 mg daily Days 9-11)",
+          "dose_change_note": "Increased Cetrotide to 3x/day due to rising progesterone"
+        },
+        {
+          "drug": "Provera",
+          "dose": null,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 2667.4,
+        "p4_ng_ml": null,
+        "lh_miu_ml": 1.81,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          17.0,
+          17.0,
+          17.0,
+          17.0,
+          16.0,
+          15.0,
+          11.0
+        ],
+        "left_follicles_mm": [
+          17.0,
+          17.0,
+          16.0,
+          14.0,
+          10.0,
+          8.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 13,
+        "small_unmeasured_note": null
+      },
+      "notes": "E2 converted from Ontario 9792 pmol/L (/ 3.671 = 2667.4 pg/mL); serum progesterone reported as 1.39 (unit not specified, treated by clinic as rising progesterone)"
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Cetrotide",
+          "dose": 0.75,
+          "unit": "mg",
+          "timing": "TID",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Decapeptyl (Triptorelin)",
+          "dose": null,
+          "unit": null,
+          "timing": "PM",
+          "dose_change_note": "Dual trigger 34.5h before retrieval"
+        },
+        {
+          "drug": "hCG",
+          "dose": 10000.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Dual trigger 34.5h before retrieval"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 16,
+        "small_unmeasured_note": "Approximately 16 follicles (~8 left, ~8 right) prior to retrieval"
+      },
+      "notes": null
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 6,
+    "mature_mii": 2,
+    "maturity_rate_pct": 33.3,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": 1,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Suspected partial premature ovulation despite TID Cetrotide + Provera and 34.5h retrieval timing: 6 eggs retrieved from ~16 follicles, 2 MII mature; Day 1 call initially reported 0 normal 2PN fertilization, but 1 embryo developed into a 3BC blastocyst and tested PGT-A low-level mosaic (+4), leaving 0 euploids."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "case_id": "reddit_DryClient4833_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "DryClient4833",
+    "urls": [
+      "https://www.reddit.com/r/DOR/comments/1tfrfgu/first_ivf_cycle_5_retrieved_only_2_mature_despite/",
+      "https://www.reddit.com/r/DOR/comments/1tfrfgu/first_ivf_cycle_5_retrieved_only_2_mature_despite/ombd59a/",
+      "https://www.reddit.com/r/DOR/comments/1tsao6j/pregnancy_test_day/oouy7cj/"
+    ],
+    "stitched_post_count": 3,
+    "cycle_date_approx": "2026-05"
+  },
+  "patient_baseline": {
+    "age": 36.0,
+    "bmi": null,
+    "amh_ng_ml": 0.6,
+    "afc_total": 10,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 18.0,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve (AMH range ~0.6-0.85 ng/mL, AFC ~10-12)",
+      "Stage 1 endometriosis (excised via laparoscopy July 2025)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist + Clomid (Extended Estradiol + Prometrium Primed)",
+    "priming": {
+      "type": "Estradiol + Prometrium",
+      "duration_days": 35,
+      "break_days_before_stim": null,
+      "details": "35 days estradiol 6 mg + 15 days Prometrium vaginal suppositories 200 mg"
+    },
+    "starting_gonadotropin_total_iu": 475.0,
+    "total_stim_days": 13,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 10,
+    "adjuncts": [
+      "Clomid 100 mg"
+    ],
+    "trigger": {
+      "stim_day": 13,
+      "trigger_category": "hcg_only",
+      "medications": [
+        {
+          "drug": "Pregnyl (hCG)",
+          "dose": 10000,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 18.0,
+        "p4_ng_ml": 2.5,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 10,
+        "small_unmeasured_note": "Baseline AFC ~10-12"
+      },
+      "notes": "Baseline labs & ultrasound after 35d estradiol + 15d Prometrium priming"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Clomid",
+          "dose": 100.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Follistim",
+          "dose": 250.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Steady 250 IU"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Steady 225 IU"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 250.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 66.9,
+        "p4_ng_ml": 0.4,
+        "lh_miu_ml": 6.4,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 6,
+        "small_unmeasured_note": "~6 follicles, all <=9 mm (growing slowly)"
+      },
+      "notes": "Stim Day 6 monitoring"
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 250.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "Started Stim Day 10"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Ganirelix 250 mcg started Day 10"
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 250.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1154.0,
+        "p4_ng_ml": 0.6,
+        "lh_miu_ml": 5.4,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 4,
+        "small_unmeasured_note": "3-4 follicles on right, 1 on left, sizes 18-21 mm"
+      },
+      "notes": "Stim Day 12 monitoring"
+    },
+    {
+      "stim_day": 13,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Pregnyl (hCG)",
+          "dose": 10000.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Trigger on Day 13"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1782.0,
+        "p4_ng_ml": 1.0,
+        "lh_miu_ml": 5.8,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 4,
+        "small_unmeasured_note": "3-4 follicles on right, 1 on left, sizes 21-26 mm"
+      },
+      "notes": "Trigger day (ER on Day 15)"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 5,
+    "mature_mii": 2,
+    "maturity_rate_pct": 40.0,
+    "fertilized_2pn": 2,
+    "fertilization_rate_pct": 100.0,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "5 retrieved on Day 15, 2/5 mature MII, both fertilized normally via ICSI (2PN); fresh embryo transfer performed, beta pending at last post."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

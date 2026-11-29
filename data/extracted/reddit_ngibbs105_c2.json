@@ -1,0 +1,369 @@
+{
+  "case_id": "reddit_ngibbs105_c2",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "ngibbs105",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1uuu3mz/day_3_stims_only_5_eggs/ox6oxwe/",
+      "https://www.reddit.com/r/IVF/comments/1uvkhny/day_7_stims_question/",
+      "https://www.reddit.com/r/IVF/comments/1uxamxi/day_6_of_stims/oxpr4y9/",
+      "https://www.reddit.com/r/IVF/comments/1uy4okv/day_8_stims/oxwken3/",
+      "https://www.reddit.com/r/IVF/comments/1v7djya/empty_follicles_advice/",
+      "https://www.reddit.com/r/IVF/comments/1wikc56/35f_first_er_afc_26_14_follicles_but_9_eggs/padlsgk/"
+    ],
+    "stitched_post_count": 107,
+    "cycle_date_approx": "2026-07"
+  },
+  "patient_baseline": {
+    "age": 33.0,
+    "bmi": null,
+    "amh_ng_ml": 1.78,
+    "afc_total": 9,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Autosomal dominant genetic mutation (50% inheritance, prior 19w TFMR)",
+      "Stage 2/3 endometriosis",
+      "Stage 2 Asherman's syndrome (thin endometrium <=4.8 mm)"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A",
+      "PGT-M"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 2,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": 14,
+      "break_days_before_stim": 0,
+      "details": "Luteal oral estradiol 4 mg/day (continued first couple days of stims) + 6 weeks transdermal testosterone gel priming"
+    },
+    "starting_gonadotropin_total_iu": 450.0,
+    "total_stim_days": 11,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 6,
+    "adjuncts": [
+      "Testosterone gel priming (6 weeks)"
+    ],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "hCG",
+          "dose": 10000,
+          "unit": "IU"
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 80,
+          "unit": "units"
+        }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 3,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 9,
+        "small_unmeasured_note": "Primed baseline AFC 9"
+      },
+      "notes": "Baseline scan on CD3 after estrogen + testosterone gel priming."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 3,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "1:1 FSH:hMG ratio for maturity"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "1:1 FSH:hMG ratio for maturity"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Follistim 225 IU + Menopur 225 IU."
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 0,
+        "small_unmeasured_note": "17 follicles <10mm (1 nearing 10mm) after 3 full days of stims"
+      },
+      "notes": "Day 4 scan (after 3 nights of stims)."
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": "Started Ganirelix night of Day 6"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Ganirelix on Stim Day 6."
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 7,
+        "small_unmeasured_note": "7-8 measurable follicles between 11-14mm plus 13 follicles <10mm"
+      },
+      "notes": "Day 7 scan (after 6 full days of stims)."
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          18.0
+        ],
+        "measured_follicle_count": 12,
+        "small_unmeasured_note": "12 follicles >10mm (lead 18mm, handful at 14-16mm, few at 10-11mm)"
+      },
+      "notes": "Day 9 scan (after 8 days of stims); doses kept unchanged."
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [
+          24.0
+        ],
+        "measured_follicle_count": 16,
+        "small_unmeasured_note": "20-21 total follicles: 16 follicles 13-24mm plus 4 follicles ~10-11mm; lining max 4.8mm"
+      },
+      "notes": "Final scan day before Day 11 dual trigger (10k hCG + 80u Lupron)."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 9,
+    "mature_mii": 9,
+    "maturity_rate_pct": 100.0,
+    "fertilized_2pn": 8,
+    "fertilization_rate_pct": 88.9,
+    "day3_embryos": null,
+    "blastocysts_total": 6,
+    "blastocyst_rate_pct": 75.0,
+    "euploid_blasts": 3,
+    "pgt_m_unaffected_euploid": 3,
+    "live_births": null,
+    "notes": "9 eggs retrieved from 16 mature-sized follicles, all 9 mature, 8 fertilized via ICSI, 6 blastocysts. All 6 blastocysts tested free of the 50/50 autosomal dominant mutation on PGT-M; PGT-A yielded 3 euploids (3 PGT-M unaffected euploids), 1 Day-7 segmental, and 2 aneuploids. Preparing for FET (first medicated FET cancelled due to thin lining)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 4,
+    "has_serial_e2": false,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": [
+      "daily_monitoring.serial_e2(found=0,min=2)"
+    ]
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "case_id": "reddit_Mizzclawsgalore_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/eggfreezing",
+    "author_handle": "Mizzclawsgalore",
+    "urls": [
+      "https://www.reddit.com/r/eggfreezing/comments/1m1s4ji/27f_social_egg_freezing_process_outcomes_newlife/",
+      "https://www.reddit.com/r/eggfreezing/comments/1ma2jfb/how_long_was_your_egg_freezing_cycle_from_start/n5c53gb/",
+      "https://www.reddit.com/r/eggfreezing/comments/1mqgkmf/urgent_high_amhafc_but_clinic_stim_protocol_seems/n8vjlq0/"
+    ],
+    "stitched_post_count": 32,
+    "cycle_date_approx": "2025-07"
+  },
+  "patient_baseline": {
+    "age": 27.0,
+    "bmi": null,
+    "amh_ng_ml": 5.03,
+    "afc_total": 22,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 31.6,
+    "baseline_fsh_iu_l": 4.48,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Elective / LGBTQ+ fertility preservation (egg freezing; trans female partner banked sperm)",
+      "Type 2 diabetes",
+      "Asthma"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "No suppression or OCP; started Rekovelle 16 mcg + Letrozole 5 mg on evening of CD3 (AMH 35.9 pmol/L = 5.03 ng/mL; prior mid-cycle AFC 38, CD3 AFC 22)."
+    },
+    "starting_gonadotropin_total_iu": null,
+    "total_stim_days": 11,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": 6,
+    "adjuncts": [
+      "Letrozole"
+    ],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Decapeptyl (Triptorelin)",
+          "dose": 0.2,
+          "unit": "mg"
+        },
+        {
+          "drug": "hCG",
+          "dose": 1000.0,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": 35.0
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 3,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 31.6,
+        "p4_ng_ml": 0.19,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 22,
+        "small_unmeasured_note": null
+      },
+      "notes": "CD3 baseline before evening stim start: AFC 22, E2 115.9 pmol/L (31.57 pg/mL), P4 0.611 nmol/L (0.19 ng/mL). Pre-cycle mid-cycle labs had AMH 35.9 pmol/L (5.03 ng/mL), AFC 38, FSH 4.48."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 3,
+      "medications": [
+        {
+          "drug": "Rekovelle (Follitropin delta)",
+          "dose": 16.0,
+          "unit": "mcg",
+          "timing": "PM",
+          "dose_change_note": "Started evening of CD3 (~240 IU rFSH equivalent per clinic)"
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 5.0,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": "Days 1-5 of stims"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Rekovelle 16 mcg + Letrozole 5 mg on evening of CD3."
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": 7,
+      "medications": [
+        {
+          "drug": "Rekovelle (Follitropin delta)",
+          "dose": 16.0,
+          "unit": "mcg",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Letrozole",
+          "dose": 5.0,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": "Final day of 5-day Letrozole course"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 75.8,
+        "p4_ng_ml": 0.21,
+        "lh_miu_ml": 5.16,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          12.0,
+          11.0,
+          11.0,
+          10.0
+        ],
+        "left_follicles_mm": [
+          10.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "Clinic only measures follicles >=10 mm"
+      },
+      "notes": "CD7 scan: 5 follicles >=10 mm (4R: 10, 2x11, 12 mm; 1L: 10 mm), E2 278.1 pmol/L (75.75 pg/mL), P4 0.680 nmol/L (0.21 ng/mL), LH 5.16."
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 8,
+      "medications": [
+        {
+          "drug": "Rekovelle (Follitropin delta)",
+          "dose": 16.0,
+          "unit": "mcg",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Started today (6 days total)"
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": "Started today (6 days total)"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Added Menopur 75 IU + Cetrotide 0.25 mg on CD8 after stopping Letrozole."
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": 11,
+      "medications": [
+        {
+          "drug": "Rekovelle (Follitropin delta)",
+          "dose": 16.0,
+          "unit": "mcg",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1202.4,
+        "p4_ng_ml": 0.7,
+        "lh_miu_ml": 10.38,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          17.0,
+          17.0,
+          16.0,
+          16.0,
+          16.0,
+          14.0,
+          14.0,
+          13.0,
+          13.0,
+          12.0
+        ],
+        "left_follicles_mm": [
+          16.0,
+          14.0,
+          13.0,
+          12.0,
+          12.0,
+          12.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 16,
+        "small_unmeasured_note": null
+      },
+      "notes": "CD11 scan: 16 follicles >=10 mm (10R, 6L), E2 4414 pmol/L (1202.4 pg/mL), P4 2.21 nmol/L (0.70 ng/mL), LH 10.38."
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": 13,
+      "medications": [
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "AM",
+          "dose_change_note": "Final morning dose"
+        },
+        {
+          "drug": "Decapeptyl (Triptorelin)",
+          "dose": 0.2,
+          "unit": "mg",
+          "timing": "PM",
+          "dose_change_note": "Dual trigger at 9:30 PM (0.2 mg in main post, 0.1 mg in later comment)"
+        },
+        {
+          "drug": "hCG",
+          "dose": 1000.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Dual trigger at 9:30 PM"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 2294.5,
+        "p4_ng_ml": 0.92,
+        "lh_miu_ml": 3.57,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          24.0,
+          23.0,
+          20.0,
+          19.0,
+          18.0,
+          17.0,
+          17.0,
+          16.0,
+          15.0,
+          15.0,
+          14.0,
+          12.0,
+          12.0
+        ],
+        "left_follicles_mm": [
+          17.0,
+          17.0,
+          16.0,
+          16.0,
+          16.0,
+          16.0,
+          15.0,
+          14.0,
+          12.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 22,
+        "small_unmeasured_note": "Largest right follicle reported as >24 mm; 13R + 9L = 22 itemized (summary text wrote '21 follicles')"
+      },
+      "notes": "CD13 trigger day: E2 8423 pmol/L (2294.5 pg/mL), P4 2.91 nmol/L (0.92 ng/mL), LH 3.57; dual triggered at 9:30 PM, retrieval 35h later."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 30,
+    "mature_mii": 28,
+    "maturity_rate_pct": 93.3,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Oocyte cryopreservation at Newlife Fertility (Ontario, Canada, July 2025): 30 eggs retrieved, 28 mature MII frozen. Prescribed cabergoline (Dostinex), letrozole, and baby aspirin for 1 week post-ER for OHSS prophylaxis."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

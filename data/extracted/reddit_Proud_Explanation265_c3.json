@@ -1,0 +1,300 @@
+{
+  "case_id": "reddit_Proud_Explanation265_c3",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF + r/40Plus_IVF",
+    "author_handle": "Proud_Explanation265",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1sxwfm0/getting_the_correct_protocol_any_advice_from_40/",
+      "https://www.reddit.com/r/40Plus_IVF/comments/1v0tup2/i_think_im_done/"
+    ],
+    "stitched_post_count": 6,
+    "cycle_date_approx": "2025"
+  },
+  "patient_baseline": {
+    "age": 41.5,
+    "bmi": null,
+    "amh_ng_ml": 2.38,
+    "afc_total": 18,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Advanced maternal age (41.5)",
+      "Donor sperm",
+      "Secondary family building (prior IVF live birth in 2022)"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 3,
+    "protocol_type": "GnRH-Antagonist (Luteal Estradiol Primed)",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": 10,
+      "break_days_before_stim": null,
+      "details": "Fematab (oral estradiol) for 10 days starting Cycle Day 21; AMH 17 pmol/L (2.38 ng/mL), AFC 18"
+    },
+    "starting_gonadotropin_total_iu": 375.0,
+    "total_stim_days": 11,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": 4,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": null,
+      "medications": [],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 2,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 18,
+        "small_unmeasured_note": null
+      },
+      "notes": "Baseline AFC 18, original AMH 17 pmol/L (/7.14 = 2.38 ng/mL)"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 2,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Starting dose 225 IU"
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Starting dose 150 IU"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Pergoveris 225 IU + Gonal-F 150 IU (375 IU total)"
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": 5,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "Added Cetrotide on CD5"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Added Cetrotide 0.25 mg on CD5"
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 7,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 23,
+        "small_unmeasured_note": "23 follicles on CD7 scan"
+      },
+      "notes": "CD7 scan: 23 follicles"
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 9,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Increased Pergoveris 225 -> 300 IU after CD9 scan"
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Increased Gonal-F 150 -> 300 IU after CD9 scan"
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 23,
+        "small_unmeasured_note": "23 follicles, only slight growth since CD7"
+      },
+      "notes": "CD9 scan: 23 follicles with only slight growth; increased to Pergoveris 300 IU + Gonal-F 300 IU (600 IU total)"
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": 12,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 18,
+        "small_unmeasured_note": "18 follicles >11 mm (14 follicles >14 mm); 17 follicles at CD14 retrieval"
+      },
+      "notes": "CD12 scan: 18 follicles >11 mm (14 >14 mm); retrieval on CD14"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 11,
+    "mature_mii": null,
+    "maturity_rate_pct": null,
+    "fertilized_2pn": 6,
+    "fertilization_rate_pct": null,
+    "day3_embryos": 6,
+    "blastocysts_total": 1,
+    "blastocyst_rate_pct": 16.7,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "Retrieval on CD14 (from 17 follicles): 11 eggs retrieved -> 6 fertilized -> 6 Day-3 embryos (all 7+ cells) -> 1 Day-5 5AB hatching blastocyst -> PGT-A aneuploid (0 euploids, 0 live births from Cycle 3)."
+  }
+}

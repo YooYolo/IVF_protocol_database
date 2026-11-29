@@ -1,0 +1,278 @@
+{
+  "case_id": "reddit_SleepyT29_c3",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "SleepyT29",
+    "urls": [
+      "https://www.reddit.com/r/DOR/comments/1urxwvd/trigger_or_wait/",
+      "https://www.reddit.com/r/IVF/comments/1urxxze/trigger_or_wait/",
+      "https://www.reddit.com/r/DOR/comments/1vusbnp/luteal_phase_stimulation_protocol/",
+      "https://www.reddit.com/r/IVF/comments/1xb4t5a/225225_vs_300150_follistim_menopur_dosing/"
+    ],
+    "stitched_post_count": 8,
+    "cycle_date_approx": "2026-07"
+  },
+  "patient_baseline": {
+    "age": 38.0,
+    "bmi": null,
+    "amh_ng_ml": 0.49,
+    "afc_total": 5,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Diminished ovarian reserve (DOR)",
+      "Egg quality issues"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 3,
+    "protocol_type": "GnRH-Antagonist (Mid-Luteal Estrace Primed)",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Mid-luteal Estrace priming prior to follicular-phase antagonist stimulation"
+    },
+    "starting_gonadotropin_total_iu": 450.0,
+    "total_stim_days": null,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 8,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": null,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Pregnyl (hCG)",
+          "dose": 10000,
+          "unit": "IU"
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 80,
+          "unit": "units (x2)"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Steady 300 IU daily"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Steady 150 IU daily"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "Started Stim Day 8"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Ganirelix added on Stim Day 8"
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": null,
+          "unit": null,
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 958.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          13.0,
+          12.0,
+          10.0,
+          8.0
+        ],
+        "left_follicles_mm": [
+          18.0,
+          13.0,
+          11.0,
+          7.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": null
+      },
+      "notes": "Wednesday July 8 monitoring scan"
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Follistim",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Ganirelix",
+          "dose": null,
+          "unit": null,
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1199.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          14.0,
+          14.0,
+          12.0,
+          11.0,
+          7.0
+        ],
+        "left_follicles_mm": [
+          17.0,
+          17.0,
+          17.0,
+          10.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 9,
+        "small_unmeasured_note": null
+      },
+      "notes": "Thursday July 9 scan; RE recommended continuing stims to trigger Saturday July 11 (SD14) for Monday July 13 retrieval"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 6,
+    "mature_mii": 5,
+    "maturity_rate_pct": 83.3,
+    "fertilized_2pn": 2,
+    "fertilization_rate_pct": 40.0,
+    "day3_embryos": null,
+    "blastocysts_total": 2,
+    "blastocyst_rate_pct": 100.0,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "AFC range stated as 3-7 (later CD2 AFC = 5). 6 eggs retrieved, 5 mature MII (1 good, 2 fair, 2 poor quality), 2 fertilized via ICSI, 2 blastocysts, both PGT-A aneuploid (0 euploids, 0 live births)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

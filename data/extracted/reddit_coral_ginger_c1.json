@@ -1,0 +1,148 @@
+{
+  "case_id": "reddit_coral_ginger_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "coral_ginger",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1ted2qg/looking_for_feedback_on_protocol_and_advice_for/"
+    ],
+    "stitched_post_count": 2,
+    "cycle_date_approx": "2026-05"
+  },
+  "patient_baseline": {
+    "age": 36,
+    "bmi": null,
+    "amh_ng_ml": 1.44,
+    "afc_total": 22,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Elective fertility preservation"],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "PPOS (Luteal Estrace Primed)",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": 11,
+      "break_days_before_stim": 0,
+      "details": "Estrace 2 mg nightly from Day -11 to Day 0"
+    },
+    "starting_gonadotropin_total_iu": 450,
+    "total_stim_days": 13,
+    "antagonist_drug": "Provera (10 mg)",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 13,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        { "drug": "Leuprolide Acetate (Lupron)", "dose": 4, "unit": "mg" },
+        { "drug": "Pregnyl (hCG)", "dose": 2500, "unit": "IU" }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": "Start" },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": "Start" },
+        { "drug": "Provera", "dose": 10, "unit": "mg", "timing": "PM", "dose_change_note": "PPOS suppression" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Provera", "dose": 10, "unit": "mg", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 159.0 },
+      "ultrasound": {
+        "measured_follicle_count": 3,
+        "small_unmeasured_note": "3 follicles measured, 11 tracked"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Provera", "dose": 10, "unit": "mg", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 1125.0, "p4_ng_ml": 0.89 },
+      "ultrasound": { "measured_follicle_count": 6 },
+      "notes": null
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Provera", "dose": 10, "unit": "mg", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 2305.0, "p4_ng_ml": 1.38 },
+      "ultrasound": { "measured_follicle_count": 15 },
+      "notes": null
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 450, "unit": "IU", "timing": "PM + extra 150 IU afternoon", "dose_change_note": "Added extra 150 IU Gonal-F booster" },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "PM", "dose_change_note": null },
+        { "drug": "Provera", "dose": 10, "unit": "mg", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 2637.0, "p4_ng_ml": 1.7 },
+      "ultrasound": {
+        "right_follicles_mm": [16.4, 13.4, 12.1, 11.3, 10.2, 8.6, 8.5],
+        "left_follicles_mm": [22.0, 20.1, 18.6, 18.6, 17.5, 15.9, 15.7, 15.2, 15.0, 13.1, 11.4, 9.8],
+        "measured_follicle_count": 19,
+        "small_unmeasured_note": "22 total AFC visualized"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 13,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 300, "unit": "IU", "timing": "1:30 PM", "dose_change_note": "Final stim dose" },
+        { "drug": "Menopur", "dose": 150, "unit": "IU", "timing": "1:30 PM", "dose_change_note": "Final stim dose" },
+        { "drug": "Leuprolide Acetate (Lupron)", "dose": 4, "unit": "mg", "timing": "9:30 PM", "dose_change_note": "Dual trigger" },
+        { "drug": "Pregnyl (hCG)", "dose": 2500, "unit": "IU", "timing": "9:30 PM", "dose_change_note": "Dual trigger" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 20,
+    "mature_mii": 9,
+    "maturity_rate_pct": 45.0,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Egg freezing cycle: 20 retrieved -> 9 mature MII frozen (45.0%), 1 overmature, 10 immature (GV/MI) due to wide 8.5-22.0 mm cohort spread across right vs left ovary."
+  }
+}

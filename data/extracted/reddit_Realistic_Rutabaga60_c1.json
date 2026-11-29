@@ -1,0 +1,351 @@
+{
+  "case_id": "reddit_Realistic_Rutabaga60_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/eggfreezing",
+    "author_handle": "Realistic_Rutabaga60",
+    "urls": [
+      "https://www.reddit.com/r/eggfreezing/comments/1pqkpmq/recapping_first_ef_round_london/",
+      "https://www.reddit.com/r/eggfreezing/comments/1qvont0/second_round_worse_result/"
+    ],
+    "stitched_post_count": 7,
+    "cycle_date_approx": "2025-12"
+  },
+  "patient_baseline": {
+    "age": 34.0,
+    "bmi": null,
+    "amh_ng_ml": 1.32,
+    "afc_total": 16,
+    "afc_right": 8,
+    "afc_left": 8,
+    "baseline_e2_pg_ml": 71.0,
+    "baseline_fsh_iu_l": 10.0,
+    "baseline_lh_miu_ml": 7.0,
+    "diagnoses": [
+      "Elective fertility preservation (egg freezing)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "No priming; off hormonal birth control ~4 years."
+    },
+    "starting_gonadotropin_total_iu": 300.0,
+    "total_stim_days": 10,
+    "antagonist_drug": "Ganirelix",
+    "antagonist_start_stim_day": 6,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 11,
+      "trigger_category": "dual_trigger",
+      "medications": [
+        {
+          "drug": "Buserelin",
+          "dose": null,
+          "unit": null
+        },
+        {
+          "drug": "Zivafert (hCG)",
+          "dose": 10000.0,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 71.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": 7.0,
+        "fsh_iu_l": 10.0
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 16,
+        "small_unmeasured_note": "8R, 8L"
+      },
+      "notes": "Baseline: AFC 16 (8R, 8L), E2 261 pmol/L (71 pg/mL), FSH 10.0, LH 7.0, AMH 9.42 pmol/L (1.32 ng/mL)."
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 2,
+      "medications": [
+        {
+          "drug": "Fostimon (uFSH)",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "CD2-CD11"
+        },
+        {
+          "drug": "Meriofert (hMG)",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "CD2-CD11"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started Fostimon 225 IU + Meriofert 75 IU on CD2."
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": 6,
+      "medications": [
+        {
+          "drug": "Fostimon (uFSH)",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Meriofert (hMG)",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 305.1,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 10,
+        "small_unmeasured_note": "2 (10-12 mm), 2 (6-8 mm), 6 (2-6 mm)"
+      },
+      "notes": "CD6 scan: 10 follicles across size bands, E2 1120 pmol/L (305.1 pg/mL)."
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 7,
+      "medications": [
+        {
+          "drug": "Fostimon (uFSH)",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Meriofert (hMG)",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Fyremadel (Ganirelix)",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Added on CD7"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Added Fyremadel 0.25 mg on CD7."
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 9,
+      "medications": [
+        {
+          "drug": "Fostimon (uFSH)",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Meriofert (hMG)",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Fyremadel (Ganirelix)",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 713.7,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 9,
+        "small_unmeasured_note": "3 (14-17 mm), 2 (8-10 mm), 2 (6-8 mm), 2 (4-6 mm)"
+      },
+      "notes": "CD9 scan: 9 follicles (3 lead at 14-17 mm), E2 2620 pmol/L (713.7 pg/mL)."
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": 11,
+      "medications": [
+        {
+          "drug": "Fostimon (uFSH)",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Final stim dose on CD11"
+        },
+        {
+          "drug": "Meriofert (hMG)",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Final stim dose on CD11"
+        },
+        {
+          "drug": "Fyremadel (Ganirelix)",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Final day of Fostimon + Meriofert (CD11)."
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": 12,
+      "medications": [
+        {
+          "drug": "Zivafert (hCG)",
+          "dose": 10000.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Dual trigger at 9 PM with Buserelin"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1253.1,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [
+          22.6,
+          17.9,
+          11.0,
+          9.0,
+          5.0,
+          4.0
+        ],
+        "left_follicles_mm": [
+          18.0,
+          13.0,
+          11.6,
+          11.0,
+          10.0
+        ],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 11,
+        "small_unmeasured_note": null
+      },
+      "notes": "CD12 pre-trigger map: E2 4600 pmol/L (1253.1 pg/mL); dual triggered at 9 PM with Buserelin + 10,000 IU Zivafert hCG."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 6,
+    "mature_mii": 5,
+    "maturity_rate_pct": 83.3,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Round 1 oocyte cryopreservation in London, UK (Dec 10, 2025): 6 eggs retrieved, 5 mature MII frozen (all 5 rated good quality)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 3,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "case_id": "reddit_AssertiveClementine6_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/eggfreezing",
+    "author_handle": "AssertiveClementine6",
+    "urls": [
+      "https://www.reddit.com/r/eggfreezing/comments/1sdeldv/tldr_freezing_journey_high_responder_success_story/",
+      "https://www.reddit.com/r/eggfreezing/comments/1rr5hk6/should_i_go_ahead_with_egg_freezing_385_yr_old/oa7m562/",
+      "https://www.reddit.com/r/eggfreezing/comments/1t7874q/second_round_31_frozen_eggs/okndbm1/"
+    ],
+    "stitched_post_count": 6,
+    "cycle_date_approx": "2026-03"
+  },
+  "patient_baseline": {
+    "age": 35.5,
+    "bmi": null,
+    "amh_ng_ml": 2.67,
+    "afc_total": 41,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 37.0,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Elective egg freezing"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "PPOS",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Unprimed PPOS protocol at Shady Grove Fertility (DC/MD)"
+    },
+    "starting_gonadotropin_total_iu": 300.0,
+    "total_stim_days": 8,
+    "antagonist_drug": "Provera",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 8,
+      "trigger_category": "lupron_only",
+      "medications": [
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 4.0,
+          "unit": "mg"
+        }
+      ],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": null
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": null,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 37.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 41,
+        "small_unmeasured_note": "Baseline AFC 41 on stim Day 0 (prior Jan 2026 diagnostic workup AFC was 29, AMH 2.67 ng/mL)"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Starting dose"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Starting dose"
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": "PPOS suppression started Day 1"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": null,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Gonal-F stepped down from 225 IU on Day 5 based on elevated E2 (exact reduced IU not specified)"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 75.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 34,
+        "small_unmeasured_note": "34 follicles seen on Day 5 scan: 10 leading cohort follicles + 24 smaller follicles"
+      },
+      "notes": "Gonal-F dose stepped down after Day 5 E2 check"
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": null,
+      "medications": [
+        {
+          "drug": "Provera",
+          "dose": 10.0,
+          "unit": "mg",
+          "timing": "daily",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Leuprolide Acetate (Lupron)",
+          "dose": 4.0,
+          "unit": "mg",
+          "timing": "00:30",
+          "dose_change_note": "Lupron-only trigger 4 mg (0.8 mL) 36h before retrieval"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 31,
+        "small_unmeasured_note": "31 follicles >11.5mm at trigger scan, with lead follicles in 20-24mm range"
+      },
+      "notes": "Triggered after 8 days of stimulation"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 39,
+    "mature_mii": 38,
+    "maturity_rate_pct": 97.4,
+    "fertilized_2pn": null,
+    "fertilization_rate_pct": null,
+    "day3_embryos": null,
+    "blastocysts_total": null,
+    "blastocyst_rate_pct": null,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "Elective oocyte cryopreservation at Shady Grove Fertility: 39 eggs retrieved, 38 MII mature eggs vitrified (physician noted two follicle cohorts matured synchronously)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 2,
+    "has_serial_e2": false,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": [
+      "daily_monitoring.serial_e2(found=1,min=2)"
+    ]
+  }
+}

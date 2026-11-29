@@ -1,0 +1,172 @@
+{
+  "case_id": "forum_babycenter_Bean4Teacher_c1",
+  "source": {
+    "platform": "forum",
+    "subforum": "BabyCenter IVF",
+    "author_handle": "Bean4Teacher",
+    "urls": [
+      "https://community.babycenter.com/post/a49256407/ivf_levelscounts_throughout_cycle"
+    ],
+    "stitched_post_count": 4,
+    "cycle_date_approx": "2013"
+  },
+  "patient_baseline": {
+    "age": null,
+    "bmi": null,
+    "amh_ng_ml": 0.83,
+    "afc_total": 19,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Adenomyosis (resected June 2013)", "Suspected endometriosis"],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "Long Lupron Agonist",
+    "priming": {
+      "type": "Lupron Down-Regulation",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Leuprolide Acetate (Lupron) 10 units daily AM"
+    },
+    "starting_gonadotropin_total_iu": 375,
+    "total_stim_days": 12,
+    "antagonist_drug": "Leuprolide Acetate (Lupron 10u)",
+    "antagonist_start_stim_day": 1,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 12,
+      "trigger_category": "hcg_only",
+      "medications": [{ "drug": "hCG", "dose": null, "unit": "IU" }],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": 1,
+      "medications": [
+        { "drug": "Leuprolide Acetate (Lupron)", "dose": 10, "unit": "units", "timing": "AM", "dose_change_note": "Start" },
+        { "drug": "Bravelle", "dose": 300, "unit": "IU", "timing": "AM", "dose_change_note": "4 vials (300 IU) AM" },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "AM", "dose_change_note": "1 vial (75 IU) AM" }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 6,
+      "medications": [
+        { "drug": "Bravelle", "dose": 300, "unit": "IU", "timing": "AM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "AM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 388.0 },
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 7,
+      "cycle_day": 7,
+      "medications": [
+        { "drug": "Bravelle", "dose": 450, "unit": "IU", "timing": "AM", "dose_change_note": "Increased from 4 to 6 vials (450 IU)" },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "AM", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {},
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 8,
+      "medications": [
+        { "drug": "Bravelle", "dose": 450, "unit": "IU", "timing": "AM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "AM", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "endometrium_mm": 7.4,
+        "measured_follicle_count": 14,
+        "small_unmeasured_note": "14 measured follicles ranging 7.4 - 13.1 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": 9,
+      "medications": [
+        { "drug": "Bravelle", "dose": 450, "unit": "IU", "timing": "AM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "AM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 1990.0 },
+      "ultrasound": {
+        "endometrium_mm": 10.3,
+        "measured_follicle_count": 21,
+        "small_unmeasured_note": "21 measured follicles ranging 7.0 - 13.9 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 10,
+      "cycle_day": 10,
+      "medications": [
+        { "drug": "Bravelle", "dose": 450, "unit": "IU", "timing": "AM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "AM", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "endometrium_mm": 10.5,
+        "measured_follicle_count": 19,
+        "small_unmeasured_note": "19 measured follicles ranging 6.9 - 14.5 mm"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 11,
+      "cycle_day": 11,
+      "medications": [
+        { "drug": "Bravelle", "dose": 450, "unit": "IU", "timing": "AM", "dose_change_note": null },
+        { "drug": "Menopur", "dose": 75, "unit": "IU", "timing": "AM", "dose_change_note": null }
+      ],
+      "hormones": { "e2_pg_ml": 637.0 },
+      "ultrasound": {
+        "endometrium_mm": 12.3,
+        "measured_follicle_count": 20,
+        "small_unmeasured_note": "20 measured follicles ranging 9.9 - 17.5 mm (suspect lab error on E2 dip)"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": 12,
+      "medications": [
+        { "drug": "hCG", "dose": null, "unit": "IU", "timing": "PM", "dose_change_note": "Triggered at 7pm" }
+      ],
+      "hormones": { "e2_pg_ml": 4201.0 },
+      "ultrasound": {
+        "endometrium_mm": 11.5,
+        "measured_follicle_count": 24,
+        "small_unmeasured_note": "24 measured follicles ranging 10.5 - 20.8 mm"
+      },
+      "notes": "Triggered at 7pm; no OHSS despite 36 retrieved"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 36,
+    "mature_mii": 20,
+    "maturity_rate_pct": 55.6,
+    "fertilized_2pn": 17,
+    "fertilization_rate_pct": 85.0,
+    "day3_embryos": null,
+    "blastocysts_total": 3,
+    "blastocyst_rate_pct": 17.6,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "Transferred 2 Day-3 embryos fresh + froze 3 embryos; fresh transfer BFN and 2 subsequent FETs resulted in 1 miscarriage + 1 BFN (0 live births)."
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "case_id": "reddit_Minimum_Nobody7772_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF + r/SingleMothersbyChoice",
+    "author_handle": "Minimum-Nobody7772",
+    "urls": [
+      "https://www.reddit.com/r/SingleMothersbyChoice/comments/1uclvy6/first_fet_in_1_week/",
+      "https://www.reddit.com/r/IVF/comments/1uwlpcf/first_protocol_was_wrong/",
+      "https://www.reddit.com/r/IVF/comments/1v88tsf/iui_or_ivf_round_2/",
+      "https://www.reddit.com/r/SingleMothersbyChoice/comments/1vjuldf/i_regret_not_starting_sooner/"
+    ],
+    "stitched_post_count": 96,
+    "cycle_date_approx": "2026-04"
+  },
+  "patient_baseline": {
+    "age": 28.0,
+    "bmi": null,
+    "amh_ng_ml": 0.84,
+    "afc_total": 7,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": [
+      "Single mother by choice (donor sperm)",
+      "Fluctuating AMH (19.2 pmol/L = 2.69 ng/mL -> 6.0 pmol/L = 0.84 ng/mL pre-cycle -> 13.5 pmol/L = 1.89 ng/mL post-ER; FMR1 normal)"
+    ],
+    "genetic_testing_plan": []
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "None",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Short protocol without hormonal priming; pre-cycle AMH 6 pmol/L (0.84 ng/mL), baseline AFC 7 (likely undercounted; prior AFC 11-14)"
+    },
+    "starting_gonadotropin_total_iu": 200.0,
+    "total_stim_days": 9,
+    "antagonist_drug": null,
+    "antagonist_start_stim_day": null,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 9,
+      "trigger_category": "hcg_only",
+      "medications": [
+        {
+          "drug": "Zivafert (hCG)",
+          "dose": 10000,
+          "unit": "IU"
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 1,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 7,
+        "small_unmeasured_note": "Baseline AFC 7 (prior AFCs 14 and 11; ovaries hard to visualize)"
+      },
+      "notes": "Baseline AFC 7, pre-cycle AMH 6 pmol/L (0.84 ng/mL)"
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 1,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 200.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Days 1-3: Gonal-F 200 IU"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "3 days of Gonal-F 200 IU"
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": 4,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Switched from Gonal-F 200 IU to Pergoveris 150 IU for 4 days (stepped down 200 -> 150 IU)"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Switched to Pergoveris 150 IU x 4 days"
+    },
+    {
+      "stim_day": 5,
+      "cycle_day": 5,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 14,
+        "small_unmeasured_note": "14 follicles visible on CD5 scan"
+      },
+      "notes": "CD5 monitoring scan: 14 follicles"
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 8,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 125.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Dropped Pergoveris 150 -> 125 IU after CD8 scan"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 21,
+        "small_unmeasured_note": "21 follicles total: 11 between 12-20 mm and 10 between 3-9 mm"
+      },
+      "notes": "CD8 scan: 21 follicles (11 at 12-20 mm, 10 at 3-9 mm); dropped Pergoveris to 125 IU"
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": 9,
+      "medications": [
+        {
+          "drug": "Pergoveris",
+          "dose": 150.0,
+          "unit": "IU",
+          "timing": "daily",
+          "dose_change_note": "Increased Pergoveris 125 -> 150 IU"
+        },
+        {
+          "drug": "Zivafert (hCG)",
+          "dose": 10000.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "hCG trigger on CD9"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "CD9: took Pergoveris 150 IU and triggered with Zivafert 10,000 IU"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 16,
+    "mature_mii": 11,
+    "maturity_rate_pct": 68.8,
+    "fertilized_2pn": 10,
+    "fertilization_rate_pct": 90.9,
+    "day3_embryos": null,
+    "blastocysts_total": 4,
+    "blastocyst_rate_pct": 40.0,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "UK SMBC Cycle 1 (donor sperm ICSI): 16 retrieved -> 11 mature (68.8%) -> 10 fertilized -> stalled around Day 4 (fresh transfer cancelled), recovered to 4 untested blastocysts frozen (2 Day-6 4CC + 2 Day-7 4CC). First FET of a Day-6 4CC on 2026-06-29 ended in chemical pregnancy (beta 2.2 at 10dp6dt); 3 embryos from Cycle 1 remain frozen."
+  }
+}

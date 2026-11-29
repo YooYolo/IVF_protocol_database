@@ -1,0 +1,361 @@
+{
+  "case_id": "reddit_exposure_therapy_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/infertility",
+    "author_handle": "exposure_therapy",
+    "urls": [
+      "https://www.reddit.com/r/infertility/comments/8a865j/friday_active_treatment_thread/dwwtree/",
+      "https://www.reddit.com/r/infertility/comments/8c1hl9/friday_afternoon_discussion_thread/dxbjxed/",
+      "https://www.reddit.com/r/infertility/comments/8chlhz/sunday_afternoon_active_treatment_thread/dxgbo9f/",
+      "https://www.reddit.com/r/infertility/comments/8cqbyf/monday_afternoon_active_treatment_thread/dxhb81g/",
+      "https://www.reddit.com/r/infertility/comments/8d4dei/wednesday_active_treatment_thread/dxkf0le/",
+      "https://www.reddit.com/r/infertility/comments/8d4dei/wednesday_active_treatment_thread/dxll2tp/",
+      "https://www.reddit.com/r/infertility/comments/8dmbw4/friday_active_treatment_thread/dxoe5ca/",
+      "https://www.reddit.com/r/infertility/comments/8ej5yh/tuesday_active_treatment_thread/dxw3qio/",
+      "https://www.reddit.com/r/infertility/comments/8ej5xx/tuesday_discussion_thread/dxw6ave/",
+      "https://www.reddit.com/r/infertility/comments/8fadl9/friday_active_treatment_thread/dy23rq3/",
+      "https://www.reddit.com/r/infertility/comments/8fiw30/saturday_active_treatment_thread/dy43k0m/",
+      "https://www.reddit.com/r/infertility/comments/8zynx6/wednesday_afternoon_active_treatment_thread/e2mhcrd/",
+      "https://www.reddit.com/r/whatworkedforme/comments/8hsumo/did_metformin_and_microdose_lupron_flare_work_for/",
+      "https://www.reddit.com/r/infertility/comments/bcvmip/split_cycles_on_being_a_human_science_experiment/"
+    ],
+    "stitched_post_count": 180,
+    "cycle_date_approx": "2018-04"
+  },
+  "patient_baseline": {
+    "age": 33.0,
+    "bmi": null,
+    "amh_ng_ml": 0.88,
+    "afc_total": 8,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": 25.5,
+    "baseline_fsh_iu_l": 12.0,
+    "baseline_lh_miu_ml": 5.0,
+    "diagnoses": [
+      "Diminished ovarian reserve",
+      "Poor oocyte quality",
+      "Ulcerative colitis (autoimmune, controlled on weekly Humira and Lialda)",
+      "Hashimoto's thyroiditis (euthyroid, biopsy-confirmed)",
+      "Compound heterozygous MTHFR mutation"
+    ],
+    "genetic_testing_plan": [
+      "PGT-A"
+    ]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": 10,
+      "break_days_before_stim": 0,
+      "details": "Estrace 4 mg/day started 7 days post-ovulation (2018-04-06) for 10 days, overlapping through CD3 / stim day 2 (2018-04-14). Prior AMH values were 0.95, 2.36, and tie-breaker 0.88 ng/mL; prior CD3 FSH 11.5 and 9.5 IU/L."
+    },
+    "starting_gonadotropin_total_iu": 600.0,
+    "total_stim_days": 12,
+    "antagonist_drug": "Cetrotide",
+    "antagonist_start_stim_day": 8,
+    "adjuncts": [
+      "DHEA",
+      "CoQ10"
+    ],
+    "trigger": {
+      "stim_day": 13,
+      "trigger_category": "hcg_only",
+      "medications": [
+        {
+          "drug": "hCG",
+          "dose": null,
+          "unit": null
+        }
+      ],
+      "hours_before_retrieval": null
+    },
+    "fertilization_method": "ICSI",
+    "dosing_pattern": "mixed"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 0,
+      "cycle_day": 2,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": "Baseline AFC 8 on CD2 (2018-04-13)"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 1,
+      "cycle_day": 2,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 375.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Started stims Friday night 2018-04-13 (author uses Gonal-F and Follistim interchangeably across posts; 3 vials = 225 IU Menopur)."
+    },
+    {
+      "stim_day": 4,
+      "cycle_day": 5,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 375.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 225.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": null,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 9,
+        "small_unmeasured_note": "9 follicles <10mm on stim day 4 (2018-04-16)"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 6,
+      "cycle_day": 7,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Decreased 375 -> 300 IU after slow early growth"
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": "Increased 225 -> 300 IU (3 -> 4 vials); total gonadotropins steady at 600 IU"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 106.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 8,
+        "small_unmeasured_note": "8 follicles ranging 4.20 to 9.58 mm (2018-04-18)"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 8,
+      "cycle_day": 9,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": "Added Cetrotide on stim day 8 once lead follicle approached/exceeded 12mm"
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 298.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "5 follicles ranging 11.3 to 11.9 mm plus smaller stragglers (2018-04-20)"
+      },
+      "notes": null
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": 13,
+      "medications": [
+        {
+          "drug": "Gonal-F",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Menopur",
+          "dose": 300.0,
+          "unit": "IU",
+          "timing": "PM",
+          "dose_change_note": null
+        },
+        {
+          "drug": "Cetrotide",
+          "dose": 0.25,
+          "unit": "mg",
+          "timing": null,
+          "dose_change_note": null
+        }
+      ],
+      "hormones": {
+        "e2_pg_ml": 1537.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": 12,
+        "small_unmeasured_note": "12 measured follicles total: 3 between 15.5-16.54mm, 4 between 12-15mm, and 5 between 9-12mm (2018-04-24)"
+      },
+      "notes": "Final night of gonadotropins (12 total days of stims)."
+    },
+    {
+      "stim_day": 13,
+      "cycle_day": 14,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 1874.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Triggered Wednesday night 2018-04-25 with hCG once >=2 follicles exceeded 18mm (also noted 10 follicles overall)."
+    },
+    {
+      "stim_day": 14,
+      "cycle_day": 15,
+      "medications": [],
+      "hormones": {
+        "e2_pg_ml": 2157.0,
+        "p4_ng_ml": null,
+        "lh_miu_ml": null,
+        "fsh_iu_l": null
+      },
+      "ultrasound": {
+        "endometrium_mm": null,
+        "endometrium_pattern": null,
+        "right_follicles_mm": [],
+        "left_follicles_mm": [],
+        "combined_follicles_mm": [],
+        "measured_follicle_count": null,
+        "small_unmeasured_note": null
+      },
+      "notes": "Post-trigger bloodwork on Thursday 2018-04-26 prior to Friday 2018-04-27 retrieval."
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 7,
+    "mature_mii": 5,
+    "maturity_rate_pct": 71.4,
+    "fertilized_2pn": 1,
+    "fertilization_rate_pct": 20.0,
+    "day3_embryos": 1,
+    "blastocysts_total": 0,
+    "blastocyst_rate_pct": 0.0,
+    "euploid_blasts": 0,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": 0,
+    "notes": "7 eggs retrieved on 2018-04-27 -> 5 mature -> 1 fertilized via ICSI -> 1 4-cell Day-3 embryo that slowed by Day 5 and degenerated on Day 6 prior to blastocyst (0 blasts, 0 live births)."
+  },
+  "completeness_gate": {
+    "passed": true,
+    "has_baseline_reserve": true,
+    "has_daily_dosages": true,
+    "follicle_scan_checkpoints": 4,
+    "has_serial_e2": true,
+    "has_retrieval_outcome": true,
+    "missing_or_partial_fields": []
+  }
+}

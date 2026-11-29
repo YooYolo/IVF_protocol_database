@@ -1,0 +1,106 @@
+{
+  "case_id": "reddit_CheesecakeBoth3933_c1",
+  "source": {
+    "platform": "reddit",
+    "subforum": "r/IVF",
+    "author_handle": "CheesecakeBoth3933",
+    "urls": [
+      "https://www.reddit.com/r/IVF/comments/1q7o20c/slowuneven_response_during_stims_looking_for/",
+      "https://www.reddit.com/r/IVF/comments/1qdwgmc/am_i_right_to_be_upset_with_my_ivf_clinic_dont/",
+      "https://www.reddit.com/r/IVF/comments/1s3ii4d/duostim_vs_waiting_for_another_cycle/ocfqt9e/",
+      "https://www.reddit.com/r/IVFpositivity/comments/1uyc1k9/graduated_yesterday/"
+    ],
+    "stitched_post_count": 129,
+    "cycle_date_approx": "2026-01"
+  },
+  "patient_baseline": {
+    "age": 29,
+    "bmi": null,
+    "amh_ng_ml": 2.52,
+    "afc_total": 22,
+    "afc_right": null,
+    "afc_left": null,
+    "baseline_e2_pg_ml": null,
+    "baseline_fsh_iu_l": null,
+    "baseline_lh_miu_ml": null,
+    "diagnoses": ["Genetic carrier (autosomal recessive, PGT-M)", "Prior recurrent losses / TFMR"],
+    "genetic_testing_plan": ["PGT-A", "PGT-M"]
+  },
+  "protocol": {
+    "cycle_number": 1,
+    "protocol_type": "GnRH-Antagonist (Estrogen Primed)",
+    "priming": {
+      "type": "Luteal Estradiol",
+      "duration_days": null,
+      "break_days_before_stim": null,
+      "details": "Estrogen priming prior to stimulation"
+    },
+    "starting_gonadotropin_total_iu": 250,
+    "total_stim_days": 12,
+    "antagonist_drug": "GnRH Antagonist",
+    "antagonist_start_stim_day": null,
+    "adjuncts": [],
+    "trigger": {
+      "stim_day": 13,
+      "trigger_category": null,
+      "medications": [],
+      "hours_before_retrieval": 36.0
+    },
+    "fertilization_method": "ICSI"
+  },
+  "daily_monitoring": [
+    {
+      "stim_day": 1,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 250, "unit": "IU", "timing": "PM", "dose_change_note": "FSH-only start without Menopur" }
+      ],
+      "hormones": {},
+      "ultrasound": { "measured_follicle_count": 22 },
+      "notes": null
+    },
+    {
+      "stim_day": 9,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 250, "unit": "IU", "timing": "PM", "dose_change_note": "Unchanged" }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "right_follicles_mm": [12.0],
+        "left_follicles_mm": [14.0, 12.5, 11.5, 10.5],
+        "measured_follicle_count": 5,
+        "small_unmeasured_note": "5 follicles >10 mm (1 right, 4 left, largest ~14 mm); remainder <10 mm"
+      },
+      "notes": "Slow/asynchronous recruitment on FSH-only 250 IU"
+    },
+    {
+      "stim_day": 12,
+      "cycle_day": null,
+      "medications": [
+        { "drug": "Gonal-F", "dose": 250, "unit": "IU", "timing": "PM", "dose_change_note": null }
+      ],
+      "hormones": {},
+      "ultrasound": {
+        "right_follicles_mm": [20.0, 13.0, 10.0],
+        "left_follicles_mm": [19.0, 18.0, 16.0, 14.0, 12.0, 11.0, 10.0],
+        "measured_follicle_count": 10
+      },
+      "notes": "Final scan prior to trigger; clinic did not monitor serum E2 in Round 1"
+    }
+  ],
+  "outcomes": {
+    "eggs_retrieved": 10,
+    "mature_mii": 5,
+    "maturity_rate_pct": 50.0,
+    "fertilized_2pn": 4,
+    "fertilization_rate_pct": 80.0,
+    "day3_embryos": null,
+    "blastocysts_total": 2,
+    "blastocyst_rate_pct": 50.0,
+    "euploid_blasts": null,
+    "pgt_m_unaffected_euploid": null,
+    "live_births": null,
+    "notes": "29F PGT-A+PGT-M carrier (AMH 2.52, AFC 22): FSH-only 250 IU yielded 50% maturity (5/10 MII -> 2 blasts). Follow-up DuoStim ER2 added Menopur from Day 1 -> 12 ER, 2 blasts with higher euploid rate; ER3 agonist protocol recruited 28 follicles; graduated fertility clinic pregnant with PGT-A/PGT-M unaffected embryo in July 2026."
+  }
+}
