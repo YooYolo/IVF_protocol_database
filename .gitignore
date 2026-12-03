@@ -6,6 +6,7 @@ __pycache__/
 
 # Private personal data (kept strictly local)
 my_data/
+personal_protocol_optimization/
 
 # Bulky raw crawl dumps & internal extraction state
 data/raw/
